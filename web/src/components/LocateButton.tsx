@@ -11,8 +11,15 @@ export function LocateButton({ onLocated, className = "" }: { onLocated: (lat: s
     setBusy(true);
     navigator.geolocation.getCurrentPosition(
       (pos) => { setBusy(false); onLocated(pos.coords.latitude.toFixed(4), pos.coords.longitude.toFixed(4)); },
-      () => { setBusy(false); setError("Couldn't get your location. Type a ZIP or city instead."); },
-      { timeout: 10_000 },
+      (err) => {
+        setBusy(false);
+        setError(err.code === 1
+          ? "Location is blocked. Allow it for this site in your browser or phone settings (and turn on Location Services), or type a ZIP."
+          : err.code === 3
+            ? "Your phone took too long to find you. Try again, or type a ZIP."
+            : "Couldn't get your location. Try again, open the site in Safari or Chrome (not inside another app), or type a ZIP.");
+      },
+      { timeout: 20_000, maximumAge: 5 * 60_000 },
     );
   };
   return (
