@@ -1,7 +1,5 @@
-# Hand-seeded major shows. Only add a show after checking the organizer's own page; set last_verified to that date.
-# Required: name, start_date, end_date, city, state, zip, venue, categories, url.
-# lat/lon are optional; if absent the ZIP centre is used. If given they must be within 60 mi of the ZIP.
-# categories: sports, tcg, comics, coins, memorabilia, multi
+# Hand-seeded major shows. Only add a show after checking the organizer's own page; last_verified is that date.
+# Merge new batches with: python data/merge_seed.py batch.yaml --write
 - name: The National Sports Collectors Convention 2026
   series_id: nscc
   start_date: 2026-07-29
@@ -9,10 +7,382 @@
   venue: Donald E. Stephens Convention Center
   city: Rosemont
   state: IL
-  zip: "60018"
-  categories: [sports, tcg, memorabilia, multi]
+  zip: '60018'
+  categories:
+  - sports
+  - tcg
+  - memorabilia
+  - multi
   organizer: NSCC
   url: https://nsccshow.com
   source: seed
   source_url: https://nsccshow.com
-  last_verified: null   # TODO: confirm venue, hours and admission on nsccshow.com before launch
+  last_verified: null
+- name: Collect-A-Con Tampa
+  start_date: 2027-01-09
+  end_date: 2027-01-10
+  venue: Tampa Convention Center
+  city: Tampa
+  state: FL
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '33606'
+- name: The Hobby Card Show Fort Lauderdale
+  start_date: 2027-01-09
+  end_date: 2027-01-10
+  venue: Broward County Convention Center
+  address: 1950 Eisenhower Blvd.
+  city: Fort Lauderdale
+  state: FL
+  zip: '33316'
+  categories:
+  - sports
+  - comics
+  - multi
+  admission: General admission 11 AM-5 PM both days; VIP preview 10-11 AM
+  table_count: 300
+  organizer: The Hobby Card Show
+  url: https://www.thehobbycardshow.com
+  series_id: hobby-card-show-fort-lauderdale
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://www.thehobbycardshow.com
+- name: Collect-A-Con Atlanta (Feb)
+  start_date: 2027-02-20
+  end_date: 2027-02-21
+  venue: Georgia World Congress Center
+  city: Atlanta
+  state: GA
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '30305'
+- name: Long Beach Expo (Spring 2027)
+  start_date: 2027-03-10
+  end_date: 2027-03-14
+  venue: Long Beach Convention Center
+  city: Long Beach
+  state: CA
+  categories:
+  - multi
+  url: https://www.longbeachexpo.com/
+  series_id: long-beach-expo
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://www.longbeachexpo.com/
+  zip: '90813'
+- name: Chicago Sports Spectacular (March 2027)
+  start_date: 2027-03-19
+  end_date: 2027-03-21
+  venue: Donald E. Stephens Convention Center
+  address: 5555 N River Rd
+  city: Rosemont
+  state: IL
+  zip: '60018'
+  categories:
+  - sports
+  - memorabilia
+  organizer: Chicago Sports Spectacular
+  url: https://chicagosportsspectacular.com
+  series_id: chicago-sports-spectacular
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://chicagosportsspectacular.com
+- name: The Pittsburgh Card Show (Cleveland)
+  start_date: 2027-03-19
+  end_date: 2027-03-21
+  venue: I-X Center
+  city: Cleveland
+  state: OH
+  categories:
+  - sports
+  admission: Organizer says its events are free; not confirmed for this event
+  table_count: 1500
+  organizer: Pittsburgh Card Show
+  url: https://pittsburghcardshow.com
+  series_id: pittsburgh-card-show
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://pittsburghcardshow.com
+  zip: '44103'
+- name: Collect-A-Con Las Vegas
+  start_date: 2027-03-20
+  end_date: 2027-03-21
+  venue: Las Vegas Convention Center
+  city: Las Vegas
+  state: NV
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '89102'
+- name: Northeast Sports Card Expo - Quincy (March)
+  start_date: 2027-03-20
+  end_date: 2027-03-21
+  venue: Marriott Boston Quincy
+  city: Quincy
+  state: MA
+  categories:
+  - sports
+  organizer: Northeast Sports Card Expo
+  url: https://northeastcardexpo.com/calendar
+  series_id: northeast-sports-card-expo
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://northeastcardexpo.com/calendar
+  zip: '02170'
+- name: Collect-A-Con Chicago (Apr)
+  start_date: 2027-04-09
+  end_date: 2027-04-11
+  venue: Donald E. Stephens Convention Center
+  address: 5555 N River Rd
+  city: Rosemont
+  state: IL
+  zip: '60018'
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://collectaconusa.com/
+- name: Strongsville Sports Collectors Convention 2027 (Columbus)
+  start_date: 2027-04-16
+  end_date: 2027-04-18
+  venue: Ohio Expo Center
+  address: 717 E. 17th Ave.
+  city: Columbus
+  state: OH
+  zip: '43211'
+  categories:
+  - sports
+  - memorabilia
+  url: https://strongsvillesports.com
+  series_id: strongsville-sports-collectors-convention
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://strongsvillesports.com
+- name: Collect-A-Con Los Angeles (Apr)
+  start_date: 2027-04-24
+  end_date: 2027-04-25
+  venue: Los Angeles Convention Center
+  city: Los Angeles
+  state: CA
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '90007'
+- name: Northeast Sports Card Expo - Stamford (May)
+  start_date: 2027-05-01
+  end_date: 2027-05-02
+  venue: Chelsea Piers Athletic Club
+  city: Stamford
+  state: CT
+  categories:
+  - sports
+  organizer: Northeast Sports Card Expo
+  url: https://northeastcardexpo.com/calendar
+  series_id: northeast-sports-card-expo
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://northeastcardexpo.com/calendar
+  zip: 06902
+- name: Heroes Convention 2027
+  start_date: 2027-06-11
+  end_date: 2027-06-13
+  venue: Charlotte Convention Center
+  address: 501 S. College St.
+  city: Charlotte
+  state: NC
+  zip: '28202'
+  categories:
+  - comics
+  - multi
+  admission: 3-day advance $75; single day advance $35 Fri/Sat, $30 Sun; at door $35-40;
+    16 and under free with paying adult
+  organizer: Heroes Convention
+  url: https://www.heroesonline.com/heroescon
+  series_id: heroes-con-charlotte
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://www.heroesonline.com/heroescon
+- name: Northeast Sports Card Expo - Marlborough (June)
+  start_date: 2027-06-18
+  end_date: 2027-06-20
+  venue: Fore Kicks Sports Complex
+  city: Marlborough
+  state: MA
+  categories:
+  - sports
+  table_count: 1000
+  organizer: Northeast Sports Card Expo
+  url: https://northeastcardexpo.com/calendar
+  series_id: northeast-sports-card-expo
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://northeastcardexpo.com/calendar
+  zip: '01752'
+- name: Fanatics Fest NYC 2027
+  start_date: 2027-06-24
+  end_date: 2027-06-27
+  venue: Javits Center
+  city: New York
+  state: NY
+  categories:
+  - sports
+  - memorabilia
+  - multi
+  admission: Multi-day and flex tickets; Fanatics ONE account required; prices not
+    listed
+  organizer: Fanatics
+  url: https://www.fanaticsfest.com
+  series_id: fanatics-fest-nyc
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://www.fanaticsfest.com
+  zip: '10112'
+- name: Collect-A-Con Orlando
+  start_date: 2027-07-24
+  end_date: 2027-07-25
+  venue: Orange County Convention Center
+  city: Orlando
+  state: FL
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '32812'
+- name: The National Sports Collectors Convention 2027
+  start_date: 2027-07-28
+  end_date: 2027-08-01
+  venue: Donald E. Stephens Convention Center
+  address: 5555 N River Rd
+  city: Rosemont
+  state: IL
+  zip: '60018'
+  categories:
+  - sports
+  - memorabilia
+  - tcg
+  admission: General admission $25 online until 2027-05-31, $30 after; $30 onsite
+  organizer: The National
+  url: https://www.nsccshow.com
+  series_id: nscc
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://www.nsccshow.com
+- name: ANA World's Fair of Money 2027
+  start_date: 2027-08-10
+  end_date: 2027-08-14
+  venue: Donald E. Stephens Convention Center
+  address: 5555 N River Rd
+  city: Rosemont
+  state: IL
+  zip: '60018'
+  categories:
+  - coins
+  organizer: American Numismatic Association
+  url: https://www.money.org/worldsfairofmoney/
+  series_id: ana-worlds-fair-of-money
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://www.money.org/worldsfairofmoney/
+- name: Northeast Sports Card Expo - Stamford (September)
+  start_date: 2027-09-18
+  end_date: 2027-09-19
+  venue: Chelsea Piers Athletic Club
+  city: Stamford
+  state: CT
+  categories:
+  - sports
+  organizer: Northeast Sports Card Expo
+  url: https://northeastcardexpo.com/calendar
+  series_id: northeast-sports-card-expo
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://northeastcardexpo.com/calendar
+  zip: 06902
+- name: Long Beach Expo (Fall 2027)
+  start_date: 2027-09-23
+  end_date: 2027-09-26
+  venue: Long Beach Convention Center
+  city: Long Beach
+  state: CA
+  categories:
+  - multi
+  url: https://www.longbeachexpo.com/
+  series_id: long-beach-expo
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://www.longbeachexpo.com/
+  zip: '90813'
+- name: Northeast Sports Card Expo - Portland ME (October)
+  start_date: 2027-10-16
+  end_date: 2027-10-17
+  venue: Portland Exposition Building
+  city: Portland
+  state: ME
+  categories:
+  - sports
+  organizer: Northeast Sports Card Expo
+  url: https://northeastcardexpo.com/calendar
+  series_id: northeast-sports-card-expo
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://northeastcardexpo.com/calendar
+  zip: '04104'
+- name: Collect-A-Con Houston (Nov)
+  start_date: 2027-11-20
+  end_date: 2027-11-21
+  venue: George R Brown Convention Center
+  city: Houston
+  state: TX
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '77008'
+- name: Northeast Sports Card Expo - Quincy (November)
+  start_date: 2027-11-20
+  end_date: 2027-11-21
+  venue: Marriott Boston Quincy
+  city: Quincy
+  state: MA
+  categories:
+  - sports
+  organizer: Northeast Sports Card Expo
+  url: https://northeastcardexpo.com/calendar
+  series_id: northeast-sports-card-expo
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://northeastcardexpo.com/calendar
+  zip: '02170'
