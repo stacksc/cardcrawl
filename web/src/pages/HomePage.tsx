@@ -21,13 +21,13 @@ export function HomePage() {
   return (
     <div className="space-y-10">
       <section className="pt-6 text-center">
-        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Find card shows near you</h1>
+        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Find card shows and auctions near you</h1>
         <p className="mx-auto mt-3 max-w-xl text-zinc-400">Sports cards, Pokémon and TCG, comics, coins and memorabilia. Search by ZIP, radius, state and date.</p>
         <form onSubmit={go} className="mx-auto mt-6 flex max-w-md gap-2">
           <input className="input" value={near} onChange={(e) => setNear(e.target.value)} placeholder="ZIP or City, ST" aria-label="ZIP or city" />
           <button className="btn" type="submit"><Search size={16} /> This weekend</button>
         </form>
-        {stats.data && <p className="mt-3 text-xs text-zinc-500">{stats.data.upcoming.toLocaleString()} upcoming shows in {stats.data.states} states</p>}
+        {stats.data && <p className="mt-3 text-xs text-zinc-500">{stats.data.upcoming.toLocaleString()} upcoming shows and auctions in {stats.data.states} states</p>}
       </section>
       {applied && (
         <section aria-live="polite">

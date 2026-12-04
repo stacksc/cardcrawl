@@ -1,5 +1,5 @@
 export interface Show {
-  id: string; name: string; description: string | null; start_date: string; end_date: string; event_status: string;
+  id: string; name: string; event_type: string; description: string | null; start_date: string; end_date: string; event_status: string;
   venue: string | null; address: string | null; city: string; state_abbrev: string; zip: string; lat: number; lon: number;
   admission: string | null; table_count: number | null; categories: string[]; organizer: string | null;
   url: string | null; series_id: string | null; last_verified: string | null; distance_mi: number | null;
@@ -40,22 +40,20 @@ export const qs = (o: Record<string, string | number | string[] | undefined>) =>
   return p.toString();
 };
 
-const post = (url: string, body: unknown) => call<{ status: string }>(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
-
 export const api = {
   stats: () => call<Stats>("/api/stats"),
   states: () => call<StateCount[]>("/api/states"),
   weekend: (near: string) => call<Weekend>(`/api/weekend?${qs({ near })}`),
   search: (query: string, signal?: AbortSignal) => call<SearchResults>(`/api/search?${query}`, { signal }),
   show: (id: string) => call<Show>(`/api/shows/${encodeURIComponent(id)}`),
-  submit: (b: unknown) => post("/api/submit", b),
-  report: (b: unknown) => post("/api/report", b),
 };
 
 const fmt = (d: string, o: Intl.DateTimeFormatOptions) => new Date(d + "T12:00:00").toLocaleDateString("en-US", o);
 export function dateRange(a: string, b: string) {
   if (a === b) return fmt(a, { weekday: "short", month: "short", day: "numeric", year: "numeric" });
-  const sameMonth = a.slice(0, 7) === b.slice(0, 7);
-  return `${fmt(a, { month: "short", day: "numeric" })} – ${fmt(b, sameMonth ? { day: "numeric", year: "numeric" } : { month: "short", day: "numeric", year: "numeric" })}`;
+  const [ya, ma] = a.split("-"), [yb, mb, db] = b.split("-");
+  const start = fmt(a, { month: "short", day: "numeric" });
+  if (ya === yb && ma === mb) return `${start}–${Number(db)}, ${ya}`;
+  return `${start}${ya === yb ? "" : `, ${ya}`} – ${fmt(b, { month: "short", day: "numeric" })}, ${yb}`;
 }
 export const monthLabel = (ym: string) => fmt(ym + "-01", { month: "short", year: "2-digit" });
