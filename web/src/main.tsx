@@ -10,6 +10,7 @@ import { Layout } from "./components/Layout";
 import { ApiError } from "./lib/api";
 import { HomePage } from "./pages/HomePage";
 import { SearchPage } from "./pages/SearchPage";
+import { PokemonPage } from "./pages/PokemonPage";
 import { SourcesPage } from "./pages/SourcesPage";
 import { ShowPage } from "./pages/ShowPage";
 
@@ -22,6 +23,7 @@ const router = createBrowserRouter([{
   children: [
     { path: "/", element: <HomePage /> },
     { path: "/search", element: <SearchPage /> },
+    { path: "/pokemon", element: <PokemonPage /> },
     { path: "/sources", element: <SourcesPage /> },
     { path: "/show/:id", element: <ShowPage /> },
     { path: "*", element: <p className="text-zinc-400">Nothing here. <Link className="text-amber-300" to="/">Go home</Link></p> },

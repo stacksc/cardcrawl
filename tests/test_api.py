@@ -84,7 +84,7 @@ def test_pages_and_status_codes(client):
 def test_sitemap_and_robots(client):
     sm = client.get("/sitemap.xml")
     assert sm.status_code == 200 and "xml" in sm.headers["content-type"]
-    assert sm.text.count("<url>") == 2 + 5 and "https://example.test/show/" in sm.text
+    assert sm.text.count("<url>") == 3 + 5 and "https://example.test/show/" in sm.text
     rb = client.get("/robots.txt").text
     assert "Sitemap: https://example.test/sitemap.xml" in rb
 
