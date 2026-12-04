@@ -5,9 +5,21 @@ import { Link } from "react-router-dom";
 import { ClearableInput } from "../components/ClearableInput";
 import { LocateButton } from "../components/LocateButton";
 import { ShowCard } from "../components/ShowCard";
-import { api, qs } from "../lib/api";
+import { api, dateRange, qs } from "../lib/api";
 
 const free = (a: string | null) => !!a && /free/i.test(a);
+
+const LOCATOR = "https://events.pokemon.com/EventLocator/?locale=en-us";
+const sb = (c: string) => `https://serebii.net/playpokemon/2027/${c}regionalchampionships.shtml`;
+// Dates and venues come from Serebii (a fan site); pokemon.com could not be read. North America Internationals left out: sources disagree on the city.
+const CHAMPS = [
+  { name: "Las Vegas Regional Championships", city: "Las Vegas, NV", venue: "Las Vegas Convention Center", from: "2026-12-04", to: "2026-12-06", url: sb("lasvegas") },
+  { name: "Atlanta Regional Championships", city: "Atlanta, GA", venue: "Georgia World Congress Center", from: "2027-01-15", to: "2027-01-17", url: sb("atlanta") },
+  { name: "Seattle Regional Championships", city: "Seattle, WA", venue: "Seattle Convention Center", from: "2027-02-06", to: "2027-02-07", url: sb("seattle") },
+  { name: "San Antonio Regional Championships", city: "San Antonio, TX", venue: "Henry B. González Convention Center", from: "2027-02-27", to: "2027-02-28", url: sb("sanantonio") },
+  { name: "Milwaukee Regional Championships", city: "Milwaukee, WI", venue: "Baird Center", from: "2027-04-16", to: "2027-04-18", url: sb("milwaukee") },
+  { name: "San Diego Regional Championships", city: "San Diego, CA", venue: "San Diego Convention Center", from: "2027-05-28", to: "2027-05-30", url: sb("sandiego") },
+];
 
 const PRICE_LINKS = [
   { name: "PriceCharting", url: "https://www.pricecharting.com/", note: "What cards actually sold for, with price history." },
@@ -30,6 +42,8 @@ export function PokemonPage() {
     queryKey: ["pokemon", applied, loc],
     queryFn: ({ signal }) => api.search(qs({ category: "tcg", near: loc ? undefined : applied, lat: loc?.lat, lon: loc?.lon, radius: loc || applied ? 250 : undefined, sort: "date", limit: 60 }), signal),
   });
+  const today = new Date().toISOString().slice(0, 10);
+  const champs = CHAMPS.filter((c) => c.to >= today);
   const hits = (q.data?.hits ?? []).filter((s) => !freeOnly || free(s.admission));
   const go = (e: React.FormEvent) => { e.preventDefault(); setLoc(null); const v = near.trim(); if (v) localStorage.setItem("near", v); setApplied(v); };
   return (
@@ -61,6 +75,33 @@ export function PokemonPage() {
         {hits.length > 0 && <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{hits.slice(0, 12).map((s) => <ShowCard key={s.id} s={s} />)}</div>}
         {q.data && <p className="mt-3 text-right text-sm"><Link className="text-amber-300 hover:underline" to={`/search?category=tcg${loc ? `&lat=${loc.lat}&lon=${loc.lon}&radius=250` : applied ? `&near=${encodeURIComponent(applied)}&radius=250` : ""}`}>See all {q.data.total} on the map →</Link></p>}
       </section>
+
+      <section className="rounded-2xl border border-cyan-400/30 bg-gradient-to-r from-cyan-500/15 to-violet-500/15 p-5 sm:p-6">
+        <p className="text-sm font-medium uppercase tracking-widest text-cyan-300">Next set</p>
+        <h2 className="mt-1 text-2xl font-bold">Mega Evolution: Flowing Fists</h2>
+        <p className="mt-1 text-zinc-300">Releases <strong>Saturday, Feb 6, 2027</strong>. Prerelease tournaments begin <strong>Jan 23, 2027</strong> at participating independent stores.</p>
+        <div className="mt-4 flex flex-wrap gap-3 text-sm">
+          <a className="btn" href={LOCATOR} target="_blank" rel="noopener noreferrer">Find a prerelease near you <ExternalLink size={14} /></a>
+          <a className="self-center text-cyan-200 hover:underline" href="https://press.pokemon.com/en/releases/MEDIA-ALERT-Z-Mega-Evolution-Pokemon-to-Debut-in-New-Pokemon-Trading-C" target="_blank" rel="noopener noreferrer">Official announcement →</a>
+        </div>
+        <p className="mt-3 text-xs text-zinc-500">Store prereleases are listed on Pokémon's own Event Locator, not here. Dates can change.</p>
+      </section>
+
+      {champs.length > 0 && (
+        <section>
+          <h2 className="mb-1 text-2xl font-bold">Pokémon championships in the US</h2>
+          <p className="mb-4 text-zinc-400">Big tournaments in convention centers. Check with Play! Pokémon for spectator access and tickets. Dates and venues are from a fan site (Serebii), so confirm on the <a className="text-amber-300 hover:underline" href={LOCATOR} target="_blank" rel="noopener noreferrer">official locator</a>.</p>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {champs.map((c) => (
+              <a key={c.name} href={c.url} target="_blank" rel="noopener noreferrer" className="card card-hover block p-4">
+                <span className="flex items-start justify-between gap-2 font-semibold">{c.name} <ExternalLink size={14} className="mt-1 shrink-0 text-zinc-500" /></span>
+                <span className="mt-1 block text-sm text-amber-200">{dateRange(c.from, c.to)}</span>
+                <span className="mt-0.5 block text-xs text-zinc-400">{c.venue} · {c.city}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section>
         <h2 className="mb-1 text-2xl font-bold">Show-day guide</h2>
