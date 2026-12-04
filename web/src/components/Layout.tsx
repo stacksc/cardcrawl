@@ -12,9 +12,9 @@ export function Layout() {
     <div className="flex min-h-screen flex-col">
       <header>
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
-          <Link to="/" className="flex items-center gap-2 font-semibold tracking-tight"><Layers className="text-amber-400" size={22} /> CardCrawl</Link>
-          <nav className="flex gap-6 text-sm">
-            <NavLink className={nav} to="/search">{hasAuctions ? "Find shows & auctions" : "Find shows"}</NavLink>
+          <Link to="/" className="flex shrink-0 items-center gap-2 font-semibold tracking-tight"><Layers className="text-amber-400" size={22} /> CardCrawl</Link>
+          <nav className="flex gap-4 whitespace-nowrap text-sm sm:gap-6">
+            <NavLink className={nav} to="/search"><span className="sm:hidden">Shows</span><span className="hidden sm:inline">{hasAuctions ? "Find shows & auctions" : "Find shows"}</span></NavLink>
             <NavLink className={nav} to="/pokemon">Pokémon</NavLink>
             <NavLink className={nav} to="/sources">Sources</NavLink>
           </nav>
