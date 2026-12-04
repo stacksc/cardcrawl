@@ -15,7 +15,7 @@ export interface Source { name: string; host: string; url: string; listings: num
 export interface StateCount { abbrev: string; name: string; count: number }
 
 export const CATEGORY_LABELS: Record<string, string> = {
-  sports: "Sports cards", tcg: "Pokémon & TCG", comics: "Comics", coins: "Coins & currency", bullion: "Gold, silver & bullion", memorabilia: "Memorabilia", multi: "Multi-category",
+  tcg: "Pokémon & TCG", sports: "Sports cards", comics: "Comics", coins: "Coins & currency", bullion: "Gold, silver & bullion", memorabilia: "Memorabilia", multi: "Multi-category",
 };
 
 export class ApiError extends Error {

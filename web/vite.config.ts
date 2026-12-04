@@ -7,7 +7,7 @@ const devPlaceholders = {
   name: "dev-placeholders",
   apply: "serve" as const,
   transformIndexHtml: (h: string) =>
-    h.replaceAll("__TITLE__", "CardCrawl (dev)").replaceAll("__DESC__", "CardCrawl dev server").replaceAll("__URL__", "http://localhost:5173/"),
+    h.replaceAll("__TITLE__", "CardCrawl (dev)").replaceAll("__DESC__", "CardCrawl dev server").replaceAll("__URL__", "http://localhost:5173/").replaceAll("__SITE__", ""),
 };
 
 export default defineConfig({

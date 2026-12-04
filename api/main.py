@@ -280,7 +280,7 @@ DEFAULT_DESC = "Find upcoming sports card, Pokémon/TCG, comic, coin and memorab
 
 def _render_index(path: str, title: str = DEFAULT_TITLE, desc: str = DEFAULT_DESC, status: int = 200) -> HTMLResponse:
     page = (WEB_DIST / "index.html").read_text(encoding="utf-8")
-    for key, val in {"__TITLE__": title, "__DESC__": desc, "__URL__": f"{SITE_URL}{path}"}.items():
+    for key, val in {"__TITLE__": title, "__DESC__": desc, "__URL__": f"{SITE_URL}{path}", "__SITE__": SITE_URL}.items():
         page = page.replace(key, html.escape(val, quote=True))
     return HTMLResponse(page, status_code=status)
 
