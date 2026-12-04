@@ -3,7 +3,7 @@ import { Search } from "lucide-react";
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { ShowCard } from "../components/ShowCard";
-import { api, dateRange } from "../lib/api";
+import { api, dateRange, qs } from "../lib/api";
 
 export function HomePage() {
   const nav = useNavigate();
@@ -11,6 +11,10 @@ export function HomePage() {
   const [applied, setApplied] = useState(near);
   const stats = useQuery({ queryKey: ["stats"], queryFn: api.stats });
   const wk = useQuery({ queryKey: ["weekend", applied], queryFn: () => api.weekend(applied), enabled: !!applied });
+  const soon = useQuery({
+    queryKey: ["soon", applied], enabled: !!applied,
+    queryFn: ({ signal }) => api.search(qs({ near: applied, radius: 250, limit: 6, sort: "date" }), signal),
+  });
   const go = (e: React.FormEvent) => {
     e.preventDefault();
     const v = near.trim();
@@ -25,7 +29,7 @@ export function HomePage() {
         <p className="mx-auto mt-3 max-w-xl text-zinc-400">Sports cards, Pokémon and TCG, comics, coins and memorabilia. Search by ZIP, radius, state and date.</p>
         <form onSubmit={go} className="mx-auto mt-6 flex max-w-md gap-2">
           <input className="input" value={near} onChange={(e) => setNear(e.target.value)} placeholder="ZIP or City, ST" aria-label="ZIP or city" />
-          <button className="btn" type="submit"><Search size={16} /> This weekend</button>
+          <button className="btn" type="submit"><Search size={16} /> Find shows</button>
         </form>
         {stats.data && <p className="mt-3 text-xs text-zinc-500">{stats.data.upcoming.toLocaleString()} upcoming shows and auctions in {stats.data.states} states</p>}
       </section>
@@ -40,8 +44,14 @@ export function HomePage() {
                 <Link className="text-sm text-amber-300 hover:underline" to={`/search?near=${encodeURIComponent(applied)}`}>All upcoming →</Link>
               </div>
               {wk.data.hits.length === 0
-                ? <p className="text-zinc-400">No shows within 100 miles this weekend. <Link className="text-amber-300" to={`/search?near=${encodeURIComponent(applied)}&radius=250`}>Widen the search</Link>.</p>
+                ? <p className="text-zinc-400">Nothing within 100 miles this weekend.</p>
                 : <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{wk.data.hits.map((s) => <ShowCard key={s.id} s={s} />)}</div>}
+              <div className="mb-3 mt-8 flex items-end justify-between">
+                <h2 className="text-lg font-semibold">Coming up within 250 miles</h2>
+                <Link className="text-sm text-amber-300 hover:underline" to={`/search?near=${encodeURIComponent(applied)}&radius=250`}>See all {soon.data ? soon.data.total : ""} →</Link>
+              </div>
+              {soon.data && soon.data.hits.length === 0 && <p className="text-zinc-400">Nothing within 250 miles yet. <Link className="text-amber-300" to="/search">Search the whole country</Link>.</p>}
+              {soon.data && soon.data.hits.length > 0 && <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{soon.data.hits.map((s) => <ShowCard key={s.id} s={s} />)}</div>}
             </>
           )}
         </section>

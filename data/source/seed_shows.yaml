@@ -1,23 +1,5 @@
 # Hand-seeded major shows. Only add a show after checking the organizer's own page; last_verified is that date.
 # Merge new batches with: python data/merge_seed.py batch.yaml --write
-- name: The National Sports Collectors Convention 2026
-  series_id: nscc
-  start_date: 2026-07-29
-  end_date: 2026-08-02
-  venue: Donald E. Stephens Convention Center
-  city: Rosemont
-  state: IL
-  zip: '60018'
-  categories:
-  - sports
-  - tcg
-  - memorabilia
-  - multi
-  organizer: NSCC
-  url: https://nsccshow.com
-  source: seed
-  source_url: https://nsccshow.com
-  last_verified: null
 - name: Collect-A-Con Tampa
   start_date: 2027-01-09
   end_date: 2027-01-10
@@ -25,7 +7,9 @@
   city: Tampa
   state: FL
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -60,7 +44,9 @@
   city: Atlanta
   state: GA
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -99,7 +85,7 @@
   last_verified: 2026-12-04
   source: seed
   source_url: https://chicagosportsspectacular.com
-- name: The Pittsburgh Card Show (Cleveland)
+- name: The Ohio 1500 Card Show
   start_date: 2027-03-19
   end_date: 2027-03-21
   venue: I-X Center
@@ -123,7 +109,9 @@
   city: Las Vegas
   state: NV
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -152,7 +140,9 @@
   city: New Orleans
   state: LA
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -167,7 +157,9 @@
   city: Fort Lauderdale
   state: FL
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -185,7 +177,9 @@
   state: IL
   zip: '60018'
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -214,7 +208,9 @@
   city: Fort Worth
   state: TX
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -230,7 +226,9 @@
   city: Los Angeles
   state: CA
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -259,7 +257,9 @@
   city: Detroit
   state: MI
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -274,7 +274,9 @@
   city: Scottsdale
   state: AZ
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -283,13 +285,30 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '85258'
+- name: Detroit Sports Spectacular
+  start_date: '2027-05-21'
+  end_date: '2027-05-23'
+  city: Detroit
+  state: MI
+  categories:
+  - sports
+  - memorabilia
+  organizer: Chicago Sports Spectacular
+  url: https://chicagosportsspectacular.com
+  series_id: detroit-sports-spectacular
+  source: seed
+  source_url: https://chicagosportsspectacular.com
+  last_verified: '2026-12-04'
+  zip: '48208'
 - name: Collect-A-Con San Francisco (May)
   start_date: '2027-05-22'
   end_date: '2027-05-23'
   city: San Mateo
   state: CA
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -304,7 +323,9 @@
   city: Minneapolis
   state: MN
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -312,6 +333,7 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '55405'
+  venue: Minneapolis Convention Center
 - name: Heroes Convention 2027
   start_date: 2027-06-11
   end_date: 2027-06-13
@@ -372,7 +394,9 @@
   city: Houston
   state: TX
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -380,13 +404,16 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '77008'
+  venue: George R Brown Convention Center
 - name: Collect-A-Con San Antonio
   start_date: '2027-07-03'
   end_date: '2027-07-04'
   city: San Antonio
   state: TX
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -401,7 +428,9 @@
   city: Edison
   state: NJ
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -417,7 +446,9 @@
   city: Orlando
   state: FL
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -450,7 +481,9 @@
   city: Cleveland
   state: OH
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -458,6 +491,7 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '44103'
+  venue: Huntington Convention Center of Cleveland
 - name: ANA World's Fair of Money 2027
   start_date: 2027-08-10
   end_date: 2027-08-14
@@ -480,7 +514,9 @@
   city: Charlotte
   state: NC
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -488,13 +524,16 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '28204'
+  venue: Charlotte Convention Center
 - name: Collect-A-Con Denver
   start_date: '2027-08-21'
   end_date: '2027-08-22'
   city: Denver
   state: CO
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -502,13 +541,16 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '80208'
+  venue: Colorado Convention Center
 - name: Collect-A-Con Richmond
   start_date: '2027-08-28'
   end_date: '2027-08-29'
   city: Richmond
   state: VA
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -516,13 +558,16 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '23218'
+  venue: Greater Richmond Convention Center
 - name: Collect-A-Con Atlanta (Sep)
   start_date: '2027-09-11'
   end_date: '2027-09-12'
   city: Atlanta
   state: GA
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -530,6 +575,7 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '30305'
+  venue: Georgia World Congress Center
 - name: Northeast Sports Card Expo - Stamford (September)
   start_date: 2027-09-18
   end_date: 2027-09-19
@@ -551,7 +597,9 @@
   city: Kansas City
   state: MO
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -559,6 +607,7 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '64106'
+  venue: Kansas City Convention Center
 - name: Long Beach Expo (Fall 2027)
   start_date: 2027-09-23
   end_date: 2027-09-26
@@ -579,7 +628,9 @@
   city: Los Angeles
   state: CA
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -587,20 +638,25 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '90007'
+  venue: Los Angeles Convention Center
 - name: Collect-A-Con Chicago (Oct)
   start_date: '2027-10-09'
   end_date: '2027-10-10'
-  city: Chicago
+  city: Rosemont
   state: IL
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
   last_verified: '2026-12-04'
   source: seed
   source_url: https://collectaconusa.com/
-  zip: '60608'
+  zip: '60018'
+  venue: Donald E. Stephens Convention Center
+  address: 5555 N River Rd
 - name: Northeast Sports Card Expo - Portland ME (October)
   start_date: 2027-10-16
   end_date: 2027-10-17
@@ -622,7 +678,9 @@
   city: Dallas
   state: TX
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -634,10 +692,12 @@
 - name: Collect-A-Con San Francisco (Oct)
   start_date: '2027-10-23'
   end_date: '2027-10-24'
-  city: San Francisco
+  city: San Mateo
   state: CA
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -645,13 +705,16 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '94119'
+  venue: San Mateo County Convention Center
 - name: Collect-A-Con New Jersey (Nov)
   start_date: '2027-11-13'
   end_date: '2027-11-14'
   city: Edison
   state: NJ
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
@@ -659,6 +722,7 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: 08817
+  venue: NJ Expo Center
 - name: Collect-A-Con Houston (Nov)
   start_date: 2027-11-20
   end_date: 2027-11-21
@@ -666,7 +730,9 @@
   city: Houston
   state: TX
   categories:
-  - multi
+  - sports
+  - tcg
+  - comics
   organizer: Collect-A-Con
   url: https://collectaconusa.com/
   series_id: collect-a-con
