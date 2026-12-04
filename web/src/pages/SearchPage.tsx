@@ -2,6 +2,7 @@ import { useQuery } from "@tanstack/react-query";
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { BarChart } from "../components/BarChart";
+import { LocateButton } from "../components/LocateButton";
 import { MapView } from "../components/MapView";
 import { Select } from "../components/Select";
 import { ShowCard } from "../components/ShowCard";
@@ -30,8 +31,10 @@ export function SearchPage() {
     (cats.includes(c) ? cats.filter((x) => x !== c) : [...cats, c]).forEach((x) => n.append("category", x));
     setSp(n, { replace: true });
   };
-  const near = get("near");
-  const query = qs({ q: get("q"), near, radius: near ? get("radius", "50") : undefined, state: get("state"), when: get("when", "upcoming"), type: get("type"), category: cats, limit: 100 });
+  const near = get("near"), lat = get("lat"), lon = get("lon");
+  const located = !near && !!lat && !!lon;
+  const setNear = (v: string) => (v ? set({ near: v, lat: null, lon: null }) : set({ near: null }));
+  const query = qs({ q: get("q"), near, lat: located ? lat : undefined, lon: located ? lon : undefined, radius: near || located ? get("radius", "50") : undefined, state: get("state"), when: get("when", "upcoming"), type: get("type"), category: cats, limit: 100 });
   const res = useQuery({ queryKey: ["search", query], queryFn: ({ signal }) => api.search(query, signal), placeholderData: (p) => p });
   const states = useQuery({ queryKey: ["states"], queryFn: api.states });
   const stateOpts = [{ value: "", label: "All states" }, ...(states.data ?? []).map((s: StateCount) => ({ value: s.abbrev, label: s.name, hint: String(s.count) }))];
@@ -40,13 +43,14 @@ export function SearchPage() {
 
   return (
     <div className="space-y-5">
-      <form className="grid gap-2 sm:grid-cols-2 lg:grid-cols-6" onSubmit={(e) => { e.preventDefault(); set({ near: nearInput.trim() || null }); }}>
-        <input className="input lg:col-span-2" value={nearInput} onChange={(e) => setNearInput(e.target.value)} onBlur={() => set({ near: nearInput.trim() || null })} placeholder="ZIP or City, ST" aria-label="Near" />
+      <form className="grid gap-2 sm:grid-cols-2 lg:grid-cols-6" onSubmit={(e) => { e.preventDefault(); setNear(nearInput.trim()); }}>
+        <input className="input lg:col-span-2" value={nearInput} onChange={(e) => setNearInput(e.target.value)} onBlur={() => { if (nearInput.trim() !== near) setNear(nearInput.trim()); }} placeholder={located ? "Your location (type to change)" : "ZIP or City, ST"} aria-label="Near" />
         <Select label="Radius" value={get("radius", "50")} onChange={(v) => set({ radius: v })} options={RADII} />
         <Select label="When" value={get("when", "upcoming")} onChange={(v) => set({ when: v })} options={WHEN} />
         <Select label="State" value={get("state")} onChange={(v) => set({ state: v })} options={stateOpts} searchable />
         <input className="input" defaultValue={get("q")} onBlur={(e) => set({ q: e.target.value.trim() || null })} placeholder="Name, venue, promoter" aria-label="Keywords" />
       </form>
+      <LocateButton onLocated={(la, lo) => { setNearInput(""); set({ near: null, lat: la, lon: lo }); }} />
       <div className="flex flex-wrap gap-2" role="group" aria-label="Type">
         {[["", "Shows & auctions"], ["show", "Shows"], ["auction", "Auctions"]].map(([k, v]) => (
           <button key={k} type="button" aria-pressed={get("type") === k} onClick={() => set({ type: k || null })}
@@ -62,7 +66,7 @@ export function SearchPage() {
       {res.error && <p className="text-red-300">{(res.error as Error).message}</p>}
       {d && (
         <>
-          <p className="text-sm text-zinc-400" aria-live="polite">{d.total.toLocaleString()} results{d.center ? ` within ${d.radius_mi} mi of ${d.center.label}` : ""}</p>
+          <p className="text-sm text-zinc-400" aria-live="polite">{d.total.toLocaleString()} results{d.center ? ` within ${d.radius_mi} mi of ${d.center.kind === "coords" ? "your location" : d.center.label}` : ""}</p>
           {d.notice && <p className="card p-4 text-zinc-300">{d.notice}</p>}
           <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
             <div className="space-y-3 lg:max-h-[640px] lg:overflow-auto lg:pr-1 scroll-thin">

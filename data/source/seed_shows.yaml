@@ -1,5 +1,260 @@
 # Hand-seeded major shows. Only add a show after checking the organizer's own page; last_verified is that date.
 # Merge new batches with: python data/merge_seed.py batch.yaml --write
+- name: Collectors Mega Show
+  start_date: '2026-12-05'
+  end_date: '2026-12-05'
+  city: Syracuse
+  state: NY
+  categories:
+  - sports
+  - tcg
+  - memorabilia
+  url: https://nysfairgrounds.ny.gov/events/collectors-mega-show-113
+  series_id: collectors-mega-show-nys
+  last_verified: '2026-12-04'
+  venue: Horticulture Building, NYS Fairgrounds
+  admission: Adults $5; 12 and under free; early buyer entry 9:00am $20
+  table_count: 200
+  organizer: CNY Promotions
+  source: seed
+  source_url: https://nysfairgrounds.ny.gov/events/collectors-mega-show-113
+  zip: '13252'
+- name: Memphis Trading Card Fest
+  start_date: '2026-12-05'
+  end_date: '2026-12-06'
+  city: Memphis
+  state: TN
+  categories:
+  - multi
+  url: https://cardsandmoretour.com/upcoming-events/
+  series_id: cards-and-more-memphis
+  last_verified: '2026-12-04'
+  venue: Wolfchase Galleria Mall
+  source: seed
+  source_url: https://cardsandmoretour.com/upcoming-events/
+  zip: '38112'
+- name: The Philly Show Sports Card and Memorabilia Show
+  start_date: '2026-12-11'
+  end_date: '2026-12-13'
+  city: Oaks
+  state: PA
+  categories:
+  - sports
+  - memorabilia
+  url: https://phillyexpocenter.com/events/the-philly-show-sports-card-memorabilia-show-599-186-350-365-444/
+  series_id: the-philly-show
+  last_verified: '2026-12-04'
+  venue: Greater Philadelphia Expo Center
+  address: 100 Station Avenue
+  zip: '19456'
+  admission: Kids 10 and under free with paid adult; military 50% off
+  source: seed
+  source_url: https://phillyexpocenter.com/events/the-philly-show-sports-card-memorabilia-show-599-186-350-365-444/
+- name: Raleigh Holiday Classic (Tidewater Cards & Collectibles)
+  start_date: '2026-12-11'
+  end_date: '2026-12-13'
+  city: Raleigh
+  state: NC
+  categories:
+  - sports
+  - memorabilia
+  - comics
+  url: https://www.tidewatercardsandcollectibles.com/upcoming-shows
+  series_id: tidewater-cards-raleigh
+  last_verified: '2026-12-04'
+  venue: Dorton Arena, NC State Fairgrounds
+  organizer: Tidewater Cards & Collectibles
+  source: seed
+  source_url: https://www.tidewatercardsandcollectibles.com/upcoming-shows
+  zip: '27608'
+- name: Tampa Sports Card Show (Holiday Inn Westshore)
+  start_date: '2026-12-11'
+  end_date: '2026-12-12'
+  city: Tampa
+  state: FL
+  categories:
+  - sports
+  url: https://tampacardshow.com
+  series_id: tampa-sports-card-show
+  last_verified: '2026-12-04'
+  venue: Holiday Inn Tampa Westshore
+  address: 700 N. Westshore Blvd
+  zip: '33609'
+  admission: Free (Fri 2-8pm, Sat 9am-3pm)
+  organizer: Tampa Bay Sports Card Shows
+  source: seed
+  source_url: https://tampacardshow.com
+- name: Nashville Cards And More
+  start_date: '2026-12-12'
+  end_date: '2026-12-13'
+  city: Nashville
+  state: TN
+  categories:
+  - multi
+  url: https://cardsandmoretour.com/upcoming-events/
+  series_id: cards-and-more-nashville
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://cardsandmoretour.com/upcoming-events/
+  zip: '37222'
+- name: Raleigh TCG Con XV
+  start_date: '2026-12-18'
+  end_date: '2026-12-20'
+  city: Raleigh
+  state: NC
+  categories:
+  - tcg
+  - sports
+  url: https://ccs-raleigh.com
+  series_id: raleigh-tcg-con
+  last_verified: '2026-12-04'
+  venue: CCS Raleigh
+  address: 3801 Sumner Blvd
+  zip: '27616'
+  admission: Free entry and parking
+  organizer: CCS Raleigh
+  source: seed
+  source_url: https://ccs-raleigh.com
+- name: The Grail Card Expo (Novi)
+  start_date: '2026-12-19'
+  end_date: '2026-12-20'
+  city: Novi
+  state: MI
+  categories:
+  - tcg
+  - sports
+  url: https://www.thegrailcardexpo.com/
+  series_id: grail-card-expo
+  last_verified: '2026-12-04'
+  venue: Vibe Credit Union Showplace
+  address: 46100 Grand River Ave
+  admission: Free all day
+  table_count: 500
+  organizer: The Grail Card Expo
+  source: seed
+  source_url: https://www.thegrailcardexpo.com/
+  zip: '48376'
+- name: Atlanta Comic & Toy Exchange III
+  start_date: '2026-12-19'
+  end_date: '2026-12-20'
+  city: Stone Mountain
+  state: GA
+  categories:
+  - comics
+  url: https://charliescollectibleshow.com/events/
+  series_id: atlanta-comic-toy-exchange
+  last_verified: '2026-12-04'
+  venue: Charlie's Collectible Show
+  address: 6009 Memorial Dr, Unit 14
+  zip: '30083'
+  admission: Free
+  organizer: Charlie's Collectible Show
+  source: seed
+  source_url: https://charliescollectibleshow.com/events/
+- name: Syndicate Trade Show Orlando
+  start_date: '2026-12-19'
+  end_date: '2026-12-20'
+  city: Orlando
+  state: FL
+  categories:
+  - multi
+  url: https://syndicatetradeshow.com
+  series_id: syndicate-orlando
+  last_verified: '2026-12-04'
+  venue: Westgate Lakes Resort & Spa
+  address: 9500 Turkey Lake Rd
+  source: seed
+  source_url: https://syndicatetradeshow.com
+  zip: '32812'
+- name: Christmas Card Show
+  start_date: '2026-12-26'
+  end_date: '2026-12-27'
+  city: Stone Mountain
+  state: GA
+  categories:
+  - sports
+  url: https://charliescollectibleshow.com/events/
+  series_id: ccs-stone-mountain-card-show
+  last_verified: '2026-12-04'
+  venue: Charlie's Collectible Show
+  address: 6009 Memorial Dr, Unit 14
+  zip: '30083'
+  admission: Free
+  organizer: Charlie's Collectible Show
+  source: seed
+  source_url: https://charliescollectibleshow.com/events/
+- name: OK Collects Card Show (Jan 2027)
+  start_date: '2027-01-02'
+  end_date: '2027-01-03'
+  city: Oklahoma City
+  state: OK
+  categories:
+  - sports
+  - tcg
+  url: https://okcollects.com/
+  series_id: ok-collects
+  last_verified: '2026-12-04'
+  venue: Oklahoma City Convention Center
+  address: 100 Mick Cornett Drive
+  zip: '73109'
+  admission: 'At door: $10 standard 1-day, $20 VIP. Advance: $15 2-day VIP, $12 Sat
+    VIP, $6 Sun VIP, $6 Sat GA, $3 Sun GA. Kids 5 and under free with paid adult.'
+  table_count: 400
+  organizer: OK Collects
+  source: seed
+  source_url: https://okcollects.com/
+- name: GAS Card Show - Shawnee
+  start_date: '2027-01-08'
+  end_date: '2027-01-10'
+  city: Shawnee
+  state: KS
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-shawnee
+  last_verified: '2026-12-04'
+  venue: Old Bed Bath & Beyond Building
+  address: 15400 Shawnee Mission Pkwy
+  zip: '66217'
+  admission: Free
+  table_count: 200
+  source: seed
+  source_url: https://www.gas-shows.com
+- name: Austin Card Show (Winter)
+  start_date: '2027-01-08'
+  end_date: '2027-01-10'
+  city: Austin
+  state: TX
+  categories:
+  - sports
+  - tcg
+  - memorabilia
+  url: https://www.austincardshow.com/
+  series_id: austin-card-show
+  last_verified: '2026-12-04'
+  venue: Palmer Events Center
+  address: 900 Barton Springs Road
+  zip: '78704'
+  table_count: 600
+  source: seed
+  source_url: https://www.austincardshow.com/
+- name: Atlanta TCG Con XVI
+  start_date: '2027-01-08'
+  end_date: '2027-01-10'
+  city: Stone Mountain
+  state: GA
+  categories:
+  - tcg
+  url: https://charliescollectibleshow.com/events/atlanta-tcg-con-xvi/
+  series_id: atlanta-tcg-con
+  last_verified: '2026-12-04'
+  venue: Charlie's Collectible Show
+  address: 6009 Memorial Dr, Unit 14
+  zip: '30083'
+  admission: Free
+  organizer: Charlie's Collectible Show
+  source: seed
+  source_url: https://charliescollectibleshow.com/events/atlanta-tcg-con-xvi/
 - name: Collect-A-Con Tampa
   start_date: 2027-01-09
   end_date: 2027-01-10
@@ -37,6 +292,420 @@
   last_verified: 2026-12-04
   source: seed
   source_url: https://www.thehobbycardshow.com
+- name: Tampa Bay Card Show (Jan 2027)
+  start_date: '2027-01-11'
+  end_date: '2027-01-12'
+  city: Tampa
+  state: FL
+  categories:
+  - sports
+  - tcg
+  - comics
+  - memorabilia
+  url: https://tampacardshow.com
+  series_id: tampa-bay-card-show
+  last_verified: '2026-12-04'
+  table_count: 80
+  source: seed
+  source_url: https://tampacardshow.com
+  zip: '33606'
+- name: Wilmington Coin Show
+  start_date: '2027-01-14'
+  end_date: '2027-01-16'
+  city: New Castle
+  state: DE
+  categories:
+  - coins
+  url: https://sites.google.com/site/wilmingtoncoinclubofdelaware/wilmington-coin-show
+  series_id: wilmington-coin-show
+  last_verified: '2026-12-04'
+  venue: Nur Shrine Temple
+  address: 198 South DuPont Highway
+  zip: '19720'
+  admission: $5 adults 18+ (all 3 days); 17 and under free
+  table_count: 60
+  organizer: Wilmington Coin Club of Delaware
+  source: seed
+  source_url: https://sites.google.com/site/wilmingtoncoinclubofdelaware/wilmington-coin-show
+- name: New York International Numismatic Convention (NYINC)
+  start_date: '2027-01-14'
+  end_date: '2027-01-17'
+  city: New York
+  state: NY
+  categories:
+  - coins
+  url: https://nyinc.info
+  series_id: nyinc
+  last_verified: '2026-12-04'
+  venue: InterContinental New York Barclay Hotel
+  address: 111 East 48th Street
+  zip: '10017'
+  admission: Public 3-day pass (Fri-Sun) $30; Thursday preview $150
+  source: seed
+  source_url: https://nyinc.info
+- name: Boise Card Show (Nampa)
+  start_date: '2027-01-16'
+  end_date: '2027-01-16'
+  city: Nampa
+  state: ID
+  categories:
+  - multi
+  url: https://www.boisecardshow.com/shows
+  series_id: boise-card-show
+  last_verified: '2026-12-04'
+  venue: Nampa Civic Center
+  table_count: 165
+  organizer: Boise Card Show
+  source: seed
+  source_url: https://www.boisecardshow.com/shows
+  zip: '83651'
+- name: EC3CON January
+  start_date: '2027-01-17'
+  end_date: '2027-01-17'
+  city: Uncasville
+  state: CT
+  categories:
+  - tcg
+  - sports
+  - memorabilia
+  url: https://ec3con.com
+  series_id: ec3con
+  last_verified: '2026-12-04'
+  venue: Earth Expo Center, Mohegan Sun
+  address: 1 Mohegan Sun Blvd
+  zip: 06382
+  organizer: East Coast Collectibles (EC3CON)
+  source: seed
+  source_url: https://ec3con.com
+- name: The Syndicate Trade Show - Kansas City
+  start_date: '2027-01-23'
+  end_date: '2027-01-24'
+  city: Kansas City
+  state: MO
+  categories:
+  - tcg
+  - sports
+  - multi
+  url: https://syndicatetradeshow.com
+  series_id: syndicate-trade-show
+  last_verified: '2026-12-04'
+  venue: KCI Expo Center
+  address: 11730 NW Ambassador Dr
+  zip: '64153'
+  table_count: 200
+  organizer: The Syndicate Trade Show
+  source: seed
+  source_url: https://syndicatetradeshow.com
+- name: CCS Card Show XII
+  start_date: '2027-01-23'
+  end_date: '2027-01-24'
+  city: Stone Mountain
+  state: GA
+  categories:
+  - sports
+  url: https://charliescollectibleshow.com/events/
+  series_id: ccs-stone-mountain-card-show
+  last_verified: '2026-12-04'
+  venue: Charlie's Collectible Show
+  address: 6009 Memorial Dr, Unit 14
+  zip: '30083'
+  admission: Free
+  organizer: Charlie's Collectible Show
+  source: seed
+  source_url: https://charliescollectibleshow.com/events/
+- name: Wisconsin Card Show (Winter)
+  start_date: '2027-01-29'
+  end_date: '2027-01-31'
+  city: Milwaukee
+  state: WI
+  categories:
+  - sports
+  - tcg
+  url: https://www.wisconsincardshow.com
+  series_id: wisconsin-card-show
+  last_verified: '2026-12-04'
+  venue: Baird Center (South Building)
+  organizer: Wisconsin Card Show
+  source: seed
+  source_url: https://www.wisconsincardshow.com
+  zip: '53208'
+- name: GAS Card Show - Lee's Summit
+  start_date: '2027-01-29'
+  end_date: '2027-01-30'
+  city: Lee's Summit
+  state: MO
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-lees-summit
+  last_verified: '2026-12-04'
+  venue: The Pavilion at John Knox Village
+  address: 520 NW Murray Rd
+  zip: '64081'
+  admission: $5 daily / $8 weekend
+  table_count: 220
+  source: seed
+  source_url: https://www.gas-shows.com
+- name: The Waukesha Card Show
+  start_date: '2027-01-30'
+  end_date: '2027-01-30'
+  city: Waukesha
+  state: WI
+  categories:
+  - sports
+  - tcg
+  - memorabilia
+  url: https://waukeshacardshow.com
+  series_id: waukesha-card-show
+  last_verified: '2026-12-04'
+  venue: Waukesha Expo Center
+  address: 1000 Northview Rd
+  zip: '53188'
+  admission: $2; free ages 12 and under and for everyone after 2pm
+  source: seed
+  source_url: https://waukeshacardshow.com
+- name: New Mexico Card Show
+  start_date: '2027-01-30'
+  end_date: '2027-01-31'
+  city: Albuquerque
+  state: NM
+  categories:
+  - memorabilia
+  url: https://www.newmexicocardshow.com
+  series_id: new-mexico-card-show
+  last_verified: '2026-12-04'
+  venue: Expo New Mexico
+  address: 300 San Pedro NE
+  zip: '87108'
+  admission: Adults 18+ $5; kids free
+  organizer: New Mexico Card Show
+  source: seed
+  source_url: https://www.newmexicocardshow.com
+- name: Front Row Card Show Pasadena
+  start_date: '2027-01-30'
+  end_date: '2027-01-31'
+  city: Pasadena
+  state: CA
+  categories:
+  - sports
+  - tcg
+  - comics
+  - memorabilia
+  url: https://frontrowcardshow.com/collections/pasadena
+  series_id: front-row-card-show
+  last_verified: '2026-12-04'
+  venue: Pasadena Convention Center
+  address: 300 E. Green Street
+  zip: '91101'
+  admission: General $10 advance / $15 door; VIP early entry $20 (1 day) or $25 (2
+    days) advance; kids 10 & under free with adult
+  table_count: 770
+  organizer: Front Row Card Show
+  source: seed
+  source_url: https://frontrowcardshow.com/collections/pasadena
+- name: Syndicate Trade Show Alpharetta
+  start_date: '2027-01-30'
+  end_date: '2027-01-31'
+  city: Alpharetta
+  state: GA
+  categories:
+  - multi
+  url: https://syndicatetradeshow.com
+  series_id: syndicate-alpharetta
+  last_verified: '2026-12-04'
+  venue: The Metropolitan Club
+  address: 5895 Windward Pkwy
+  zip: '30005'
+  source: seed
+  source_url: https://syndicatetradeshow.com
+- name: Syndicate Trade Show Tampa
+  start_date: '2027-01-30'
+  end_date: '2027-01-31'
+  city: Tampa
+  state: FL
+  categories:
+  - multi
+  url: https://syndicatetradeshow.com
+  series_id: syndicate-tampa
+  last_verified: '2026-12-04'
+  venue: Embassy Suites by Hilton Tampa USF
+  address: 3705 Spectrum Blvd
+  zip: '33612'
+  source: seed
+  source_url: https://syndicatetradeshow.com
+- name: Pokemon/TCG Non-Sports Card Show (Waukesha)
+  start_date: '2027-01-31'
+  end_date: '2027-01-31'
+  city: Waukesha
+  state: WI
+  categories:
+  - tcg
+  url: https://waukeshacardshow.com
+  series_id: waukesha-card-show
+  last_verified: '2026-12-04'
+  venue: Waukesha Expo Center
+  address: 1000 Northview Rd
+  zip: '53188'
+  admission: $2; free ages 12 and under and for everyone after 2pm
+  source: seed
+  source_url: https://waukeshacardshow.com
+- name: Whitman Washington, DC Coin Expo
+  start_date: '2027-02-04'
+  end_date: '2027-02-06'
+  city: Washington
+  state: DC
+  categories:
+  - coins
+  url: https://whitmanexpo.com
+  series_id: whitman-expo
+  last_verified: '2026-12-04'
+  venue: Walter E. Washington Convention Center
+  address: 801 Allen Y. Lew Place NW
+  admission: Free
+  organizer: Whitman Expos
+  source: seed
+  source_url: https://whitmanexpo.com
+  zip: '20436'
+- name: The Ohio State Card Show
+  start_date: '2027-02-05'
+  end_date: '2027-02-06'
+  city: Columbus
+  state: OH
+  categories:
+  - sports
+  url: https://greeniesportscards.com
+  series_id: ohio-state-card-show
+  last_verified: '2026-12-04'
+  venue: Ohio Expo Center, Kasich Hall
+  address: 717 E 17th Ave
+  zip: '43211'
+  table_count: 300
+  source: seed
+  source_url: https://greeniesportscards.com
+- name: GAS Card Show - Shawnee
+  start_date: '2027-02-05'
+  end_date: '2027-02-07'
+  city: Shawnee
+  state: KS
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-shawnee
+  last_verified: '2026-12-04'
+  venue: Old Bed Bath & Beyond Building
+  address: 15400 Shawnee Mission Pkwy
+  zip: '66217'
+  admission: Free
+  table_count: 200
+  source: seed
+  source_url: https://www.gas-shows.com
+- name: The Grail Card Expo (Toledo)
+  start_date: '2027-02-06'
+  end_date: '2027-02-06'
+  city: Toledo
+  state: OH
+  categories:
+  - tcg
+  - sports
+  url: https://www.thegrailcardexpo.com/
+  series_id: grail-card-expo
+  last_verified: '2026-12-04'
+  venue: Glass City Center
+  address: 401 Jefferson Ave
+  admission: Free all day
+  table_count: 300
+  organizer: The Grail Card Expo
+  source: seed
+  source_url: https://www.thegrailcardexpo.com/
+  zip: '43608'
+- name: The Waukesha Card Show
+  start_date: '2027-02-13'
+  end_date: '2027-02-13'
+  city: Waukesha
+  state: WI
+  categories:
+  - sports
+  - tcg
+  - memorabilia
+  url: https://waukeshacardshow.com
+  series_id: waukesha-card-show
+  last_verified: '2026-12-04'
+  venue: Waukesha Expo Center
+  address: 1000 Northview Rd
+  zip: '53188'
+  admission: $2; free ages 12 and under and for everyone after 2pm
+  source: seed
+  source_url: https://waukeshacardshow.com
+- name: Washington State Toy Show - Bremerton
+  start_date: '2027-02-13'
+  end_date: '2027-02-13'
+  city: Bremerton
+  state: WA
+  categories:
+  - comics
+  - memorabilia
+  url: https://www.watoyshow.com/
+  series_id: washington-state-toy-show
+  last_verified: '2026-12-04'
+  venue: Kitsap Sun Pavilion, Kitsap County Fairgrounds and Events Center
+  address: 1200 NW Fairgrounds Road
+  admission: General $5 (after 10 am); Early Bird $10 (9 am); kids 12 and under free
+  source: seed
+  source_url: https://www.watoyshow.com/
+  zip: '98337'
+- name: West Coast Card Show - Sports Edition
+  start_date: '2027-02-18'
+  end_date: '2027-02-21'
+  city: Ontario
+  state: CA
+  categories:
+  - sports
+  url: https://www.westcoastcardshow.com/
+  series_id: west-coast-card-show
+  last_verified: '2026-12-04'
+  venue: Ontario Convention Center
+  address: 2000 E Convention Center Way
+  zip: '91764'
+  admission: Kids 13 and under free
+  organizer: West Coast Card Show
+  source: seed
+  source_url: https://www.westcoastcardshow.com/
+- name: GAS Card Show - Shawnee
+  start_date: '2027-02-19'
+  end_date: '2027-02-21'
+  city: Shawnee
+  state: KS
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-shawnee
+  last_verified: '2026-12-04'
+  venue: Old Bed Bath & Beyond Building
+  address: 15400 Shawnee Mission Pkwy
+  zip: '66217'
+  admission: Free
+  table_count: 200
+  source: seed
+  source_url: https://www.gas-shows.com
+- name: Denver Card Shows
+  start_date: '2027-02-19'
+  end_date: '2027-02-21'
+  city: Denver
+  state: CO
+  categories:
+  - sports
+  - tcg
+  - comics
+  - memorabilia
+  url: https://www.denvercardshows.com
+  series_id: denver-card-shows
+  last_verified: '2026-12-04'
+  admission: General admission free; VIP daily $20 online/$25 door; weekend VIP $75
+    online/$90 door
+  organizer: Denver Card Shows
+  source: seed
+  source_url: https://www.denvercardshows.com
+  zip: '80208'
 - name: Collect-A-Con Atlanta (Feb)
   start_date: 2027-02-20
   end_date: 2027-02-21
@@ -54,6 +723,72 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '30305'
+- name: Tampa Bay Card Show (Feb 2027)
+  start_date: '2027-02-26'
+  end_date: '2027-02-27'
+  city: Tampa
+  state: FL
+  categories:
+  - sports
+  - tcg
+  - comics
+  - memorabilia
+  url: https://tampacardshow.com
+  series_id: tampa-bay-card-show
+  last_verified: '2026-12-04'
+  table_count: 80
+  source: seed
+  source_url: https://tampacardshow.com
+  zip: '33606'
+- name: ANA National Money Show 2027
+  start_date: '2027-03-04'
+  end_date: '2027-03-06'
+  city: Virginia Beach
+  state: VA
+  categories:
+  - coins
+  url: https://www.money.org/nationalmoneyshow
+  series_id: ana-national-money-show
+  last_verified: '2026-12-04'
+  venue: Virginia Beach Convention Center
+  address: 1000 19th Street
+  admission: Thu-Fri $10 public; free for ANA members, under 12, military; free for
+    everyone Sat
+  organizer: American Numismatic Association
+  source: seed
+  source_url: https://www.money.org/nationalmoneyshow
+  zip: '23460'
+- name: NorthEast ComicCon (March)
+  start_date: '2027-03-05'
+  end_date: '2027-03-07'
+  city: Boxborough
+  state: MA
+  categories:
+  - comics
+  url: https://necomiccons.com
+  series_id: northeast-comiccon
+  last_verified: '2026-12-04'
+  venue: Boxboro Regency Hotel
+  address: 242 Adams Place
+  zip: 01719
+  source: seed
+  source_url: https://necomiccons.com
+- name: Trading Card Con Miami 2027
+  start_date: '2027-03-05'
+  end_date: '2027-03-07'
+  city: Miami
+  state: FL
+  categories:
+  - multi
+  url: https://tradingcardcon.com/2027-series/
+  series_id: trading-card-con
+  last_verified: '2026-12-04'
+  admission: Pre-sale single day $25->$20, weekend $50->$40, VIP weekend $100->$80
+    (series pricing)
+  organizer: Trading Card Con
+  source: seed
+  source_url: https://tradingcardcon.com/2027-series/
+  zip: '33134'
 - name: Long Beach Expo (Spring 2027)
   start_date: 2027-03-10
   end_date: 2027-03-14
@@ -68,6 +803,74 @@
   source: seed
   source_url: https://www.longbeachexpo.com/
   zip: '90813'
+- name: GAS Card Show - Shawnee
+  start_date: '2027-03-12'
+  end_date: '2027-03-14'
+  city: Shawnee
+  state: KS
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-shawnee
+  last_verified: '2026-12-04'
+  venue: Old Bed Bath & Beyond Building
+  address: 15400 Shawnee Mission Pkwy
+  zip: '66217'
+  admission: Free
+  table_count: 200
+  source: seed
+  source_url: https://www.gas-shows.com
+- name: Trading Card Con Orlando 2027
+  start_date: '2027-03-12'
+  end_date: '2027-03-14'
+  city: Orlando
+  state: FL
+  categories:
+  - multi
+  url: https://tradingcardcon.com/2027-series/
+  series_id: trading-card-con
+  last_verified: '2026-12-04'
+  admission: Pre-sale single day $25->$20, weekend $50->$40, VIP weekend $100->$80
+    (series pricing)
+  organizer: Trading Card Con
+  source: seed
+  source_url: https://tradingcardcon.com/2027-series/
+  zip: '32812'
+- name: The Waukesha Card Show
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Waukesha
+  state: WI
+  categories:
+  - sports
+  - tcg
+  - memorabilia
+  url: https://waukeshacardshow.com
+  series_id: waukesha-card-show
+  last_verified: '2026-12-04'
+  venue: Waukesha Expo Center
+  address: 1000 Northview Rd
+  zip: '53188'
+  admission: $2; free ages 12 and under and for everyone after 2pm
+  source: seed
+  source_url: https://waukeshacardshow.com
+- name: Washington State Toy Show - Vancouver (Ridgefield)
+  start_date: '2027-03-13'
+  end_date: '2027-03-14'
+  city: Ridgefield
+  state: WA
+  categories:
+  - comics
+  - memorabilia
+  url: https://www.watoyshow.com/
+  series_id: washington-state-toy-show
+  last_verified: '2026-12-04'
+  venue: Clark County Event Center
+  address: 17402 NE Delfel Rd
+  zip: '98642'
+  admission: General $5; Early Bird $10; kids 12 and under free; $8 parking
+  source: seed
+  source_url: https://www.watoyshow.com/
 - name: Chicago Sports Spectacular (March 2027)
   start_date: 2027-03-19
   end_date: 2027-03-21
@@ -134,6 +937,22 @@
   source: seed
   source_url: https://northeastcardexpo.com/calendar
   zip: '02170'
+- name: New Mexico Card Show
+  start_date: '2027-03-20'
+  end_date: '2027-03-21'
+  city: Albuquerque
+  state: NM
+  categories:
+  - sports
+  url: https://www.newmexicocardshow.com
+  series_id: new-mexico-card-show
+  last_verified: '2026-12-04'
+  venue: Marriott on Louisiana
+  admission: Adults 18+ $5; kids free
+  organizer: New Mexico Card Show
+  source: seed
+  source_url: https://www.newmexicocardshow.com
+  zip: '87102'
 - name: Collect-A-Con New Orleans
   start_date: '2027-03-27'
   end_date: '2027-03-28'
@@ -151,6 +970,40 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '70139'
+- name: EC3CON March (Easter weekend)
+  start_date: '2027-03-27'
+  end_date: '2027-03-27'
+  city: Uncasville
+  state: CT
+  categories:
+  - tcg
+  - sports
+  - memorabilia
+  url: https://ec3con.com
+  series_id: ec3con
+  last_verified: '2026-12-04'
+  venue: Earth Expo Center, Mohegan Sun
+  address: 1 Mohegan Sun Blvd
+  zip: 06382
+  organizer: East Coast Collectibles (EC3CON)
+  source: seed
+  source_url: https://ec3con.com
+- name: PNNA/WCC Spring Coin Show
+  start_date: '2027-04-02'
+  end_date: '2027-04-04'
+  city: Portland
+  state: OR
+  categories:
+  - coins
+  url: https://pdxcoinclub.org/portland-coin-show
+  series_id: pnna-spring-show
+  last_verified: '2026-12-04'
+  venue: Holiday Inn Portland at Columbia Riverfront
+  address: 909 N Hayden Island Drive
+  zip: '97217'
+  organizer: Willamette Coin Club / Pacific Northwest Numismatic Association
+  source: seed
+  source_url: https://pdxcoinclub.org/portland-coin-show
 - name: Collect-A-Con Miami-Fort Lauderdale
   start_date: '2027-04-03'
   end_date: '2027-04-04'
@@ -168,6 +1021,40 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '33310'
+- name: GAS Card Show - Lee's Summit
+  start_date: '2027-04-03'
+  end_date: '2027-04-04'
+  city: Lee's Summit
+  state: MO
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-lees-summit
+  last_verified: '2026-12-04'
+  venue: The Pavilion at John Knox Village
+  address: 520 NW Murray Rd
+  zip: '64081'
+  admission: $5 daily / $8 weekend
+  table_count: 220
+  source: seed
+  source_url: https://www.gas-shows.com
+- name: Washington State Toy Show - Everett
+  start_date: '2027-04-03'
+  end_date: '2027-04-03'
+  city: Everett
+  state: WA
+  categories:
+  - comics
+  - memorabilia
+  url: https://www.watoyshow.com/
+  series_id: washington-state-toy-show
+  last_verified: '2026-12-04'
+  venue: Edward D Hansen Conference Center
+  address: 2000 Hewitt Ave
+  zip: '98201'
+  admission: General $5; Early Bird $10; kids 12 and under free
+  source: seed
+  source_url: https://www.watoyshow.com/
 - name: Collect-A-Con Chicago (Apr)
   start_date: 2027-04-09
   end_date: 2027-04-11
@@ -186,6 +1073,79 @@
   last_verified: 2026-12-04
   source: seed
   source_url: https://collectaconusa.com/
+- name: Denver Card Shows
+  start_date: '2027-04-09'
+  end_date: '2027-04-11'
+  city: Denver
+  state: CO
+  categories:
+  - sports
+  - tcg
+  - comics
+  - memorabilia
+  url: https://www.denvercardshows.com
+  series_id: denver-card-shows
+  last_verified: '2026-12-04'
+  admission: General admission free; VIP daily $20 online/$25 door; weekend VIP $75
+    online/$90 door
+  organizer: Denver Card Shows
+  source: seed
+  source_url: https://www.denvercardshows.com
+  zip: '80208'
+- name: MSNS 70th Annual Spring Coin Show & Convention
+  start_date: '2027-04-09'
+  end_date: '2027-04-11'
+  city: Waterford Township
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/events/
+  series_id: msns-spring-convention
+  last_verified: '2026-12-04'
+  venue: Oakland Expo Center
+  address: 2212 Mall Dr. E
+  zip: '48328'
+  admission: Free admission and parking
+  organizer: Michigan State Numismatic Society
+  source: seed
+  source_url: https://michigancoinclub.org/events/
+- name: The Waukesha Card Show
+  start_date: '2027-04-10'
+  end_date: '2027-04-10'
+  city: Waukesha
+  state: WI
+  categories:
+  - sports
+  - tcg
+  - memorabilia
+  url: https://waukeshacardshow.com
+  series_id: waukesha-card-show
+  last_verified: '2026-12-04'
+  venue: Waukesha Expo Center
+  address: 1000 Northview Rd
+  zip: '53188'
+  admission: $2; free ages 12 and under and for everyone after 2pm
+  source: seed
+  source_url: https://waukeshacardshow.com
+- name: Derby City Card Show
+  start_date: '2027-04-15'
+  end_date: '2027-04-18'
+  city: Louisville
+  state: KY
+  categories:
+  - sports
+  - tcg
+  - memorabilia
+  url: https://www.derbycitycardshow.com/
+  series_id: derby-city-card-show
+  last_verified: '2026-12-04'
+  venue: Kentucky Exposition Center
+  address: 937 Phillips Lane
+  zip: '40209'
+  admission: GA $10/day (day-of only); VIP $75 for all four days (Thursday is VIP
+    only); parking $15/day
+  source: seed
+  source_url: https://www.derbycitycardshow.com/
 - name: Strongsville Sports Collectors Convention 2027 (Columbus)
   start_date: 2027-04-16
   end_date: 2027-04-18
@@ -202,6 +1162,23 @@
   last_verified: 2026-12-04
   source: seed
   source_url: https://strongsvillesports.com
+- name: GAS Card Show - Shawnee
+  start_date: '2027-04-16'
+  end_date: '2027-04-18'
+  city: Shawnee
+  state: KS
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-shawnee
+  last_verified: '2026-12-04'
+  venue: Old Bed Bath & Beyond Building
+  address: 15400 Shawnee Mission Pkwy
+  zip: '66217'
+  admission: Free
+  table_count: 200
+  source: seed
+  source_url: https://www.gas-shows.com
 - name: Collect-A-Con Dallas-Fort Worth
   start_date: '2027-04-17'
   end_date: '2027-04-18'
@@ -219,6 +1196,61 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '76102'
+- name: Katy / Space City Sports Card & Collectibles Show
+  start_date: '2027-04-17'
+  end_date: '2027-04-18'
+  city: Rosenberg
+  state: TX
+  categories:
+  - sports
+  - memorabilia
+  - tcg
+  - comics
+  url: https://katysportscardshow.com/
+  series_id: katy-sports-card-show
+  last_verified: '2026-12-04'
+  venue: Fort Bend Epicenter
+  admission: Free admission
+  organizer: Katy Sports Card and Collectibles Show
+  source: seed
+  source_url: https://katysportscardshow.com/
+  zip: '77471'
+- name: Central States Numismatic Society 88th Anniversary Convention
+  start_date: '2027-04-21'
+  end_date: '2027-04-24'
+  city: Schaumburg
+  state: IL
+  categories:
+  - coins
+  url: https://www.csns.org/convention
+  series_id: csns-convention
+  last_verified: '2026-12-04'
+  venue: Schaumburg Renaissance Hotel and Convention Center
+  address: 1551 North Thoreau Drive
+  zip: '60173'
+  admission: Daily pass $15; 3-day pass $30; free for CSNS members and youth 17 and
+    under
+  table_count: 415
+  organizer: Central States Numismatic Society
+  source: seed
+  source_url: https://www.csns.org/convention
+- name: GAS Card Show - Council Bluffs (April)
+  start_date: '2027-04-23'
+  end_date: '2027-04-25'
+  city: Council Bluffs
+  state: IA
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-council-bluffs
+  last_verified: '2026-12-04'
+  venue: The Mid-America Center
+  address: 1 Arena Way
+  zip: '51501'
+  admission: $5 daily / $8 weekend
+  table_count: 220
+  source: seed
+  source_url: https://www.gas-shows.com
 - name: Collect-A-Con Los Angeles (Apr)
   start_date: 2027-04-24
   end_date: 2027-04-25
@@ -236,6 +1268,22 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '90007'
+- name: Denver Coin Expo
+  start_date: '2027-04-29'
+  end_date: '2027-05-01'
+  city: Denver
+  state: CO
+  categories:
+  - coins
+  url: https://rockymtnexpos.com
+  series_id: denver-coin-expo
+  last_verified: '2026-12-04'
+  venue: National Western Complex
+  address: 4655 Humboldt Street
+  zip: '80216'
+  admission: Day pass $8; 3-day pass $12; ages 12 and under free; cash only
+  source: seed
+  source_url: https://rockymtnexpos.com
 - name: Northeast Sports Card Expo - Stamford (May)
   start_date: 2027-05-01
   end_date: 2027-05-02
@@ -251,6 +1299,37 @@
   source: seed
   source_url: https://northeastcardexpo.com/calendar
   zip: 06902
+- name: Indy Card Con
+  start_date: '2027-05-01'
+  end_date: '2027-05-02'
+  city: Indianapolis
+  state: IN
+  categories:
+  - multi
+  url: https://indycardcon.com
+  series_id: indy-card-con
+  last_verified: '2026-12-04'
+  venue: Indiana Convention Center
+  organizer: Trade River Cards
+  source: seed
+  source_url: https://indycardcon.com
+  zip: '46296'
+- name: Trading Card Con Atlanta 2027
+  start_date: '2027-05-07'
+  end_date: '2027-05-09'
+  city: Atlanta
+  state: GA
+  categories:
+  - multi
+  url: https://tradingcardcon.com/2027-series/
+  series_id: trading-card-con
+  last_verified: '2026-12-04'
+  admission: Pre-sale single day $25->$20, weekend $50->$40, VIP weekend $100->$80
+    (series pricing)
+  organizer: Trading Card Con
+  source: seed
+  source_url: https://tradingcardcon.com/2027-series/
+  zip: '30305'
 - name: Collect-A-Con Detroit
   start_date: '2027-05-08'
   end_date: '2027-05-09'
@@ -268,6 +1347,40 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '48208'
+- name: Washington State Toy Show - Puyallup
+  start_date: '2027-05-09'
+  end_date: '2027-05-09'
+  city: Puyallup
+  state: WA
+  categories:
+  - comics
+  - memorabilia
+  url: https://www.watoyshow.com/
+  series_id: washington-state-toy-show
+  last_verified: '2026-12-04'
+  venue: Washington State Fair Events Center
+  address: 110 9th Ave SW
+  zip: '98371'
+  admission: General $5; Early Bird $10; kids 12 and under free
+  source: seed
+  source_url: https://www.watoyshow.com/
+- name: West Coast Card Show - TCG Edition
+  start_date: '2027-05-14'
+  end_date: '2027-05-16'
+  city: Ontario
+  state: CA
+  categories:
+  - tcg
+  url: https://www.westcoastcardshow.com/
+  series_id: west-coast-card-show
+  last_verified: '2026-12-04'
+  venue: Ontario Convention Center
+  address: 2000 E Convention Center Way
+  zip: '91764'
+  admission: Kids 13 and under free
+  organizer: West Coast Card Show
+  source: seed
+  source_url: https://www.westcoastcardshow.com/
 - name: Collect-A-Con Phoenix
   start_date: '2027-05-15'
   end_date: '2027-05-16'
@@ -285,21 +1398,58 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '85258'
+- name: GAS Card Show - Independence
+  start_date: '2027-05-15'
+  end_date: '2027-05-16'
+  city: Independence
+  state: MO
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-independence
+  last_verified: '2026-12-04'
+  venue: Stoney Creek Hotel Conference Center
+  address: 18011 Bass Pro Dr
+  zip: '64055'
+  admission: Free
+  table_count: 180
+  source: seed
+  source_url: https://www.gas-shows.com
 - name: Detroit Sports Spectacular
   start_date: '2027-05-21'
   end_date: '2027-05-23'
-  city: Detroit
+  city: Novi
   state: MI
   categories:
   - sports
   - memorabilia
-  organizer: Chicago Sports Spectacular
-  url: https://chicagosportsspectacular.com
+  url: https://www.detroitsportsspectacular.com
   series_id: detroit-sports-spectacular
-  source: seed
-  source_url: https://chicagosportsspectacular.com
   last_verified: '2026-12-04'
-  zip: '48208'
+  venue: Vibe Credit Union Showplace
+  address: 46100 Grand River Ave.
+  zip: '48374'
+  admission: Fri adults $15 (Sneak Peek from 1pm $30); Sat/Sun adults $20/day; kids
+    10 and under $10; 5 and under free
+  source: seed
+  source_url: https://www.detroitsportsspectacular.com
+- name: GAS Card Show - Shawnee
+  start_date: '2027-05-21'
+  end_date: '2027-05-23'
+  city: Shawnee
+  state: KS
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-shawnee
+  last_verified: '2026-12-04'
+  venue: Old Bed Bath & Beyond Building
+  address: 15400 Shawnee Mission Pkwy
+  zip: '66217'
+  admission: Free
+  table_count: 200
+  source: seed
+  source_url: https://www.gas-shows.com
 - name: Collect-A-Con San Francisco (May)
   start_date: '2027-05-22'
   end_date: '2027-05-23'
@@ -317,6 +1467,58 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '94403'
+- name: The Waukesha Card Show
+  start_date: '2027-05-22'
+  end_date: '2027-05-22'
+  city: Waukesha
+  state: WI
+  categories:
+  - sports
+  - tcg
+  - memorabilia
+  url: https://waukeshacardshow.com
+  series_id: waukesha-card-show
+  last_verified: '2026-12-04'
+  venue: Waukesha Expo Center
+  address: 1000 Northview Rd
+  zip: '53188'
+  admission: $2; free ages 12 and under and for everyone after 2pm
+  source: seed
+  source_url: https://waukeshacardshow.com
+- name: GAS Card Show - St. Charles
+  start_date: '2027-05-28'
+  end_date: '2027-05-30'
+  city: St. Charles
+  state: MO
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-st-charles
+  last_verified: '2026-12-04'
+  venue: St. Charles Convention Center
+  address: 1 Convention Center Blvd
+  zip: '63303'
+  admission: $10 daily / $40 VIP (Sunday free)
+  table_count: 350
+  source: seed
+  source_url: https://www.gas-shows.com
+- name: New Mexico Card Show
+  start_date: '2027-05-29'
+  end_date: '2027-05-30'
+  city: Albuquerque
+  state: NM
+  categories:
+  - memorabilia
+  url: https://www.newmexicocardshow.com
+  series_id: new-mexico-card-show
+  last_verified: '2026-12-04'
+  venue: Expo New Mexico
+  address: 300 San Pedro NE
+  zip: '87108'
+  admission: Adults 18+ $5; kids free
+  organizer: New Mexico Card Show
+  source: seed
+  source_url: https://www.newmexicocardshow.com
 - name: Collect-A-Con Minneapolis
   start_date: '2027-06-05'
   end_date: '2027-06-06'
@@ -334,6 +1536,23 @@
   source_url: https://collectaconusa.com/
   zip: '55405'
   venue: Minneapolis Convention Center
+- name: OK Collects Card Show (Jun 2027)
+  start_date: '2027-06-05'
+  end_date: '2027-06-06'
+  city: Oklahoma City
+  state: OK
+  categories:
+  - sports
+  - tcg
+  url: https://okcollects.com/
+  series_id: ok-collects
+  last_verified: '2026-12-04'
+  venue: Oklahoma City Convention Center
+  address: 100 Mick Cornett Drive
+  zip: '73109'
+  organizer: OK Collects
+  source: seed
+  source_url: https://okcollects.com/
 - name: Heroes Convention 2027
   start_date: 2027-06-11
   end_date: 2027-06-13
@@ -353,6 +1572,89 @@
   last_verified: 2026-12-04
   source: seed
   source_url: https://www.heroesonline.com/heroescon
+- name: Austin Card Show (Summer)
+  start_date: '2027-06-11'
+  end_date: '2027-06-13'
+  city: Austin
+  state: TX
+  categories:
+  - sports
+  - tcg
+  - memorabilia
+  url: https://www.austincardshow.com/
+  series_id: austin-card-show
+  last_verified: '2026-12-04'
+  venue: Palmer Events Center
+  address: 900 Barton Springs Road
+  zip: '78704'
+  table_count: 600
+  source: seed
+  source_url: https://www.austincardshow.com/
+- name: Texas Numismatic Association Coin & Currency Show
+  start_date: '2027-06-11'
+  end_date: '2027-06-13'
+  city: Fort Worth
+  state: TX
+  categories:
+  - coins
+  url: https://texasnumismatics.org
+  series_id: tna-coin-show
+  last_verified: '2026-12-04'
+  venue: Will Rogers Memorial Center
+  table_count: 100
+  organizer: Texas Numismatic Association
+  source: seed
+  source_url: https://texasnumismatics.org
+  zip: '76102'
+- name: Maryland Toy Expo
+  start_date: '2027-06-12'
+  end_date: '2027-06-13'
+  city: Lutherville-Timonium
+  state: MD
+  categories:
+  - tcg
+  - comics
+  url: https://www.marylandtoyexpo.com
+  series_id: maryland-toy-expo
+  last_verified: '2026-12-04'
+  venue: Maryland State Fairgrounds, Exhibition Hall & 4-H Building
+  address: 2200 York Rd
+  zip: '21093'
+  admission: Ages 5 and under free; adult price not yet listed
+  organizer: Rocket Firing Productions, LLC
+  source: seed
+  source_url: https://www.marylandtoyexpo.com
+- name: GAS Card Show - Lee's Summit
+  start_date: '2027-06-12'
+  end_date: '2027-06-13'
+  city: Lee's Summit
+  state: MO
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-lees-summit
+  last_verified: '2026-12-04'
+  venue: The Pavilion at John Knox Village
+  address: 520 NW Murray Rd
+  zip: '64081'
+  admission: $5 daily / $8 weekend
+  table_count: 220
+  source: seed
+  source_url: https://www.gas-shows.com
+- name: Whitman Raleigh Money Expo
+  start_date: '2027-06-17'
+  end_date: '2027-06-19'
+  city: Raleigh
+  state: NC
+  categories:
+  - coins
+  url: https://whitmanexpo.com
+  series_id: whitman-expo
+  last_verified: '2026-12-04'
+  organizer: Whitman Expos
+  source: seed
+  source_url: https://whitmanexpo.com
+  zip: '27608'
 - name: Northeast Sports Card Expo - Marlborough (June)
   start_date: 2027-06-18
   end_date: 2027-06-20
@@ -369,6 +1671,43 @@
   source: seed
   source_url: https://northeastcardexpo.com/calendar
   zip: '01752'
+- name: EC3CON June (Father's Day weekend)
+  start_date: '2027-06-19'
+  end_date: '2027-06-20'
+  city: Uncasville
+  state: CT
+  categories:
+  - tcg
+  - sports
+  - memorabilia
+  url: https://ec3con.com
+  series_id: ec3con
+  last_verified: '2026-12-04'
+  venue: Earth Expo Center, Mohegan Sun
+  address: 1 Mohegan Sun Blvd
+  zip: 06382
+  organizer: East Coast Collectibles (EC3CON)
+  source: seed
+  source_url: https://ec3con.com
+- name: Katy / Space City Sports Card & Collectibles Show
+  start_date: '2027-06-19'
+  end_date: '2027-06-20'
+  city: Katy
+  state: TX
+  categories:
+  - sports
+  - memorabilia
+  - tcg
+  - comics
+  url: https://katysportscardshow.com/
+  series_id: katy-sports-card-show
+  last_verified: '2026-12-04'
+  venue: Katy Merrell Center
+  admission: Free admission
+  organizer: Katy Sports Card and Collectibles Show
+  source: seed
+  source_url: https://katysportscardshow.com/
+  zip: '77491'
 - name: Fanatics Fest NYC 2027
   start_date: 2027-06-24
   end_date: 2027-06-27
@@ -388,6 +1727,42 @@
   source: seed
   source_url: https://www.fanaticsfest.com
   zip: '10112'
+- name: GAS Card Show - Shawnee
+  start_date: '2027-06-25'
+  end_date: '2027-06-27'
+  city: Shawnee
+  state: KS
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-shawnee
+  last_verified: '2026-12-04'
+  venue: Old Bed Bath & Beyond Building
+  address: 15400 Shawnee Mission Pkwy
+  zip: '66217'
+  admission: Free
+  table_count: 200
+  source: seed
+  source_url: https://www.gas-shows.com
+- name: Denver Card Shows
+  start_date: '2027-06-25'
+  end_date: '2027-06-27'
+  city: Denver
+  state: CO
+  categories:
+  - sports
+  - tcg
+  - comics
+  - memorabilia
+  url: https://www.denvercardshows.com
+  series_id: denver-card-shows
+  last_verified: '2026-12-04'
+  admission: General admission free; VIP daily $20 online/$25 door; weekend VIP $75
+    online/$90 door
+  organizer: Denver Card Shows
+  source: seed
+  source_url: https://www.denvercardshows.com
+  zip: '80208'
 - name: Collect-A-Con Houston (Jun)
   start_date: '2027-06-26'
   end_date: '2027-06-27'
@@ -405,6 +1780,37 @@
   source_url: https://collectaconusa.com/
   zip: '77008'
   venue: George R Brown Convention Center
+- name: NorthEast Collectibles Extravaganza (June)
+  start_date: '2027-06-26'
+  end_date: '2027-06-27'
+  city: Boxborough
+  state: MA
+  categories:
+  - multi
+  url: https://necomiccons.com
+  series_id: northeast-collectibles-extravaganza
+  last_verified: '2026-12-04'
+  venue: Boxboro Regency Hotel
+  address: 242 Adams Place
+  zip: 01719
+  source: seed
+  source_url: https://necomiccons.com
+- name: Montana Card Show (Billings Fun Con)
+  start_date: '2027-06-26'
+  end_date: '2027-06-27'
+  city: Billings
+  state: MT
+  categories:
+  - multi
+  url: https://www.tickettailor.com/events/montanafuncon/2410177
+  series_id: montana-fun-con-card-show
+  last_verified: '2026-12-04'
+  venue: Montana Pavilion, MetraPark
+  admission: Free to the public
+  organizer: Montana Fun Con
+  source: seed
+  source_url: https://www.tickettailor.com/events/montanafuncon/2410177
+  zip: '59103'
 - name: Collect-A-Con San Antonio
   start_date: '2027-07-03'
   end_date: '2027-07-04'
@@ -439,6 +1845,91 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: 08817
+- name: GAS Card Show - Independence
+  start_date: '2027-07-10'
+  end_date: '2027-07-11'
+  city: Independence
+  state: MO
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-independence
+  last_verified: '2026-12-04'
+  venue: Stoney Creek Hotel Conference Center
+  address: 18011 Bass Pro Dr
+  zip: '64055'
+  admission: Free
+  table_count: 180
+  source: seed
+  source_url: https://www.gas-shows.com
+- name: West Coast Card Show (Anaheim, July 2027)
+  start_date: '2027-07-15'
+  end_date: '2027-07-18'
+  city: Anaheim
+  state: CA
+  categories:
+  - multi
+  url: https://www.westcoastcardshow.com/
+  series_id: west-coast-card-show
+  last_verified: '2026-12-04'
+  venue: Anaheim Convention Center
+  address: 800 W Katella Ave
+  zip: '92802'
+  admission: Kids 13 and under free
+  organizer: West Coast Card Show
+  source: seed
+  source_url: https://www.westcoastcardshow.com/
+- name: GAS Card Show - Shawnee
+  start_date: '2027-07-16'
+  end_date: '2027-07-18'
+  city: Shawnee
+  state: KS
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-shawnee
+  last_verified: '2026-12-04'
+  venue: Old Bed Bath & Beyond Building
+  address: 15400 Shawnee Mission Pkwy
+  zip: '66217'
+  admission: Free
+  table_count: 200
+  source: seed
+  source_url: https://www.gas-shows.com
+- name: New Mexico Card Show
+  start_date: '2027-07-17'
+  end_date: '2027-07-18'
+  city: Albuquerque
+  state: NM
+  categories:
+  - memorabilia
+  url: https://www.newmexicocardshow.com
+  series_id: new-mexico-card-show
+  last_verified: '2026-12-04'
+  venue: Expo New Mexico
+  address: 300 San Pedro NE
+  zip: '87108'
+  admission: Adults 18+ $5; kids free
+  organizer: New Mexico Card Show
+  source: seed
+  source_url: https://www.newmexicocardshow.com
+- name: Road to the National (GAS Card Shows)
+  start_date: '2027-07-23'
+  end_date: '2027-07-25'
+  city: Council Bluffs
+  state: IA
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: road-to-the-national
+  last_verified: '2026-12-04'
+  venue: The Mid-America Center
+  address: 1 Arena Way
+  zip: '51501'
+  admission: $5 daily / $10 weekend; VIP $20
+  table_count: 600
+  source: seed
+  source_url: https://www.gas-shows.com
 - name: Collect-A-Con Orlando
   start_date: 2027-07-24
   end_date: 2027-07-25
@@ -492,6 +1983,23 @@
   source_url: https://collectaconusa.com/
   zip: '44103'
   venue: Huntington Convention Center of Cleveland
+- name: GAS Card Show - Shawnee
+  start_date: '2027-08-06'
+  end_date: '2027-08-08'
+  city: Shawnee
+  state: KS
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-shawnee
+  last_verified: '2026-12-04'
+  venue: Old Bed Bath & Beyond Building
+  address: 15400 Shawnee Mission Pkwy
+  zip: '66217'
+  admission: Free
+  table_count: 200
+  source: seed
+  source_url: https://www.gas-shows.com
 - name: ANA World's Fair of Money 2027
   start_date: 2027-08-10
   end_date: 2027-08-14
@@ -508,6 +2016,22 @@
   last_verified: 2026-12-04
   source: seed
   source_url: https://www.money.org/worldsfairofmoney/
+- name: Terrificon
+  start_date: '2027-08-13'
+  end_date: '2027-08-15'
+  city: Uncasville
+  state: CT
+  categories:
+  - comics
+  - memorabilia
+  url: https://www.terrificon.com
+  series_id: terrificon
+  last_verified: '2026-12-04'
+  venue: Mohegan Sun Earth Expo Center
+  organizer: Big Fedora Marketing, LLC
+  source: seed
+  source_url: https://www.terrificon.com
+  zip: 06382
 - name: Collect-A-Con Charlotte
   start_date: '2027-08-14'
   end_date: '2027-08-15'
@@ -525,6 +2049,25 @@
   source_url: https://collectaconusa.com/
   zip: '28204'
   venue: Charlotte Convention Center
+- name: Katy / Space City Sports Card & Collectibles Show
+  start_date: '2027-08-14'
+  end_date: '2027-08-15'
+  city: Katy
+  state: TX
+  categories:
+  - sports
+  - memorabilia
+  - tcg
+  - comics
+  url: https://katysportscardshow.com/
+  series_id: katy-sports-card-show
+  last_verified: '2026-12-04'
+  venue: Katy Merrell Center
+  admission: Free admission
+  organizer: Katy Sports Card and Collectibles Show
+  source: seed
+  source_url: https://katysportscardshow.com/
+  zip: '77491'
 - name: Collect-A-Con Denver
   start_date: '2027-08-21'
   end_date: '2027-08-22'
@@ -542,6 +2085,42 @@
   source_url: https://collectaconusa.com/
   zip: '80208'
   venue: Colorado Convention Center
+- name: GAS Card Show - Lee's Summit
+  start_date: '2027-08-21'
+  end_date: '2027-08-22'
+  city: Lee's Summit
+  state: MO
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-lees-summit
+  last_verified: '2026-12-04'
+  venue: The Pavilion at John Knox Village
+  address: 520 NW Murray Rd
+  zip: '64081'
+  admission: $5 daily / $8 weekend
+  table_count: 220
+  source: seed
+  source_url: https://www.gas-shows.com
+- name: Denver Card Shows
+  start_date: '2027-08-27'
+  end_date: '2027-08-29'
+  city: Denver
+  state: CO
+  categories:
+  - sports
+  - tcg
+  - comics
+  - memorabilia
+  url: https://www.denvercardshows.com
+  series_id: denver-card-shows
+  last_verified: '2026-12-04'
+  admission: General admission free; VIP daily $20 online/$25 door; weekend VIP $75
+    online/$90 door
+  organizer: Denver Card Shows
+  source: seed
+  source_url: https://www.denvercardshows.com
+  zip: '80208'
 - name: Collect-A-Con Richmond
   start_date: '2027-08-28'
   end_date: '2027-08-29'
@@ -559,6 +2138,24 @@
   source_url: https://collectaconusa.com/
   zip: '23218'
   venue: Greater Richmond Convention Center
+- name: EC3CON September (Labor Day weekend)
+  start_date: '2027-09-04'
+  end_date: '2027-09-05'
+  city: Uncasville
+  state: CT
+  categories:
+  - tcg
+  - sports
+  - memorabilia
+  url: https://ec3con.com
+  series_id: ec3con
+  last_verified: '2026-12-04'
+  venue: Earth Expo Center, Mohegan Sun
+  address: 1 Mohegan Sun Blvd
+  zip: 06382
+  organizer: East Coast Collectibles (EC3CON)
+  source: seed
+  source_url: https://ec3con.com
 - name: Collect-A-Con Atlanta (Sep)
   start_date: '2027-09-11'
   end_date: '2027-09-12'
@@ -576,6 +2173,39 @@
   source_url: https://collectaconusa.com/
   zip: '30305'
   venue: Georgia World Congress Center
+- name: GAS Card Show - St. Charles
+  start_date: '2027-09-17'
+  end_date: '2027-09-19'
+  city: St. Charles
+  state: MO
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-st-charles
+  last_verified: '2026-12-04'
+  venue: St. Charles Convention Center
+  address: 1 Convention Center Blvd
+  zip: '63303'
+  admission: $10 daily / $25 VIP
+  table_count: 350
+  source: seed
+  source_url: https://www.gas-shows.com
+- name: Trading Card Con Charlotte 2027
+  start_date: '2027-09-17'
+  end_date: '2027-09-19'
+  city: Charlotte
+  state: NC
+  categories:
+  - multi
+  url: https://tradingcardcon.com/2027-series/
+  series_id: trading-card-con
+  last_verified: '2026-12-04'
+  admission: Pre-sale single day $25->$20, weekend $50->$40, VIP weekend $100->$80
+    (series pricing)
+  organizer: Trading Card Con
+  source: seed
+  source_url: https://tradingcardcon.com/2027-series/
+  zip: '28204'
 - name: Northeast Sports Card Expo - Stamford (September)
   start_date: 2027-09-18
   end_date: 2027-09-19
@@ -608,6 +2238,23 @@
   source_url: https://collectaconusa.com/
   zip: '64106'
   venue: Kansas City Convention Center
+- name: OK Collects Card Show (Sep 2027)
+  start_date: '2027-09-18'
+  end_date: '2027-09-19'
+  city: Oklahoma City
+  state: OK
+  categories:
+  - sports
+  - tcg
+  url: https://okcollects.com/
+  series_id: ok-collects
+  last_verified: '2026-12-04'
+  venue: Oklahoma City Convention Center
+  address: 100 Mick Cornett Drive
+  zip: '73109'
+  organizer: OK Collects
+  source: seed
+  source_url: https://okcollects.com/
 - name: Long Beach Expo (Fall 2027)
   start_date: 2027-09-23
   end_date: 2027-09-26
@@ -622,6 +2269,20 @@
   source: seed
   source_url: https://www.longbeachexpo.com/
   zip: '90813'
+- name: Baltimore Comic-Con
+  start_date: '2027-09-24'
+  end_date: '2027-09-26'
+  city: Baltimore
+  state: MD
+  categories:
+  - comics
+  url: https://www.baltimorecomiccon.com/
+  series_id: baltimore-comic-con
+  last_verified: '2026-12-04'
+  admission: Kids 10 and under free with paid adult
+  source: seed
+  source_url: https://www.baltimorecomiccon.com/
+  zip: '21201'
 - name: Collect-A-Con Los Angeles (Sep)
   start_date: '2027-09-25'
   end_date: '2027-09-26'
@@ -639,6 +2300,68 @@
   source_url: https://collectaconusa.com/
   zip: '90007'
   venue: Los Angeles Convention Center
+- name: NorthEast Collectibles Extravaganza (September)
+  start_date: '2027-09-25'
+  end_date: '2027-09-26'
+  city: Boxborough
+  state: MA
+  categories:
+  - multi
+  url: https://necomiccons.com
+  series_id: northeast-collectibles-extravaganza
+  last_verified: '2026-12-04'
+  venue: Boxboro Regency Hotel
+  address: 242 Adams Place
+  zip: 01719
+  source: seed
+  source_url: https://necomiccons.com
+- name: Whitman Baltimore Coin Expo
+  start_date: '2027-10-07'
+  end_date: '2027-10-09'
+  city: Baltimore
+  state: MD
+  categories:
+  - coins
+  url: https://whitmanexpo.com
+  series_id: whitman-expo
+  last_verified: '2026-12-04'
+  organizer: Whitman Expos
+  source: seed
+  source_url: https://whitmanexpo.com
+  zip: '21201'
+- name: GAS Card Show - Council Bluffs (October)
+  start_date: '2027-10-08'
+  end_date: '2027-10-10'
+  city: Council Bluffs
+  state: IA
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-council-bluffs
+  last_verified: '2026-12-04'
+  venue: The Mid-America Center
+  address: 1 Arena Way
+  zip: '51501'
+  admission: $5 daily / $10 weekend
+  table_count: 400
+  source: seed
+  source_url: https://www.gas-shows.com
+- name: Trading Card Con Nashville 2027
+  start_date: '2027-10-08'
+  end_date: '2027-10-10'
+  city: Nashville
+  state: TN
+  categories:
+  - multi
+  url: https://tradingcardcon.com/2027-series/
+  series_id: trading-card-con
+  last_verified: '2026-12-04'
+  admission: Pre-sale single day $25->$20, weekend $50->$40, VIP weekend $100->$80
+    (series pricing)
+  organizer: Trading Card Con
+  source: seed
+  source_url: https://tradingcardcon.com/2027-series/
+  zip: '37222'
 - name: Collect-A-Con Chicago (Oct)
   start_date: '2027-10-09'
   end_date: '2027-10-10'
@@ -657,6 +2380,23 @@
   zip: '60018'
   venue: Donald E. Stephens Convention Center
   address: 5555 N River Rd
+- name: New Mexico Card Show
+  start_date: '2027-10-09'
+  end_date: '2027-10-10'
+  city: Albuquerque
+  state: NM
+  categories:
+  - memorabilia
+  url: https://www.newmexicocardshow.com
+  series_id: new-mexico-card-show
+  last_verified: '2026-12-04'
+  venue: Expo New Mexico
+  address: 300 San Pedro NE
+  zip: '87108'
+  admission: Adults 18+ $5; kids free
+  organizer: New Mexico Card Show
+  source: seed
+  source_url: https://www.newmexicocardshow.com
 - name: Northeast Sports Card Expo - Portland ME (October)
   start_date: 2027-10-16
   end_date: 2027-10-17
@@ -689,6 +2429,25 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '75204'
+- name: Denver Card Shows
+  start_date: '2027-10-22'
+  end_date: '2027-10-24'
+  city: Denver
+  state: CO
+  categories:
+  - sports
+  - tcg
+  - comics
+  - memorabilia
+  url: https://www.denvercardshows.com
+  series_id: denver-card-shows
+  last_verified: '2026-12-04'
+  admission: General admission free; VIP daily $20 online/$25 door; weekend VIP $75
+    online/$90 door
+  organizer: Denver Card Shows
+  source: seed
+  source_url: https://www.denvercardshows.com
+  zip: '80208'
 - name: Collect-A-Con San Francisco (Oct)
   start_date: '2027-10-23'
   end_date: '2027-10-24'
@@ -706,6 +2465,75 @@
   source_url: https://collectaconusa.com/
   zip: '94119'
   venue: San Mateo County Convention Center
+- name: GAS Card Show - Lee's Summit
+  start_date: '2027-10-23'
+  end_date: '2027-10-24'
+  city: Lee's Summit
+  state: MO
+  categories:
+  - multi
+  url: https://www.gas-shows.com
+  series_id: gas-card-shows-lees-summit
+  last_verified: '2026-12-04'
+  venue: The Pavilion at John Knox Village
+  address: 520 NW Murray Rd
+  zip: '64081'
+  admission: $5 daily / $8 weekend
+  table_count: 220
+  source: seed
+  source_url: https://www.gas-shows.com
+- name: Katy / Space City Sports Card & Collectibles Show
+  start_date: '2027-10-23'
+  end_date: '2027-10-24'
+  city: Rosenberg
+  state: TX
+  categories:
+  - sports
+  - memorabilia
+  - tcg
+  - comics
+  url: https://katysportscardshow.com/
+  series_id: katy-sports-card-show
+  last_verified: '2026-12-04'
+  venue: Fort Bend Epicenter
+  admission: Free admission
+  organizer: Katy Sports Card and Collectibles Show
+  source: seed
+  source_url: https://katysportscardshow.com/
+  zip: '77471'
+- name: West Coast Card Show (Ontario, October 2027)
+  start_date: '2027-10-28'
+  end_date: '2027-10-31'
+  city: Ontario
+  state: CA
+  categories:
+  - multi
+  url: https://www.westcoastcardshow.com/
+  series_id: west-coast-card-show
+  last_verified: '2026-12-04'
+  venue: Ontario Convention Center
+  address: 2000 E Convention Center Way
+  zip: '91764'
+  admission: Kids 13 and under free
+  organizer: West Coast Card Show
+  source: seed
+  source_url: https://www.westcoastcardshow.com/
+- name: Trading Card Con Tampa 2027
+  start_date: '2027-11-12'
+  end_date: '2027-11-14'
+  city: Tampa
+  state: FL
+  categories:
+  - multi
+  url: https://tradingcardcon.com/2027-series/
+  series_id: trading-card-con
+  last_verified: '2026-12-04'
+  admission: Pre-sale single day $25->$20, weekend $50->$40, VIP weekend $100->$80
+    (series pricing)
+  organizer: Trading Card Con
+  source: seed
+  source_url: https://tradingcardcon.com/2027-series/
+  zip: '33606'
 - name: Collect-A-Con New Jersey (Nov)
   start_date: '2027-11-13'
   end_date: '2027-11-14'
@@ -755,3 +2583,90 @@
   source: seed
   source_url: https://northeastcardexpo.com/calendar
   zip: '02170'
+- name: NorthEast ComicCon (November)
+  start_date: '2027-11-26'
+  end_date: '2027-11-28'
+  city: Boxborough
+  state: MA
+  categories:
+  - comics
+  url: https://necomiccons.com
+  series_id: northeast-comiccon
+  last_verified: '2026-12-04'
+  venue: Boxboro Regency Hotel
+  address: 242 Adams Place
+  zip: 01719
+  source: seed
+  source_url: https://necomiccons.com
+- name: New Mexico Card Show
+  start_date: '2027-12-04'
+  end_date: '2027-12-05'
+  city: Albuquerque
+  state: NM
+  categories:
+  - memorabilia
+  url: https://www.newmexicocardshow.com
+  series_id: new-mexico-card-show
+  last_verified: '2026-12-04'
+  venue: Expo New Mexico
+  address: 300 San Pedro NE
+  zip: '87108'
+  admission: Adults 18+ $5; kids free
+  organizer: New Mexico Card Show
+  source: seed
+  source_url: https://www.newmexicocardshow.com
+- name: Denver Card Shows
+  start_date: '2027-12-09'
+  end_date: '2027-12-12'
+  city: Denver
+  state: CO
+  categories:
+  - sports
+  - tcg
+  - comics
+  - memorabilia
+  url: https://www.denvercardshows.com
+  series_id: denver-card-shows
+  last_verified: '2026-12-04'
+  admission: General admission free; VIP daily $20 online/$25 door; weekend VIP $75
+    online/$90 door
+  organizer: Denver Card Shows
+  source: seed
+  source_url: https://www.denvercardshows.com
+  zip: '80208'
+- name: OK Collects Card Show (Dec 2027)
+  start_date: '2027-12-18'
+  end_date: '2027-12-19'
+  city: Oklahoma City
+  state: OK
+  categories:
+  - sports
+  - tcg
+  url: https://okcollects.com/
+  series_id: ok-collects
+  last_verified: '2026-12-04'
+  venue: Oklahoma City Convention Center
+  address: 100 Mick Cornett Drive
+  zip: '73109'
+  organizer: OK Collects
+  source: seed
+  source_url: https://okcollects.com/
+- name: Katy / Space City Sports Card & Collectibles Show
+  start_date: '2027-12-18'
+  end_date: '2027-12-19'
+  city: Rosenberg
+  state: TX
+  categories:
+  - sports
+  - memorabilia
+  - tcg
+  - comics
+  url: https://katysportscardshow.com/
+  series_id: katy-sports-card-show
+  last_verified: '2026-12-04'
+  venue: Fort Bend Epicenter
+  admission: Free admission
+  organizer: Katy Sports Card and Collectibles Show
+  source: seed
+  source_url: https://katysportscardshow.com/
+  zip: '77471'

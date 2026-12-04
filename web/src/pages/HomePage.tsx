@@ -3,6 +3,7 @@ import { Search } from "lucide-react";
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { ShowCard } from "../components/ShowCard";
+import { LocateButton } from "../components/LocateButton";
 import { api, dateRange, qs } from "../lib/api";
 
 export function HomePage() {
@@ -31,6 +32,7 @@ export function HomePage() {
           <input className="input" value={near} onChange={(e) => setNear(e.target.value)} placeholder="ZIP or City, ST" aria-label="ZIP or city" />
           <button className="btn" type="submit"><Search size={16} /> Find shows</button>
         </form>
+        <div className="mt-3"><LocateButton onLocated={(lat, lon) => nav(`/search?lat=${lat}&lon=${lon}&radius=100`)} /></div>
         {stats.data && <p className="mt-3 text-xs text-zinc-500">{stats.data.upcoming.toLocaleString()} upcoming shows and auctions in {stats.data.states} states</p>}
       </section>
       {applied && (
