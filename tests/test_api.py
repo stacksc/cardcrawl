@@ -107,3 +107,14 @@ def test_sources(client, monkeypatch):
 
 def test_preview_image_url_is_filled(client):
     assert "https://example.test/og.png" in client.get("/").text
+
+
+def test_page_visits_are_logged_without_personal_data(client, caplog):
+    import logging
+    with caplog.at_level(logging.INFO, logger="cardcrawl"):
+        client.get("/pokemon", headers={"referer": "https://www.reddit.com/r/x?y=1", "user-agent": "Mozilla/5.0"})
+        client.get("/search", headers={"user-agent": "Googlebot/2.1"})
+    text = " ".join(r.getMessage() for r in caplog.records)
+    assert "path=/pokemon ref=www.reddit.com bot=no" in text
+    assert "path=/search ref=- bot=yes" in text
+    assert "testclient" not in text and "?y=1" not in text

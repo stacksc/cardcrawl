@@ -1,11 +1,27 @@
 import { useQuery } from "@tanstack/react-query";
-import { CalendarDays, ExternalLink, MapPin, Ticket } from "lucide-react";
+import { CalendarDays, CalendarPlus, ExternalLink, MapPin, Share2, Ticket } from "lucide-react";
+import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { MapView } from "../components/MapView";
-import { api, CATEGORY_LABELS, dateRange } from "../lib/api";
+import { api, CATEGORY_LABELS, dateRange, type Show } from "../lib/api";
+
+const ics = (t: string) => t.replace(/\\/g, "\\\\").replace(/[,;]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
+const nextDay = (d: string) => { const x = new Date(d + "T12:00:00Z"); x.setUTCDate(x.getUTCDate() + 1); return x.toISOString().slice(0, 10).replace(/-/g, ""); };
+function downloadIcs(s: Show) {
+  const where = [s.venue, s.address, `${s.city}, ${s.state_abbrev} ${s.zip}`].filter(Boolean).join(", ");
+  const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//CardCrawl//EN", "BEGIN:VEVENT", `UID:${s.id}@cardcrawl`, `DTSTAMP:${new Date().toISOString().replace(/[-:]|\.\d{3}/g, "")}`,
+    `DTSTART;VALUE=DATE:${s.start_date.replace(/-/g, "")}`, `DTEND;VALUE=DATE:${nextDay(s.end_date)}`, `SUMMARY:${ics(s.name)}`, `LOCATION:${ics(where)}`,
+    `DESCRIPTION:${ics(`Confirm dates with the organizer.${s.url ? " " + s.url : ""}`)}`, "END:VEVENT", "END:VCALENDAR"];
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([lines.join("\r\n")], { type: "text/calendar" }));
+  a.download = `${s.id}.ics`;
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
 
 export function ShowPage() {
   const { id = "" } = useParams();
+  const [copied, setCopied] = useState(false);
   const q = useQuery({ queryKey: ["show", id], queryFn: () => api.show(id) });
   if (q.isLoading) return <p className="text-zinc-400">Loading…</p>;
   if (q.error || !q.data) return <p className="text-zinc-400">Show not found. <Link className="text-amber-300" to="/search">Find shows</Link></p>;
@@ -27,6 +43,14 @@ export function ShowPage() {
         <div className="flex flex-wrap gap-1.5">{s.categories.map((c) => <span key={c} className="chip">{CATEGORY_LABELS[c] ?? c}</span>)}</div>
         {s.description && <p className="text-zinc-300">{s.description}</p>}
         {s.organizer && <p className="text-sm text-zinc-400">Organizer: {s.organizer}</p>}
+        <div className="flex flex-wrap gap-2">
+          <button type="button" className="btn !bg-transparent !text-amber-300 ring-1 ring-amber-400/40" onClick={() => downloadIcs(s)}><CalendarPlus size={16} /> Add to calendar</button>
+          <button type="button" className="btn !bg-transparent !text-amber-300 ring-1 ring-amber-400/40" onClick={async () => {
+            const data = { title: s.name, text: `${s.name}, ${dateRange(s.start_date, s.end_date)} in ${s.city}, ${s.state_abbrev}`, url: location.href };
+            if (navigator.share) { try { await navigator.share(data); } catch { /* cancelled */ } }
+            else { await navigator.clipboard?.writeText(location.href); setCopied(true); setTimeout(() => setCopied(false), 2000); }
+          }}><Share2 size={16} /> {copied ? "Link copied" : "Share"}</button>
+        </div>
         {s.url && <a className="btn" href={s.url} target="_blank" rel="noopener noreferrer nofollow"><ExternalLink size={16} /> Organizer's page</a>}
         <p className="text-xs text-zinc-500">{s.last_verified ? `Last verified ${s.last_verified}.` : "Not yet verified."} Always confirm with the organizer.</p>
       </article>

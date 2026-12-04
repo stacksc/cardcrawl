@@ -1,5 +1,23 @@
 # Hand-seeded major shows. Only add a show after checking the organizer's own page; last_verified is that date.
 # Merge new batches with: python data/merge_seed.py batch.yaml --write
+- name: New Hampshire Coin & Currency Expo (December 2026)
+  start_date: '2026-12-04'
+  end_date: '2026-12-05'
+  city: Manchester
+  state: NH
+  venue: DoubleTree by Hilton Manchester Downtown, 700 Elm Street
+  categories:
+  - coins
+  - bullion
+  admission: $7.00 per person per day (online or at the door)
+  organizer: EBW Productions, LLC
+  url: https://nhcoinexpo.com
+  series_id: nh-coin-currency-expo
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://nhcoinexpo.com
+  event_type: show
+  zip: '03105'
 - name: Collectors Mega Show
   start_date: '2026-12-05'
   end_date: '2026-12-05'
@@ -463,6 +481,21 @@
   table_count: 220
   source: seed
   source_url: https://www.gas-shows.com
+- name: Low Country Winter Coin Show
+  start_date: '2027-01-29'
+  end_date: '2027-01-31'
+  city: Ladson
+  state: SC
+  categories:
+  - coins
+  organizer: Low Country Coin Club
+  url: https://lowcountrycoinclub.com/coin-shows
+  series_id: low-country-winter-coin-show
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://lowcountrycoinclub.com/coin-shows
+  event_type: show
+  zip: '29456'
 - name: The Waukesha Card Show
   start_date: '2027-01-30'
   end_date: '2027-01-30'
@@ -970,6 +1003,24 @@
   source: seed
   source_url: https://www.newmexicocardshow.com
   zip: '87102'
+- name: New Hampshire Coin & Currency Expo (March 2027)
+  start_date: '2027-03-26'
+  end_date: '2027-03-27'
+  city: Manchester
+  state: NH
+  venue: DoubleTree by Hilton Manchester Downtown, 700 Elm Street
+  categories:
+  - coins
+  - bullion
+  admission: $7.00 per person per day (online or at the door)
+  organizer: EBW Productions, LLC
+  url: https://nhcoinexpo.com
+  series_id: nh-coin-currency-expo
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://nhcoinexpo.com
+  event_type: show
+  zip: '03105'
 - name: Collect-A-Con New Orleans
   start_date: '2027-03-27'
   end_date: '2027-03-28'
