@@ -238,6 +238,23 @@
   organizer: OK Collects
   source: seed
   source_url: https://okcollects.com/
+- name: Utah Valley Card Expo (January 2027)
+  start_date: '2027-01-02'
+  end_date: '2027-01-02'
+  city: Springville
+  state: UT
+  venue: Springville Jr. High School
+  address: 189 S 1470 E
+  zip: '84663'
+  categories:
+  - multi
+  admission: Free admission for attendees
+  url: https://sites.google.com/view/utahvalleycardexpo/home
+  series_id: utah-valley-card-expo
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://sites.google.com/view/utahvalleycardexpo/home
+  event_type: show
 - name: GAS Card Show - Shawnee
   start_date: '2027-01-08'
   end_date: '2027-01-10'
@@ -327,6 +344,25 @@
   last_verified: 2026-12-04
   source: seed
   source_url: https://www.thehobbycardshow.com
+- name: The Syndicate Market Pop-Up - Cabot
+  start_date: '2027-01-09'
+  end_date: '2027-01-10'
+  city: Cabot
+  state: AR
+  venue: Veterans Park Event Center
+  address: 508 N. Lincoln Street
+  zip: '72023'
+  categories:
+  - multi
+  admission: $5 one day; $10 two days; $25 VIP two days; free parking
+  table_count: 120
+  organizer: The Syndicate Trade Show
+  url: https://syndicatetradeshow.com/pages/cabot-january-2027
+  series_id: syndicate-market-popup-cabot
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://syndicatetradeshow.com/pages/cabot-january-2027
+  event_type: show
 - name: Tampa Bay Card Show (Jan 2027)
   start_date: '2027-01-11'
   end_date: '2027-01-12'
