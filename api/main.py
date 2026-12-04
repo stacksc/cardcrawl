@@ -11,7 +11,7 @@ from contextlib import contextmanager
 from datetime import date, timedelta
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse, RedirectResponse, Response
 from pydantic import BaseModel
 
@@ -300,8 +300,18 @@ def sitemap():
     return Response(body, media_type="application/xml")
 
 
+def _count_visit(path: str, request: Request) -> None:
+    """One log line per page load: the path, the referring site and whether it looks like a bot.
+    No IP address, cookie or user id is recorded. Read it with `fly logs`."""
+    ref = request.headers.get("referer", "")
+    ref_host = re.sub(r"^https?://([^/]+).*$", r"\1", ref) if ref else "-"
+    ua = request.headers.get("user-agent", "").lower()
+    bot = any(w in ua for w in ("bot", "crawl", "spider", "slurp", "preview", "fetch"))
+    log.info("pageview path=%s ref=%s bot=%s", path if not path.startswith("/show/") else "/show/*", ref_host, "yes" if bot else "no")
+
+
 @app.get("/{full_path:path}", include_in_schema=False)
-def spa(full_path: str):
+def spa(full_path: str, request: Request):
     if full_path.startswith("api/"):
         raise HTTPException(404)
     index = WEB_DIST / "index.html"
@@ -313,6 +323,7 @@ def spa(full_path: str):
     if "." in full_path.rsplit("/", 1)[-1]:  # a missing file (image, script...), not an app page
         raise HTTPException(404)
     path = "/" + full_path
+    _count_visit(path, request)
     if full_path == "pokemon":
         return _render_index(path, "Pokémon card shows near you | CardCrawl",
                              "Find Pokémon and trading card shows near you, with a show-day guide for first-timers.")

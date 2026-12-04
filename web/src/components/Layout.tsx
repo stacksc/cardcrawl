@@ -22,7 +22,7 @@ export function Layout() {
       </header>
       <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6"><Outlet /></main>
       <footer className="py-8 text-center text-xs text-zinc-500">
-        CardCrawl lists where card and collectible shows{hasAuctions ? " and auctions" : ""} are. <Link className="text-zinc-400 underline" to="/sources">Sources</Link>. It doesn't sell anything. No accounts, ads or tracking scripts; "Use my location" is used only to find nearby shows. Dates change: confirm with the organizer before you go.
+        CardCrawl lists where card and collectible shows{hasAuctions ? " and auctions" : ""} are. <Link className="text-zinc-400 underline" to="/sources">Sources</Link>. It doesn't sell anything. No accounts, ads or tracking scripts. We count page visits without cookies or personal data, and "Use my location" is used only to find nearby shows. Dates change: confirm with the organizer before you go.
       </footer>
     </div>
   );
