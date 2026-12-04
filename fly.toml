@@ -10,7 +10,7 @@ primary_region = 'ord'
   dockerfile = 'Dockerfile'
 
 [env]
-  SITE_URL = 'https://cardcrawl.fly.dev'
+  SITE_URL = 'https://cardcrawl.cloud'
 
 [http_service]
   internal_port = 8080
