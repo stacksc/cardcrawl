@@ -38,6 +38,11 @@ export function HomePage() {
         <div className="mt-3"><LocateButton onLocated={(lat, lon) => nav(`/search?lat=${lat}&lon=${lon}&radius=100`)} /></div>
         {stats.data && <p className="mt-3 text-xs text-zinc-500">{stats.data.upcoming.toLocaleString()} upcoming shows{stats.data.auctions > 0 ? " and auctions" : ""} in {stats.data.states} states</p>}
       </section>
+      <Link to="/pokemon" className="relative block overflow-hidden rounded-2xl border border-amber-400/30 bg-gradient-to-r from-amber-500/20 to-cyan-500/20 p-5 transition hover:border-amber-300">
+        <img src="/critter.svg" alt="" aria-hidden className="pointer-events-none absolute -right-2 -bottom-6 w-28 opacity-90" />
+        <p className="text-lg font-semibold">Pokémon &amp; trading card shows</p>
+        <p className="max-w-md text-sm text-zinc-300">Free-admission filter and a show-day guide for first-timers →</p>
+      </Link>
       {applied && (
         <section aria-live="polite">
           {wk.isLoading && <p className="text-zinc-400">Looking…</p>}
@@ -70,11 +75,6 @@ export function HomePage() {
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{next.data.hits.map((s) => <ShowCard key={s.id} s={s} />)}</div>
         </section>
       )}
-      <Link to="/pokemon" className="relative block overflow-hidden rounded-2xl border border-amber-400/30 bg-gradient-to-r from-amber-500/20 to-cyan-500/20 p-5 transition hover:border-amber-300">
-        <img src="/critter.svg" alt="" aria-hidden className="pointer-events-none absolute -right-2 -bottom-6 w-28 opacity-90" />
-        <p className="text-lg font-semibold">Pokémon &amp; trading card shows</p>
-        <p className="max-w-md text-sm text-zinc-300">Free-admission filter and a show-day guide for first-timers →</p>
-      </Link>
       <section>
         <h2 className="mb-3 text-lg font-semibold">Browse by category</h2>
         <div className="flex flex-wrap gap-2">
