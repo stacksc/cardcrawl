@@ -15,6 +15,7 @@ export function Layout() {
           <Link to="/" className="flex items-center gap-2 font-semibold tracking-tight"><Layers className="text-amber-400" size={22} /> CardCrawl</Link>
           <nav className="flex gap-6 text-sm">
             <NavLink className={nav} to="/search">{hasAuctions ? "Find shows & auctions" : "Find shows"}</NavLink>
+            <NavLink className={nav} to="/pokemon">Pokémon</NavLink>
             <NavLink className={nav} to="/sources">Sources</NavLink>
           </nav>
         </div>

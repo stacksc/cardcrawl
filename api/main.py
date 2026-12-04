@@ -292,7 +292,7 @@ def robots():
 
 @app.get("/sitemap.xml", include_in_schema=False)
 def sitemap():
-    urls = [f"<url><loc>{SITE_URL}/</loc></url>", f"<url><loc>{SITE_URL}/search</loc></url>"]
+    urls = [f"<url><loc>{SITE_URL}/</loc></url>", f"<url><loc>{SITE_URL}/search</loc></url>", f"<url><loc>{SITE_URL}/pokemon</loc></url>"]
     for r in sorted(all_shows(), key=lambda r: r["start_date"]):
         mod = f"<lastmod>{r['last_verified']}</lastmod>" if r.get("last_verified") else ""
         urls.append(f"<url><loc>{SITE_URL}/show/{html.escape(r['id'])}</loc>{mod}</url>")
@@ -313,6 +313,9 @@ def spa(full_path: str):
     if "." in full_path.rsplit("/", 1)[-1]:  # a missing file (image, script...), not an app page
         raise HTTPException(404)
     path = "/" + full_path
+    if full_path == "pokemon":
+        return _render_index(path, "Pokémon card shows near you | CardCrawl",
+                             "Find Pokémon and trading card shows near you, with a show-day guide for first-timers.")
     if full_path in ("", "search", "sources"):
         return _render_index(path)
     m = re.fullmatch(r"show/([a-z0-9-]+)", full_path)
