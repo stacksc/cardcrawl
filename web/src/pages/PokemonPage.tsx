@@ -48,10 +48,10 @@ export function PokemonPage() {
   const go = (e: React.FormEvent) => { e.preventDefault(); setLoc(null); const v = near.trim(); if (v) localStorage.setItem("near", v); setApplied(v); };
   return (
     <div className="space-y-12">
-      <section className="relative overflow-hidden rounded-3xl border border-amber-400/20 bg-gradient-to-br from-amber-500/20 via-zinc-900 to-cyan-500/20 px-6 py-12 sm:px-12 sm:py-16">
+      <section className="relative overflow-hidden rounded-3xl border border-amber-400/20 bg-gradient-to-br from-amber-500/20 via-zinc-900 to-cyan-500/20 px-6 pb-52 pt-12 sm:px-12 sm:py-16">
         <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
         <div aria-hidden className="pointer-events-none absolute -bottom-24 left-1/3 h-72 w-72 rounded-full bg-amber-400/20 blur-3xl" />
-        <img src="/critter.svg" alt="" aria-hidden className="pointer-events-none absolute -right-10 bottom-[-40px] hidden w-72 select-none drop-shadow-2xl sm:block md:-right-6 md:w-96" />
+        <img src="/critter.svg" alt="" aria-hidden className="pointer-events-none absolute -right-4 bottom-[-24px] w-44 select-none drop-shadow-2xl sm:-right-10 sm:bottom-[-40px] sm:w-72 md:-right-6 md:w-96" />
         <div className="relative max-w-xl">
           <p className="flex items-center gap-2 text-sm font-medium uppercase tracking-widest text-amber-300"><Sparkles size={16} /> Pokémon &amp; trading card shows</p>
           <h1 className="mt-3 text-4xl font-extrabold tracking-tight sm:text-5xl">Find Pokémon card shows near you</h1>
