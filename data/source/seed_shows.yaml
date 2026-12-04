@@ -146,6 +146,36 @@
   source: seed
   source_url: https://northeastcardexpo.com/calendar
   zip: '02170'
+- name: Collect-A-Con New Orleans
+  start_date: '2027-03-27'
+  end_date: '2027-03-28'
+  city: New Orleans
+  state: LA
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  venue: Ernest N. Morial Convention Center
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '70139'
+- name: Collect-A-Con Miami-Fort Lauderdale
+  start_date: '2027-04-03'
+  end_date: '2027-04-04'
+  city: Fort Lauderdale
+  state: FL
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  venue: Broward County Convention Center
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '33310'
 - name: Collect-A-Con Chicago (Apr)
   start_date: 2027-04-09
   end_date: 2027-04-11
@@ -178,6 +208,21 @@
   last_verified: 2026-12-04
   source: seed
   source_url: https://strongsvillesports.com
+- name: Collect-A-Con Dallas-Fort Worth
+  start_date: '2027-04-17'
+  end_date: '2027-04-18'
+  city: Fort Worth
+  state: TX
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  venue: Fort Worth Convention Center
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '76102'
 - name: Collect-A-Con Los Angeles (Apr)
   start_date: 2027-04-24
   end_date: 2027-04-25
@@ -208,6 +253,65 @@
   source: seed
   source_url: https://northeastcardexpo.com/calendar
   zip: 06902
+- name: Collect-A-Con Detroit
+  start_date: '2027-05-08'
+  end_date: '2027-05-09'
+  city: Detroit
+  state: MI
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  venue: Huntington Place
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '48208'
+- name: Collect-A-Con Phoenix
+  start_date: '2027-05-15'
+  end_date: '2027-05-16'
+  city: Scottsdale
+  state: AZ
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  venue: WestWorld of Scottsdale
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '85258'
+- name: Collect-A-Con San Francisco (May)
+  start_date: '2027-05-22'
+  end_date: '2027-05-23'
+  city: San Mateo
+  state: CA
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  venue: San Mateo County Convention Center
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '94403'
+- name: Collect-A-Con Minneapolis
+  start_date: '2027-06-05'
+  end_date: '2027-06-06'
+  city: Minneapolis
+  state: MN
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '55405'
 - name: Heroes Convention 2027
   start_date: 2027-06-11
   end_date: 2027-06-13
@@ -262,6 +366,50 @@
   source: seed
   source_url: https://www.fanaticsfest.com
   zip: '10112'
+- name: Collect-A-Con Houston (Jun)
+  start_date: '2027-06-26'
+  end_date: '2027-06-27'
+  city: Houston
+  state: TX
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '77008'
+- name: Collect-A-Con San Antonio
+  start_date: '2027-07-03'
+  end_date: '2027-07-04'
+  city: San Antonio
+  state: TX
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  venue: Freeman Coliseum
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '78284'
+- name: Collect-A-Con New Jersey (Jul)
+  start_date: '2027-07-10'
+  end_date: '2027-07-11'
+  city: Edison
+  state: NJ
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  venue: NJ Expo Center
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: 08817
 - name: Collect-A-Con Orlando
   start_date: 2027-07-24
   end_date: 2027-07-25
@@ -296,6 +444,20 @@
   last_verified: 2026-12-04
   source: seed
   source_url: https://www.nsccshow.com
+- name: Collect-A-Con Cleveland
+  start_date: '2027-07-31'
+  end_date: '2027-08-01'
+  city: Cleveland
+  state: OH
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '44103'
 - name: ANA World's Fair of Money 2027
   start_date: 2027-08-10
   end_date: 2027-08-14
@@ -312,6 +474,62 @@
   last_verified: 2026-12-04
   source: seed
   source_url: https://www.money.org/worldsfairofmoney/
+- name: Collect-A-Con Charlotte
+  start_date: '2027-08-14'
+  end_date: '2027-08-15'
+  city: Charlotte
+  state: NC
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '28204'
+- name: Collect-A-Con Denver
+  start_date: '2027-08-21'
+  end_date: '2027-08-22'
+  city: Denver
+  state: CO
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '80208'
+- name: Collect-A-Con Richmond
+  start_date: '2027-08-28'
+  end_date: '2027-08-29'
+  city: Richmond
+  state: VA
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '23218'
+- name: Collect-A-Con Atlanta (Sep)
+  start_date: '2027-09-11'
+  end_date: '2027-09-12'
+  city: Atlanta
+  state: GA
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '30305'
 - name: Northeast Sports Card Expo - Stamford (September)
   start_date: 2027-09-18
   end_date: 2027-09-19
@@ -327,6 +545,20 @@
   source: seed
   source_url: https://northeastcardexpo.com/calendar
   zip: 06902
+- name: Collect-A-Con Kansas City
+  start_date: '2027-09-18'
+  end_date: '2027-09-19'
+  city: Kansas City
+  state: MO
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '64106'
 - name: Long Beach Expo (Fall 2027)
   start_date: 2027-09-23
   end_date: 2027-09-26
@@ -341,6 +573,34 @@
   source: seed
   source_url: https://www.longbeachexpo.com/
   zip: '90813'
+- name: Collect-A-Con Los Angeles (Sep)
+  start_date: '2027-09-25'
+  end_date: '2027-09-26'
+  city: Los Angeles
+  state: CA
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '90007'
+- name: Collect-A-Con Chicago (Oct)
+  start_date: '2027-10-09'
+  end_date: '2027-10-10'
+  city: Chicago
+  state: IL
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '60608'
 - name: Northeast Sports Card Expo - Portland ME (October)
   start_date: 2027-10-16
   end_date: 2027-10-17
@@ -356,6 +616,49 @@
   source: seed
   source_url: https://northeastcardexpo.com/calendar
   zip: '04104'
+- name: Collect-A-Con Dallas (Oct)
+  start_date: '2027-10-16'
+  end_date: '2027-10-17'
+  city: Dallas
+  state: TX
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  venue: Kay Bailey Hutchison Convention Center
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '75204'
+- name: Collect-A-Con San Francisco (Oct)
+  start_date: '2027-10-23'
+  end_date: '2027-10-24'
+  city: San Francisco
+  state: CA
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: '94119'
+- name: Collect-A-Con New Jersey (Nov)
+  start_date: '2027-11-13'
+  end_date: '2027-11-14'
+  city: Edison
+  state: NJ
+  categories:
+  - multi
+  organizer: Collect-A-Con
+  url: https://collectaconusa.com/
+  series_id: collect-a-con
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://collectaconusa.com/
+  zip: 08817
 - name: Collect-A-Con Houston (Nov)
   start_date: 2027-11-20
   end_date: 2027-11-21

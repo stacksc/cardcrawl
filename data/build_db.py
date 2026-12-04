@@ -83,9 +83,9 @@ def validate(s: dict, zips: dict) -> tuple[dict, list[str]]:
     return row, []
 
 
-def build(out_path: Path, sample: bool = False) -> int:
+def build(out_path: Path, sample: bool = False, seed: bool = True) -> int:
     zips = load_zips()
-    files = [SRC / "seed_shows.yaml"] + ([SRC / "sample_shows.yaml"] if sample else [])
+    files = ([SRC / "seed_shows.yaml"] if seed else []) + ([SRC / "sample_shows.yaml"] if sample else [])
     rows, errors = [], []
     for f in files:
         for i, s in enumerate(yaml.safe_load(f.read_text(encoding="utf-8")) or []):
