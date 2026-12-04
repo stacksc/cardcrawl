@@ -24,4 +24,4 @@ COPY --from=web /web/dist web/dist
 RUN useradd --create-home --uid 10001 app
 USER app
 EXPOSE 8080
-CMD ["sh", "-c", "exec uvicorn api.main:app --host 0.0.0.0 --port ${PORT} --workers 1 --proxy-headers --forwarded-allow-ips='*'"]
+CMD ["sh", "-c", "exec uvicorn api.main:app --host 0.0.0.0 --port ${PORT} --workers 1 --no-access-log --proxy-headers --forwarded-allow-ips='*'"]

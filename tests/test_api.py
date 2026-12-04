@@ -13,7 +13,7 @@ import pytest  # noqa: E402
 def client(tmp_path_factory):
     d = tmp_path_factory.mktemp("cc")
     (d / "dist").mkdir()
-    (d / "dist" / "index.html").write_text("<title>__TITLE__</title><meta content=\"__DESC__\"><link href=\"__URL__\">")
+    (d / "dist" / "index.html").write_text("<title>__TITLE__</title><meta content=\"__DESC__\"><link href=\"__URL__\"><meta content=\"__SITE__/og.png\">")
     os.environ.update(CARDCRAWL_DB=str(d / "t.db"), CARDCRAWL_TODAY="2026-12-04", WEB_DIST=str(d / "dist"), SITE_URL="https://example.test")
     import build_db
     build_db.build(d / "t.db", sample=True, seed=False)  # tests use only the fake sample shows
@@ -103,3 +103,7 @@ def test_sources(client, monkeypatch):
     monkeypatch.setattr(m, "all_shows", lambda: rows)
     out = client.get("/api/sources").json()
     assert [(r["host"], r["name"], r["listings"], r["auctions"]) for r in out] == [("a.test", "Org A", 2, 0), ("b.test", "b.test", 1, 1)]
+
+
+def test_preview_image_url_is_filled(client):
+    assert "https://example.test/og.png" in client.get("/").text

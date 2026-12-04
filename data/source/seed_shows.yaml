@@ -97,6 +97,23 @@
   source: seed
   source_url: https://cardsandmoretour.com/upcoming-events/
   zip: '37222'
+- name: Horst Auctioneers Coin Auction (December)
+  event_type: auction
+  start_date: 2026-12-17
+  end_date: 2026-12-17
+  venue: Horst Auctioneers
+  address: 50 Durlach Road
+  city: Ephrata
+  state: PA
+  zip: '17522'
+  categories:
+  - coins
+  organizer: Horst Auctioneers
+  url: https://www.horstauction.com/coin-currency-auctions/upcoming-coin-currency-auctions/december-17-2026-coin-auction/
+  series_id: horst-coin-auction
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://www.horstauction.com/coin-currency-auctions/upcoming-coin-currency-auctions/december-17-2026-coin-auction/
 - name: Raleigh TCG Con XV
   start_date: '2026-12-18'
   end_date: '2026-12-20'
