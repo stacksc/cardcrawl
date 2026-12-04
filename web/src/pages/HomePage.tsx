@@ -87,7 +87,7 @@ export function HomePage() {
         <section>
           <h2 className="mb-3 text-lg font-semibold">Browse by state</h2>
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
-            {states.data.filter((x) => x.count > 0).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)).map((x) => (
+            {states.data.filter((x) => x.count > 0).sort((a, b) => a.name.localeCompare(b.name)).map((x) => (
               <Link key={x.abbrev} to={`/search?state=${x.abbrev}`} className="card card-hover flex items-center justify-between px-3 py-2 text-sm">
                 <span className="truncate">{x.name}</span><span className="ml-2 text-xs tabular-nums text-amber-300">{x.count}</span>
               </Link>
