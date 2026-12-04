@@ -91,3 +91,15 @@ def test_sitemap_and_robots(client):
 
 def test_stats_counts_auctions(client):
     assert client.get("/api/stats").json()["auctions"] == 1
+
+
+def test_sources(client, monkeypatch):
+    assert client.get("/api/sources").json() == []  # the test DB holds only fake sample shows, which never count as sources
+    assert client.get("/sources").status_code == 200
+    import api.main as m
+    base = dict(source="seed", event_type="show", organizer=None, last_verified="2026-12-04")
+    rows = [dict(base, url="https://www.a.test/x", organizer="Org A"), dict(base, url="https://a.test/y", organizer="Org A"),
+            dict(base, url="https://b.test/", event_type="auction", last_verified=None)]
+    monkeypatch.setattr(m, "all_shows", lambda: rows)
+    out = client.get("/api/sources").json()
+    assert [(r["host"], r["name"], r["listings"], r["auctions"]) for r in out] == [("a.test", "Org A", 2, 0), ("b.test", "b.test", 1, 1)]

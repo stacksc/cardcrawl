@@ -11,6 +11,7 @@ export interface SearchResults {
 }
 export interface Stats { shows: number; upcoming: number; auctions: number; states: number; cities: number }
 export interface Weekend { center: Center; from: string; to: string; hits: Show[] }
+export interface Source { name: string; host: string; url: string; listings: number; auctions: number; last_verified: string | null }
 export interface StateCount { abbrev: string; name: string; count: number }
 
 export const CATEGORY_LABELS: Record<string, string> = {
@@ -42,6 +43,7 @@ export const qs = (o: Record<string, string | number | string[] | undefined>) =>
 
 export const api = {
   stats: () => call<Stats>("/api/stats"),
+  sources: () => call<Source[]>("/api/sources"),
   states: () => call<StateCount[]>("/api/states"),
   weekend: (near: string) => call<Weekend>(`/api/weekend?${qs({ near })}`),
   search: (query: string, signal?: AbortSignal) => call<SearchResults>(`/api/search?${query}`, { signal }),
