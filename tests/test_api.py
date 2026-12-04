@@ -12,7 +12,9 @@ import pytest  # noqa: E402
 @pytest.fixture(scope="module")
 def client(tmp_path_factory):
     d = tmp_path_factory.mktemp("cc")
-    os.environ.update(CARDCRAWL_DB=str(d / "t.db"), CARDCRAWL_TODAY="2026-12-04")
+    (d / "dist").mkdir()
+    (d / "dist" / "index.html").write_text("<title>__TITLE__</title><meta content=\"__DESC__\"><link href=\"__URL__\">")
+    os.environ.update(CARDCRAWL_DB=str(d / "t.db"), CARDCRAWL_TODAY="2026-12-04", WEB_DIST=str(d / "dist"), SITE_URL="https://example.test")
     import build_db
     build_db.build(d / "t.db", sample=True, seed=False)  # tests use only the fake sample shows
     from fastapi.testclient import TestClient
@@ -67,3 +69,25 @@ def test_build_snaps_mis_geocoded():
     _, bad = build_db.validate(dict(name="X", start_date="2026-01-01", end_date="2026-01-01", city="Chicago", state="OH",
                                     zip="60601", categories=["sports"]), z)
     assert bad
+
+
+def test_pages_and_status_codes(client):
+    sid = client.get("/api/search").json()["hits"][0]["id"]
+    assert client.get("/").status_code == 200 and client.get("/search").status_code == 200
+    assert client.get(f"/show/{sid}").status_code == 200
+    assert client.get("/show/does-not-exist").status_code == 404
+    assert client.get("/nonsense").status_code == 404 and "Not found" in client.get("/nonsense").text
+    assert client.get("/og.png").status_code == 404
+    assert client.get("/api/nope").status_code == 404
+
+
+def test_sitemap_and_robots(client):
+    sm = client.get("/sitemap.xml")
+    assert sm.status_code == 200 and "xml" in sm.headers["content-type"]
+    assert sm.text.count("<url>") == 2 + 5 and "https://example.test/show/" in sm.text
+    rb = client.get("/robots.txt").text
+    assert "Sitemap: https://example.test/sitemap.xml" in rb
+
+
+def test_stats_counts_auctions(client):
+    assert client.get("/api/stats").json()["auctions"] == 1

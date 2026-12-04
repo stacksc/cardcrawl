@@ -9,7 +9,7 @@ export interface SearchResults {
   total: number; center: Center | null; radius_mi: number | null; hits: Show[]; map_hits: Show[]; notice: string | null;
   facets: { month: [string, number][]; state: [string, number][]; category: [string, number][] };
 }
-export interface Stats { shows: number; upcoming: number; states: number; cities: number }
+export interface Stats { shows: number; upcoming: number; auctions: number; states: number; cities: number }
 export interface Weekend { center: Center; from: string; to: string; hits: Show[] }
 export interface StateCount { abbrev: string; name: string; count: number }
 

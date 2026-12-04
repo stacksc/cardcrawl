@@ -12,7 +12,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Query
-from fastapi.responses import FileResponse, HTMLResponse, RedirectResponse
+from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse, RedirectResponse, Response
 from pydantic import BaseModel
 
 from api.constants import CATEGORIES, EVENT_TYPES, STATE_BY_NAME, STATES
@@ -196,7 +196,7 @@ def states():
 def stats():
     rows = all_shows()
     up = [r for r in rows if r["end_date"] >= today().isoformat()]
-    return {"shows": len(rows), "upcoming": len(up), "states": len({r["state_abbrev"] for r in rows}),
+    return {"shows": len(rows), "upcoming": len(up), "auctions": sum(r["event_type"] == "auction" for r in up), "states": len({r["state_abbrev"] for r in rows}),
             "cities": len({(r["state_abbrev"], r["city"]) for r in rows})}
 
 
@@ -258,11 +258,26 @@ DEFAULT_TITLE = "CardCrawl: find card shows near you"
 DEFAULT_DESC = "Find upcoming sports card, Pokémon/TCG, comic, coin and memorabilia shows by ZIP, radius, state and date."
 
 
-def _render_index(path: str, title: str = DEFAULT_TITLE, desc: str = DEFAULT_DESC) -> HTMLResponse:
+def _render_index(path: str, title: str = DEFAULT_TITLE, desc: str = DEFAULT_DESC, status: int = 200) -> HTMLResponse:
     page = (WEB_DIST / "index.html").read_text(encoding="utf-8")
     for key, val in {"__TITLE__": title, "__DESC__": desc, "__URL__": f"{SITE_URL}{path}"}.items():
         page = page.replace(key, html.escape(val, quote=True))
-    return HTMLResponse(page)
+    return HTMLResponse(page, status_code=status)
+
+
+@app.get("/robots.txt", include_in_schema=False)
+def robots():
+    return PlainTextResponse(f"User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: {SITE_URL}/sitemap.xml\n")
+
+
+@app.get("/sitemap.xml", include_in_schema=False)
+def sitemap():
+    urls = [f"<url><loc>{SITE_URL}/</loc></url>", f"<url><loc>{SITE_URL}/search</loc></url>"]
+    for r in sorted(all_shows(), key=lambda r: r["start_date"]):
+        mod = f"<lastmod>{r['last_verified']}</lastmod>" if r.get("last_verified") else ""
+        urls.append(f"<url><loc>{SITE_URL}/show/{html.escape(r['id'])}</loc>{mod}</url>")
+    body = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n"
+    return Response(body, media_type="application/xml")
 
 
 @app.get("/{full_path:path}", include_in_schema=False)
@@ -275,11 +290,16 @@ def spa(full_path: str):
     candidate = (WEB_DIST / full_path).resolve()
     if full_path and candidate.is_file() and WEB_DIST.resolve() in candidate.parents:
         return FileResponse(candidate)
+    if "." in full_path.rsplit("/", 1)[-1]:  # a missing file (image, script...), not an app page
+        raise HTTPException(404)
+    path = "/" + full_path
+    if full_path in ("", "search"):
+        return _render_index(path)
     m = re.fullmatch(r"show/([a-z0-9-]+)", full_path)
     if m:
         for r in all_shows():
             if r["id"] == m.group(1):
                 where = ", ".join(x for x in (r["city"], r["state_abbrev"]) if x)
-                return _render_index("/" + full_path, f"{r['name']} · {where} | CardCrawl",
+                return _render_index(path, f"{r['name']} · {where} | CardCrawl",
                                      f"{EVENT_TYPES.get(r['event_type'], 'Show')}: {r['start_date']} to {r['end_date']} at {r['venue'] or where}.")
-    return _render_index("/" + full_path)
+    return _render_index(path, "Not found | CardCrawl", DEFAULT_DESC, status=404)  # the app shows its own "nothing here" page
