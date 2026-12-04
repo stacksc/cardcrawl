@@ -1,6 +1,6 @@
 """Shared constants: categories, states and the shows table schema (used by the API and data/build_db.py)."""
 CATEGORIES = {
-    "sports": "Sports cards", "tcg": "Pokémon & TCG", "comics": "Comics", "coins": "Coins", "memorabilia": "Memorabilia",
+    "sports": "Sports cards", "tcg": "Pokémon & TCG", "comics": "Comics", "coins": "Coins & currency", "bullion": "Gold, silver & bullion", "memorabilia": "Memorabilia",
     "multi": "Multi-category",
 }
 EVENT_TYPES = {"show": "Show", "auction": "Auction"}

@@ -14,7 +14,7 @@ export interface Weekend { center: Center; from: string; to: string; hits: Show[
 export interface StateCount { abbrev: string; name: string; count: number }
 
 export const CATEGORY_LABELS: Record<string, string> = {
-  sports: "Sports cards", tcg: "Pokémon & TCG", comics: "Comics", coins: "Coins", memorabilia: "Memorabilia", multi: "Multi-category",
+  sports: "Sports cards", tcg: "Pokémon & TCG", comics: "Comics", coins: "Coins & currency", bullion: "Gold, silver & bullion", memorabilia: "Memorabilia", multi: "Multi-category",
 };
 
 export class ApiError extends Error {
