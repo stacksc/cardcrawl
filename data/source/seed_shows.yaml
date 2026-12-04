@@ -1,0 +1,18 @@
+# Hand-seeded major shows. Only add a show after checking the organizer's own page; set last_verified to that date.
+# Required: name, start_date, end_date, city, state, zip, venue, categories, url.
+# lat/lon are optional; if absent the ZIP centre is used. If given they must be within 60 mi of the ZIP.
+# categories: sports, tcg, comics, coins, memorabilia, multi
+- name: The National Sports Collectors Convention 2026
+  series_id: nscc
+  start_date: 2026-07-29
+  end_date: 2026-08-02
+  venue: Donald E. Stephens Convention Center
+  city: Rosemont
+  state: IL
+  zip: "60018"
+  categories: [sports, tcg, memorabilia, multi]
+  organizer: NSCC
+  url: https://nsccshow.com
+  source: seed
+  source_url: https://nsccshow.com
+  last_verified: null   # TODO: confirm venue, hours and admission on nsccshow.com before launch

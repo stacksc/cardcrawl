@@ -1,0 +1,16 @@
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+import tailwindcss from "@tailwindcss/vite";
+
+// The server fills the __PLACEHOLDERS__ in index.html per request; in `npm run dev` fill them with defaults.
+const devPlaceholders = {
+  name: "dev-placeholders",
+  apply: "serve" as const,
+  transformIndexHtml: (h: string) =>
+    h.replaceAll("__TITLE__", "CardCrawl (dev)").replaceAll("__DESC__", "CardCrawl dev server").replaceAll("__URL__", "http://localhost:5173/"),
+};
+
+export default defineConfig({
+  plugins: [react(), tailwindcss(), devPlaceholders],
+  server: { proxy: { "/api": "http://localhost:8000" } },
+});
