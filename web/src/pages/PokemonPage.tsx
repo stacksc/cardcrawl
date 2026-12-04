@@ -24,13 +24,14 @@ const TIPS = [
 export function PokemonPage() {
   const [near, setNear] = useState(() => localStorage.getItem("near") ?? "");
   const [applied, setApplied] = useState(near);
+  const [loc, setLoc] = useState<{ lat: number; lon: number } | null>(null);
   const [freeOnly, setFreeOnly] = useState(false);
   const q = useQuery({
-    queryKey: ["pokemon", applied],
-    queryFn: ({ signal }) => api.search(qs({ category: "tcg", near: applied, radius: applied ? 250 : undefined, sort: "date", limit: 60 }), signal),
+    queryKey: ["pokemon", applied, loc],
+    queryFn: ({ signal }) => api.search(qs({ category: "tcg", near: loc ? undefined : applied, lat: loc?.lat, lon: loc?.lon, radius: loc || applied ? 250 : undefined, sort: "date", limit: 60 }), signal),
   });
   const hits = (q.data?.hits ?? []).filter((s) => !freeOnly || free(s.admission));
-  const go = (e: React.FormEvent) => { e.preventDefault(); const v = near.trim(); if (v) localStorage.setItem("near", v); setApplied(v); };
+  const go = (e: React.FormEvent) => { e.preventDefault(); setLoc(null); const v = near.trim(); if (v) localStorage.setItem("near", v); setApplied(v); };
   return (
     <div className="space-y-12">
       <section className="relative overflow-hidden rounded-3xl border border-amber-400/20 bg-gradient-to-br from-amber-500/20 via-zinc-900 to-cyan-500/20 px-6 py-12 sm:px-12 sm:py-16">
@@ -42,23 +43,23 @@ export function PokemonPage() {
           <h1 className="mt-3 text-4xl font-extrabold tracking-tight sm:text-5xl">Find Pokémon card shows near you</h1>
           <p className="mt-3 text-zinc-300">Trade, buy and show off your binder in person. Search by ZIP and see the next shows, with admission and table counts.</p>
           <form onSubmit={go} className="mt-6 flex max-w-md gap-2">
-            <ClearableInput className="flex-1" value={near} onChange={setNear} onClear={() => { setNear(""); setApplied(""); localStorage.removeItem("near"); }} placeholder="ZIP or City, ST" aria-label="ZIP or city" autoComplete="off" />
+            <ClearableInput className="flex-1" value={near} onChange={setNear} onClear={() => { setNear(""); setApplied(""); setLoc(null); localStorage.removeItem("near"); }} placeholder="ZIP or City, ST" aria-label="ZIP or city" autoComplete="off" />
             <button className="btn whitespace-nowrap" type="submit"><Search size={16} /> Find</button>
           </form>
-          <div className="mt-3"><LocateButton onLocated={(lat, lon) => { setNear(`${lat},${lon}`); }} /></div>
+          <div className="mt-3"><LocateButton onLocated={(lat, lon) => { setLoc({ lat: Number(lat), lon: Number(lon) }); setNear("My location"); setApplied(""); }} /></div>
         </div>
       </section>
 
       <section>
         <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
-          <h2 className="text-lg font-semibold">{applied ? `Pokémon & TCG shows near ${applied}` : "Next Pokémon & TCG shows"}</h2>
+          <h2 className="text-lg font-semibold">{loc ? "Pokémon & TCG shows near you" : applied ? `Pokémon & TCG shows near ${applied}` : "Next Pokémon & TCG shows"}</h2>
           <label className="flex items-center gap-2 text-sm text-zinc-300"><input type="checkbox" checked={freeOnly} onChange={(e) => setFreeOnly(e.target.checked)} /> Free admission only</label>
         </div>
         {q.isLoading && <p className="text-zinc-400">Looking…</p>}
         {q.error && <p className="text-red-300">{(q.error as Error).message}</p>}
         {q.data && hits.length === 0 && <p className="text-zinc-400">{freeOnly ? "No free-admission shows listed here. Try turning the filter off." : "Nothing listed yet."} <Link className="text-amber-300" to="/search?category=tcg">Search all</Link>.</p>}
         {hits.length > 0 && <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{hits.slice(0, 12).map((s) => <ShowCard key={s.id} s={s} />)}</div>}
-        {q.data && <p className="mt-3 text-right text-sm"><Link className="text-amber-300 hover:underline" to={`/search?category=tcg${applied ? `&near=${encodeURIComponent(applied)}&radius=250` : ""}`}>See all {q.data.total} on the map →</Link></p>}
+        {q.data && <p className="mt-3 text-right text-sm"><Link className="text-amber-300 hover:underline" to={`/search?category=tcg${loc ? `&lat=${loc.lat}&lon=${loc.lon}&radius=250` : applied ? `&near=${encodeURIComponent(applied)}&radius=250` : ""}`}>See all {q.data.total} on the map →</Link></p>}
       </section>
 
       <section>
