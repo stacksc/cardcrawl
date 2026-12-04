@@ -14,7 +14,7 @@ def client(tmp_path_factory):
     d = tmp_path_factory.mktemp("cc")
     os.environ.update(CARDCRAWL_DB=str(d / "t.db"), SUBMISSIONS_DB=str(d / "sub.db"), CARDCRAWL_TODAY="2026-12-04", ADMIN_TOKEN="tok")
     import build_db
-    build_db.build(d / "t.db", sample=True)
+    build_db.build(d / "t.db", sample=True, seed=False)  # tests use only the fake sample shows
     from fastapi.testclient import TestClient
     from api.main import app
     return TestClient(app)
