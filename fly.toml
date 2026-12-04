@@ -1,7 +1,8 @@
-# Create the app with an explicit name:  fly launch --name cardcrawl --no-deploy
-# One-time volume for submissions:       fly volumes create cardcrawl_data --size 1 -a cardcrawl
-# Admin token:                           fly secrets set ADMIN_TOKEN=... SITE_URL=https://<domain> -a cardcrawl
-# Deploy (single machine):               fly deploy -a cardcrawl --ha=false
+# fly.toml app configuration file generated for cardcrawl on 2026-12-04T04:32:39-06:00
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
+
 app = 'cardcrawl'
 primary_region = 'ord'
 
@@ -21,10 +22,6 @@ primary_region = 'ord'
     grace_period = '30s'
     method = 'GET'
     path = '/api/health'
-
-[[mounts]]
-  source = 'cardcrawl_data'
-  destination = '/data'
 
 [[vm]]
   memory = '256mb'

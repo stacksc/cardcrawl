@@ -3,6 +3,7 @@ CATEGORIES = {
     "sports": "Sports cards", "tcg": "Pokémon & TCG", "comics": "Comics", "coins": "Coins", "memorabilia": "Memorabilia",
     "multi": "Multi-category",
 }
+EVENT_TYPES = {"show": "Show", "auction": "Auction"}
 STATUSES = ("scheduled", "cancelled", "postponed")
 MAX_FROM_ZIP_MI = 60  # coordinates farther than this from their own ZIP are treated as mis-geocoded
 
@@ -20,9 +21,9 @@ STATES = {
 }
 STATE_BY_NAME = {v.lower(): k for k, v in STATES.items()}
 
-# One schema for the built (seed) DB and the writable submissions DB. `categories` is ",a,b," so LIKE '%,a,%' matches.
+# Schema of the read-only shows DB. `categories` is ",a,b," so LIKE '%,a,%' matches.
 SHOWS_COLUMNS = """
-  id TEXT PRIMARY KEY, name TEXT NOT NULL, description TEXT,
+  id TEXT PRIMARY KEY, name TEXT NOT NULL, event_type TEXT NOT NULL DEFAULT 'show', description TEXT,
   start_date TEXT NOT NULL, end_date TEXT NOT NULL, event_status TEXT NOT NULL DEFAULT 'scheduled',
   venue TEXT, address TEXT, city TEXT NOT NULL, state_abbrev TEXT NOT NULL, zip TEXT NOT NULL,
   lat REAL NOT NULL, lon REAL NOT NULL, geo_source TEXT NOT NULL, geo_fixed INTEGER NOT NULL DEFAULT 0,

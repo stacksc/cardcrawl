@@ -19,7 +19,7 @@ import yaml
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
-from api.constants import CATEGORIES, MAX_FROM_ZIP_MI, SHOWS_COLUMNS, STATES, STATUSES  # noqa: E402
+from api.constants import CATEGORIES, EVENT_TYPES, MAX_FROM_ZIP_MI, SHOWS_COLUMNS, STATES, STATUSES  # noqa: E402
 from api.geo import haversine_mi  # noqa: E402
 
 SRC = HERE / "source"
@@ -55,6 +55,9 @@ def validate(s: dict, zips: dict) -> tuple[dict, list[str]]:
     st = str(s["state"]).upper()
     if st not in STATES:
         bad.append(f"bad state {s['state']}")
+    kind = s.get("event_type", "show")
+    if kind not in EVENT_TYPES:
+        bad.append(f"bad event_type {kind}")
     status = s.get("event_status", "scheduled")
     if status not in STATUSES:
         bad.append(f"bad event_status {status}")
@@ -73,7 +76,7 @@ def validate(s: dict, zips: dict) -> tuple[dict, list[str]]:
         else:
             lat, lon, source = float(s["lat"]), float(s["lon"]), "given"
     row = dict(
-        id=show_id(s["name"], sd), name=s["name"].strip(), description=s.get("description"), start_date=sd, end_date=ed,
+        id=show_id(s["name"], sd), name=s["name"].strip(), event_type=kind, description=s.get("description"), start_date=sd, end_date=ed,
         event_status=status, venue=s.get("venue"), address=s.get("address"), city=s["city"].strip(), state_abbrev=st,
         zip=str(s["zip"]), lat=lat, lon=lon, geo_source=source, geo_fixed=fixed, admission=s.get("admission"),
         table_count=s.get("table_count"), categories="," + ",".join(cats) + ",", organizer=s.get("organizer"),

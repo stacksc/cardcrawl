@@ -11,7 +11,7 @@ RUN npm run build
 # ── 2. Runtime ──
 FROM python:3.12-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
-    CARDCRAWL_DB=/app/data/cardcrawl.db SUBMISSIONS_DB=/data/submissions.db WEB_DIST=/app/web/dist PORT=8080
+    CARDCRAWL_DB=/app/data/cardcrawl.db WEB_DIST=/app/web/dist PORT=8080
 WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
@@ -21,7 +21,7 @@ COPY data/source/ data/source/
 # Fails the image build if any seed show is invalid (bad ZIP, state mismatch, bad dates, unknown category).
 RUN python data/build_db.py && rm -rf data/source/zips.csv
 COPY --from=web /web/dist web/dist
-RUN useradd --create-home --uid 10001 app && mkdir -p /data && chown app /data
+RUN useradd --create-home --uid 10001 app
 USER app
 EXPOSE 8080
 CMD ["sh", "-c", "exec uvicorn api.main:app --host 0.0.0.0 --port ${PORT} --workers 1 --proxy-headers --forwarded-allow-ips='*'"]

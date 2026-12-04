@@ -31,7 +31,7 @@ export function SearchPage() {
     setSp(n, { replace: true });
   };
   const near = get("near");
-  const query = qs({ q: get("q"), near, radius: near ? get("radius", "50") : undefined, state: get("state"), when: get("when", "upcoming"), category: cats, limit: 100 });
+  const query = qs({ q: get("q"), near, radius: near ? get("radius", "50") : undefined, state: get("state"), when: get("when", "upcoming"), type: get("type"), category: cats, limit: 100 });
   const res = useQuery({ queryKey: ["search", query], queryFn: ({ signal }) => api.search(query, signal), placeholderData: (p) => p });
   const states = useQuery({ queryKey: ["states"], queryFn: api.states });
   const stateOpts = [{ value: "", label: "All states" }, ...(states.data ?? []).map((s: StateCount) => ({ value: s.abbrev, label: s.name, hint: String(s.count) }))];
@@ -47,6 +47,12 @@ export function SearchPage() {
         <Select label="State" value={get("state")} onChange={(v) => set({ state: v })} options={stateOpts} searchable />
         <input className="input" defaultValue={get("q")} onBlur={(e) => set({ q: e.target.value.trim() || null })} placeholder="Name, venue, promoter" aria-label="Keywords" />
       </form>
+      <div className="flex flex-wrap gap-2" role="group" aria-label="Type">
+        {[["", "Shows & auctions"], ["show", "Shows"], ["auction", "Auctions"]].map(([k, v]) => (
+          <button key={k} type="button" aria-pressed={get("type") === k} onClick={() => set({ type: k || null })}
+            className={`chip cursor-pointer !px-3 !py-1 ${get("type") === k ? "!border-cyan-400 !bg-cyan-500/20 !text-cyan-200" : "hover:border-zinc-500"}`}>{v}</button>
+        ))}
+      </div>
       <div className="flex flex-wrap gap-2" role="group" aria-label="Categories">
         {Object.entries(CATEGORY_LABELS).map(([k, v]) => (
           <button key={k} type="button" aria-pressed={cats.includes(k)} onClick={() => toggleCat(k)}
@@ -56,7 +62,7 @@ export function SearchPage() {
       {res.error && <p className="text-red-300">{(res.error as Error).message}</p>}
       {d && (
         <>
-          <p className="text-sm text-zinc-400" aria-live="polite">{d.total.toLocaleString()} shows{d.center ? ` within ${d.radius_mi} mi of ${d.center.label}` : ""}</p>
+          <p className="text-sm text-zinc-400" aria-live="polite">{d.total.toLocaleString()} results{d.center ? ` within ${d.radius_mi} mi of ${d.center.label}` : ""}</p>
           {d.notice && <p className="card p-4 text-zinc-300">{d.notice}</p>}
           <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
             <div className="space-y-3 lg:max-h-[640px] lg:overflow-auto lg:pr-1 scroll-thin">
@@ -66,11 +72,11 @@ export function SearchPage() {
           </div>
           {d.total > 0 && (
             <div className="grid gap-5 md:grid-cols-3">
-              <div className="card p-4"><h2 className="mb-3 text-sm font-semibold text-zinc-300">Shows by month</h2>
+              <div className="card p-4"><h2 className="mb-3 text-sm font-semibold text-zinc-300">By month</h2>
                 <BarChart rows={d.facets.month.map(([k, v]) => ({ key: k, label: monthLabel(k), value: v }))} /></div>
-              <div className="card p-4"><h2 className="mb-3 text-sm font-semibold text-zinc-300">Shows by state</h2>
+              <div className="card p-4"><h2 className="mb-3 text-sm font-semibold text-zinc-300">By state</h2>
                 <BarChart rows={d.facets.state.slice(0, 8).map(([k, v]) => ({ key: k, label: k, value: v }))} onPick={(k) => set({ state: k })} active={get("state")} /></div>
-              <div className="card p-4"><h2 className="mb-3 text-sm font-semibold text-zinc-300">Shows by category</h2>
+              <div className="card p-4"><h2 className="mb-3 text-sm font-semibold text-zinc-300">By category</h2>
                 <BarChart rows={d.facets.category.map(([k, v]) => ({ key: k, label: CATEGORY_LABELS[k] ?? k, value: v }))} onPick={toggleCat} /></div>
             </div>
           )}
