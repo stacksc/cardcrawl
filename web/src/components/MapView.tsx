@@ -6,10 +6,12 @@ import type { Center, Show } from "../lib/api";
 
 export type View = [number, number, number, number]; // south, west, north, east
 
-const dot = (hot: boolean) =>
+// Shows starting within a week glow and pulse; the hovered or selected pin gets a brighter ring.
+const soonCutoff = () => { const d = new Date(); d.setDate(d.getDate() + 7); return d.toISOString().slice(0, 10); };
+const dot = (hot: boolean, soon = false) =>
   L.divIcon({
     className: "",
-    html: `<span class="pin${hot ? " pin-hot" : ""}"></span>`,
+    html: `<span class="pin${soon ? " pin-soon" : ""}${hot ? " pin-hot" : ""}"></span>`,
     iconSize: [18, 18], iconAnchor: [9, 9],
   });
 
@@ -27,6 +29,7 @@ export function MapView({ places, center, radiusMi, highlightId, selectedId, onS
   const cluster = useRef<L.MarkerClusterGroup>();
   const extras = useRef<L.LayerGroup>();
   const markers = useRef(new Map<string, L.Marker>());
+  const placeById = useRef(new Map<string, Show>());
   const programmatic = useRef(false);
   const timer = useRef<number>();
   // Callbacks live in refs so the map isn't rebuilt every time the parent re-renders.
@@ -67,10 +70,11 @@ export function MapView({ places, center, radiusMi, highlightId, selectedId, onS
   useEffect(() => {
     const m = map.current, cg = cluster.current, ex = extras.current;
     if (!m || !cg || !ex) return;
-    cg.clearLayers(); ex.clearLayers(); markers.current.clear();
+    cg.clearLayers(); ex.clearLayers(); markers.current.clear(); placeById.current = new Map(places.map((x) => [x.id, x]));
     const pts: L.LatLngExpression[] = [];
+    const cutoff = soonCutoff();
     for (const p of places) {
-      const mk = L.marker([p.lat, p.lon], { icon: dot(false), title: p.name });
+      const mk = L.marker([p.lat, p.lon], { icon: dot(false, p.start_date <= cutoff), title: p.name });
       const pop = document.createElement("div");
       const a = document.createElement("a");
       a.href = `/show/${p.id}`; a.textContent = p.name; a.style.fontWeight = "600";
@@ -105,7 +109,8 @@ export function MapView({ places, center, radiusMi, highlightId, selectedId, onS
   useEffect(() => {
     markers.current.forEach((mk, id) => {
       const hot = id === highlightId || id === selectedId;
-      mk.setIcon(dot(hot)).setZIndexOffset(hot ? 1000 : 0);
+      const soon = (placeById.current.get(id)?.start_date ?? "9") <= soonCutoff();
+      mk.setIcon(dot(hot, soon)).setZIndexOffset(hot ? 1000 : 0);
       if (id === selectedId && !mk.isPopupOpen()) mk.openPopup();
     });
     if (!selectedId) map.current?.closePopup();
