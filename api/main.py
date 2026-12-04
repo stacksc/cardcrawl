@@ -186,6 +186,26 @@ def types():
     return [{"key": k, "label": v} for k, v in EVENT_TYPES.items()]
 
 
+@app.get("/api/sources")
+def sources():
+    """Where listings come from: one row per organizer page we confirmed them on."""
+    from urllib.parse import urlparse
+    by: dict[str, dict] = {}
+    for r in all_shows():
+        if r.get("source") == "sample" or not r.get("url"):
+            continue
+        host = urlparse(r["url"]).netloc.removeprefix("www.")
+        e = by.setdefault(host, {"host": host, "url": r["url"], "names": Counter(), "count": 0, "auctions": 0, "verified": ""})
+        e["count"] += 1
+        e["auctions"] += r["event_type"] == "auction"
+        e["verified"] = max(e["verified"], r.get("last_verified") or "")
+        if r.get("organizer"):
+            e["names"][r["organizer"]] += 1
+    return sorted(({"name": (e["names"].most_common(1)[0][0] if e["names"] else e["host"]), "host": e["host"], "url": e["url"],
+                    "listings": e["count"], "auctions": e["auctions"], "last_verified": e["verified"] or None} for e in by.values()),
+                  key=lambda x: (-x["listings"], x["host"]))
+
+
 @app.get("/api/states")
 def states():
     n = Counter(r["state_abbrev"] for r in all_shows() if r["end_date"] >= today().isoformat())
@@ -293,7 +313,7 @@ def spa(full_path: str):
     if "." in full_path.rsplit("/", 1)[-1]:  # a missing file (image, script...), not an app page
         raise HTTPException(404)
     path = "/" + full_path
-    if full_path in ("", "search"):
+    if full_path in ("", "search", "sources"):
         return _render_index(path)
     m = re.fullmatch(r"show/([a-z0-9-]+)", full_path)
     if m:

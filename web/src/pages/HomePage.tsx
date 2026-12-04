@@ -5,7 +5,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { ShowCard } from "../components/ShowCard";
 import { ClearableInput } from "../components/ClearableInput";
 import { LocateButton } from "../components/LocateButton";
-import { api, dateRange, qs } from "../lib/api";
+import { api, CATEGORY_LABELS, dateRange, qs } from "../lib/api";
 
 export function HomePage() {
   const nav = useNavigate();
@@ -17,6 +17,8 @@ export function HomePage() {
     queryKey: ["soon", applied], enabled: !!applied,
     queryFn: ({ signal }) => api.search(qs({ near: applied, radius: 250, limit: 6, sort: "date" }), signal),
   });
+  const states = useQuery({ queryKey: ["states"], queryFn: api.states });
+  const next = useQuery({ queryKey: ["next"], queryFn: ({ signal }) => api.search(qs({ limit: 9, sort: "date" }), signal), enabled: !applied });
   const go = (e: React.FormEvent) => {
     e.preventDefault();
     const v = near.trim();
@@ -27,7 +29,7 @@ export function HomePage() {
   return (
     <div className="space-y-10">
       <section className="pt-6 text-center">
-        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Find card shows near you</h1>
+        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Find card shows{stats.data?.auctions ? " and auctions" : ""} near you</h1>
         <p className="mx-auto mt-3 max-w-xl text-zinc-400">Sports cards, Pokémon and TCG, comics, coins and memorabilia. Search by ZIP, radius, state and date.</p>
         <form onSubmit={go} className="mx-auto mt-6 flex max-w-md gap-2">
           <ClearableInput className="flex-1" value={near} onChange={setNear} onClear={() => { setNear(""); setApplied(""); localStorage.removeItem("near"); }} placeholder="ZIP or City, ST" aria-label="ZIP or city" autoComplete="off" />
@@ -57,6 +59,35 @@ export function HomePage() {
               {soon.data && soon.data.hits.length > 0 && <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{soon.data.hits.map((s) => <ShowCard key={s.id} s={s} />)}</div>}
             </>
           )}
+        </section>
+      )}
+      {!applied && next.data && (
+        <section>
+          <div className="mb-3 flex items-end justify-between">
+            <h2 className="text-lg font-semibold">Coming up next</h2>
+            <Link className="text-sm text-amber-300 hover:underline" to="/search">See all {next.data.total} →</Link>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{next.data.hits.map((s) => <ShowCard key={s.id} s={s} />)}</div>
+        </section>
+      )}
+      <section>
+        <h2 className="mb-3 text-lg font-semibold">Browse by category</h2>
+        <div className="flex flex-wrap gap-2">
+          {Object.entries(CATEGORY_LABELS).filter(([k]) => k !== "bullion").map(([k, v]) => (
+            <Link key={k} to={`/search?category=${k}`} className="chip !px-3 !py-1.5 hover:border-amber-400 hover:text-amber-200">{v}</Link>
+          ))}
+        </div>
+      </section>
+      {states.data && (
+        <section>
+          <h2 className="mb-3 text-lg font-semibold">Browse by state</h2>
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+            {states.data.filter((x) => x.count > 0).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)).map((x) => (
+              <Link key={x.abbrev} to={`/search?state=${x.abbrev}`} className="card card-hover flex items-center justify-between px-3 py-2 text-sm">
+                <span className="truncate">{x.name}</span><span className="ml-2 text-xs tabular-nums text-amber-300">{x.count}</span>
+              </Link>
+            ))}
+          </div>
         </section>
       )}
     </div>
