@@ -2,6 +2,7 @@ import { useQuery } from "@tanstack/react-query";
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { BarChart } from "../components/BarChart";
+import { ClearableInput } from "../components/ClearableInput";
 import { LocateButton } from "../components/LocateButton";
 import { MapView } from "../components/MapView";
 import { Select } from "../components/Select";
@@ -33,30 +34,45 @@ export function SearchPage() {
   };
   const near = get("near"), lat = get("lat"), lon = get("lon");
   const located = !near && !!lat && !!lon;
-  const setNear = (v: string) => (v ? set({ near: v, lat: null, lon: null }) : set({ near: null }));
+  const [qInput, setQInput] = useState(get("q"));
+  const apply = (nv: string, qv: string) => {
+    const n = new URLSearchParams(sp);
+    if (nv) { n.set("near", nv); n.delete("lat"); n.delete("lon"); } else n.delete("near");
+    if (qv) n.set("q", qv); else n.delete("q");
+    n.delete("offset");
+    if (n.toString() !== sp.toString()) setSp(n, { replace: true });
+  };
   const query = qs({ q: get("q"), near, lat: located ? lat : undefined, lon: located ? lon : undefined, radius: near || located ? get("radius", "50") : undefined, state: get("state"), when: get("when", "upcoming"), type: get("type"), category: cats, limit: 100 });
   const res = useQuery({ queryKey: ["search", query], queryFn: ({ signal }) => api.search(query, signal), placeholderData: (p) => p });
   const states = useQuery({ queryKey: ["states"], queryFn: api.states });
   const stateOpts = [{ value: "", label: "All states" }, ...(states.data ?? []).map((s: StateCount) => ({ value: s.abbrev, label: s.name, hint: String(s.count) }))];
   const d = res.data;
   const [nearInput, setNearInput] = useState(near);
+  const stats = useQuery({ queryKey: ["stats"], queryFn: api.stats });
 
   return (
     <div className="space-y-5">
-      <form className="grid gap-2 sm:grid-cols-2 lg:grid-cols-6" onSubmit={(e) => { e.preventDefault(); setNear(nearInput.trim()); }}>
-        <input className="input lg:col-span-2" value={nearInput} onChange={(e) => setNearInput(e.target.value)} onBlur={() => { if (nearInput.trim() !== near) setNear(nearInput.trim()); }} placeholder={located ? "Your location (type to change)" : "ZIP or City, ST"} aria-label="Near" />
+      <form className="grid gap-2 sm:grid-cols-2 lg:grid-cols-6" onSubmit={(e) => { e.preventDefault(); apply(nearInput.trim(), qInput.trim()); }}>
+        <ClearableInput className="lg:col-span-2" value={nearInput} onChange={setNearInput} showClear={nearInput !== "" || located}
+          onClear={() => { setNearInput(""); set({ near: null, lat: null, lon: null }); }}
+          onBlur={() => { if (nearInput.trim() !== near) apply(nearInput.trim(), qInput.trim()); }}
+          placeholder={located ? "Your location (type to change)" : "ZIP or City, ST"} aria-label="Near" autoComplete="off" />
         <Select label="Radius" value={get("radius", "50")} onChange={(v) => set({ radius: v })} options={RADII} />
         <Select label="When" value={get("when", "upcoming")} onChange={(v) => set({ when: v })} options={WHEN} />
         <Select label="State" value={get("state")} onChange={(v) => set({ state: v })} options={stateOpts} searchable />
-        <input className="input" defaultValue={get("q")} onBlur={(e) => set({ q: e.target.value.trim() || null })} placeholder="Name, venue, promoter" aria-label="Keywords" />
+        <ClearableInput value={qInput} onChange={setQInput} onClear={() => { setQInput(""); set({ q: null }); }}
+          onBlur={() => { if (qInput.trim() !== get("q")) apply(nearInput.trim(), qInput.trim()); }}
+          placeholder="Name, venue, promoter" aria-label="Keywords" autoComplete="off" />
       </form>
       <LocateButton onLocated={(la, lo) => { setNearInput(""); set({ near: null, lat: la, lon: lo }); }} />
+      {!!stats.data?.auctions && (
       <div className="flex flex-wrap gap-2" role="group" aria-label="Type">
         {[["", "Shows & auctions"], ["show", "Shows"], ["auction", "Auctions"]].map(([k, v]) => (
           <button key={k} type="button" aria-pressed={get("type") === k} onClick={() => set({ type: k || null })}
             className={`chip cursor-pointer !px-3 !py-1 ${get("type") === k ? "!border-cyan-400 !bg-cyan-500/20 !text-cyan-200" : "hover:border-zinc-500"}`}>{v}</button>
         ))}
       </div>
+      )}
       <div className="flex flex-wrap gap-2" role="group" aria-label="Categories">
         {Object.entries(CATEGORY_LABELS).map(([k, v]) => (
           <button key={k} type="button" aria-pressed={cats.includes(k)} onClick={() => toggleCat(k)}

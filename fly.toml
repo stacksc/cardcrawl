@@ -9,6 +9,9 @@ primary_region = 'ord'
 [build]
   dockerfile = 'Dockerfile'
 
+[env]
+  SITE_URL = 'https://cardcrawl.fly.dev'
+
 [http_service]
   internal_port = 8080
   force_https = true
