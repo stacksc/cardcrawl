@@ -6,6 +6,8 @@ const MORE = [
   { group: "Estate and collectibles auctions", note: "Thousands of local auctions. These sites don't offer a public feed, so we link to them instead of copying them.", links: [
     ["AuctionZip", "https://www.auctionzip.com"], ["EstateSales.net", "https://www.estatesales.net"], ["LiveAuctioneers", "https://www.liveauctioneers.com"],
     ["Invaluable", "https://www.invaluable.com"], ["HiBid", "https://hibid.com"], ["Proxibid", "https://www.proxibid.com"]] },
+  { group: "Government & police auctions", note: "Mostly online, and mostly vehicles and equipment, with the odd coin or jewelry lot. We link to them instead of listing them.", links: [
+    ["GovDeals", "https://www.govdeals.com"], ["PropertyRoom", "https://www.propertyroom.com"], ["GSA Auctions", "https://gsaauctions.gov"], ["US Marshals Service", "https://www.usmarshals.gov"]] },
   { group: "Other show calendars", note: "Independent calendars worth checking too. CardCrawl does not copy from them.", links: [
     ["The Card Shop Finder", "https://thecardshopfinder.com/events"], ["Sports Card Investor", "https://sportscardinvestor.com/card-shows"],
     ["Sports Collectors Digest", "https://sportscollectorsdigest.com/show-calendar"], ["Cardboard Connection", "https://www.cardboardconnection.com"]] },
