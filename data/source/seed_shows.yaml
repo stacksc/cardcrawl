@@ -84,6 +84,36 @@
   organizer: Tampa Bay Sports Card Shows
   source: seed
   source_url: https://tampacardshow.com
+- name: Sports Card and Collectible Show - Morgantown Mall
+  start_date: '2026-12-11'
+  end_date: '2026-12-13'
+  city: Morgantown
+  state: WV
+  venue: Morgantown Mall
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/sports-card-and-collectible-show-morgantown-wv-2026-12-11
+  series_id: morgantown-mall-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/sports-card-and-collectible-show-morgantown-wv-2026-12-11
+  zip: '26502'
+- name: Utah County TCG & Sports Card Holiday Expo
+  start_date: '2026-12-11'
+  end_date: '2026-12-12'
+  city: Spanish Fork
+  state: UT
+  venue: Spanish Fork Fairgrounds - Ponderosa Building
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/utah-county-tcg-sports-card-holiday-expo-spanish-fork-ut-2026-12-11
+  series_id: utah-county-holiday-expo
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/utah-county-tcg-sports-card-holiday-expo-spanish-fork-ut-2026-12-11
+  zip: '84660'
 - name: Nashville Cards And More
   start_date: '2026-12-12'
   end_date: '2026-12-13'
@@ -132,6 +162,158 @@
   zip: '39531'
   organizer: The Flip Trade Show
   series_id: the-flip-biloxi
+- name: The 4th Rhody Collectors Show
+  start_date: '2026-12-12'
+  end_date: '2026-12-12'
+  city: Coventry
+  state: RI
+  venue: Coventry Memorial VFW Post 9404
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/the-4th-rhody-collectors-show-coventry-ri-2026-12-12
+  series_id: rhody-collectors-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/the-4th-rhody-collectors-show-coventry-ri-2026-12-12
+  zip: 02816
+- name: Southern WV Card Show
+  start_date: '2026-12-12'
+  end_date: '2026-12-13'
+  city: Beckley
+  state: WV
+  venue: Crossroads Mall
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/southern-wv-card-show-beckley-wv-2026-12-12
+  series_id: southern-wv-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/southern-wv-card-show-beckley-wv-2026-12-12
+  zip: '25801'
+- name: Greenville Sports Cards, TCG, and Pokemon Show
+  start_date: '2026-12-12'
+  end_date: '2026-12-12'
+  city: Greenville
+  state: SC
+  venue: 17 Co Baseball Performance Center
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/greenville-sports-cards-tcg-and-pokemon-show-greenville-sc-2026-12-12
+  series_id: greenville-sc-card-tcg-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/greenville-sports-cards-tcg-and-pokemon-show-greenville-sc-2026-12-12
+  zip: '29601'
+- name: Omaha Trading Card Fest
+  start_date: '2026-12-12'
+  end_date: '2026-12-13'
+  city: La Vista
+  state: NE
+  venue: Embassy Suites Omaha- La Vista/Hotel & Conference Center
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/omaha-trading-card-fest-la-vista-ne-2026-12-12
+  series_id: omaha-trading-card-fest
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/omaha-trading-card-fest-la-vista-ne-2026-12-12
+  zip: '68128'
+- name: Holiday Pokemon & Sports Card Show - Pocatello
+  start_date: '2026-12-12'
+  end_date: '2026-12-12'
+  city: Pocatello
+  state: ID
+  venue: Mountain View Event Center
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/holiday-pokemon-sports-card-show-pocatello-id-2026-12-12
+  series_id: pocatello-pokemon-sports-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/holiday-pokemon-sports-card-show-pocatello-id-2026-12-12
+  zip: '83205'
+- name: Idaho Falls Card Show
+  start_date: '2026-12-12'
+  end_date: '2026-12-12'
+  city: Idaho Falls
+  state: ID
+  venue: Bonneville County Fairground - Activity Building
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/idaho-falls-card-show-idaho-falls-id-2026-12-12
+  series_id: idaho-falls-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/idaho-falls-card-show-idaho-falls-id-2026-12-12
+  zip: '83404'
+- name: The North Mississippi Trading Card & Memorabilia Show
+  start_date: '2026-12-12'
+  end_date: '2026-12-12'
+  city: Oxford
+  state: MS
+  venue: Oxford Activity Center
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/oxford-the-north-mississippi-trading-card-memorabilia-show-2026-12-12-y01y
+  series_id: north-mississippi-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/oxford-the-north-mississippi-trading-card-memorabilia-show-2026-12-12-y01y
+  zip: '38655'
+- name: Hillsboro Card Fest
+  start_date: '2026-12-12'
+  end_date: '2026-12-12'
+  city: Cornelius
+  state: OR
+  venue: Candelaria Farms
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/hillsboro-card-fest-cornelius-or-2026-12-12
+  series_id: hillsboro-card-fest
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/hillsboro-card-fest-cornelius-or-2026-12-12
+  zip: '97113'
+- name: Front Row Card Show Portland (December)
+  start_date: '2026-12-12'
+  end_date: '2026-12-13'
+  city: Portland
+  state: OR
+  venue: Oregon Convention Center
+  organizer: Front Row Card Shows
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/front-row-card-show-portland-portland-or-2026-12-12-1774322835290
+  series_id: front-row-portland
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/front-row-card-show-portland-portland-or-2026-12-12-1774322835290
+  zip: '97204'
+- name: Salt Lake City Palooza
+  start_date: '2026-12-12'
+  end_date: '2026-12-13'
+  city: Salt Lake City
+  state: UT
+  venue: Hilton Salt Lake City Center
+  organizer: Collectors Palooza
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/salt-lake-city-palooza-salt-lake-city-ut-2026-12-13
+  series_id: slc-palooza
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/salt-lake-city-palooza-salt-lake-city-ut-2026-12-13
+  zip: '84115'
 - name: Collectors Palooza (December)
   start_date: '2026-12-13'
   end_date: '2026-12-13'
@@ -164,6 +346,81 @@
   organizer: TCG-Kon
   series_id: tcg-kon-louisville
   zip: '40205'
+- name: The Southern Vermont Card Show Extravaganza
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: Brattleboro
+  state: VT
+  venue: Carl M Dessaint VFW
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/the-southern-vermont-card-show-extravaganza-2-brattleboro-vt-2026-12-13
+  series_id: southern-vermont-card-show-extravaganza
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/the-southern-vermont-card-show-extravaganza-2-brattleboro-vt-2026-12-13
+  zip: '05302'
+- name: Salem Derry Monthly Card Show
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: Salem
+  state: NH
+  venue: Derry Salem Elks
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/salem-derry-monthly-card-show-salem-nh-2026-12-13
+  series_id: salem-derry-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/salem-derry-monthly-card-show-salem-nh-2026-12-13
+  zip: 03079
+- name: Ocean State Card Con
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: West Warwick
+  state: RI
+  venue: West Warwick Civic Center
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/ocean-state-card-con-west-warwick-ri-2026-12-13
+  series_id: ocean-state-card-con
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/ocean-state-card-con-west-warwick-ri-2026-12-13
+  zip: 02893
+- name: Omaha Card Show
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: Omaha
+  state: NE
+  venue: Firefighters Hall
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/omaha-card-show-omaha-ne-2026-12-13-1774322593786
+  series_id: omaha-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/omaha-card-show-omaha-ne-2026-12-13-1774322593786
+  zip: '68132'
+- name: The Mid Delaware Sports & Trading Card Show
+  start_date: '2026-12-14'
+  end_date: '2026-12-14'
+  city: Hartly
+  state: DE
+  venue: Hartly Volunteer Fire Company
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/the-mid-delaware-sports-trading-card-show-hartley-de-2026-12-14
+  series_id: mid-delaware-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/the-mid-delaware-sports-trading-card-show-hartley-de-2026-12-14
+  zip: '19953'
 - name: Raleigh TCG Con XV
   start_date: '2026-12-18'
   end_date: '2026-12-20'
@@ -249,6 +506,112 @@
   zip: '35801'
   organizer: The Flip Trade Show
   series_id: the-flip-huntsville
+- name: WV Card Show - Holiday Show
+  start_date: '2026-12-19'
+  end_date: '2026-12-19'
+  city: Morgantown
+  state: WV
+  venue: Mylan Park
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/wv-card-show-holiday-show-morgantown-wv-2026-12-19
+  series_id: wv-card-show-morgantown
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/wv-card-show-holiday-show-morgantown-wv-2026-12-19
+  zip: '26502'
+- name: Sports Cards and Collectible Show - Citadel Mall
+  start_date: '2026-12-19'
+  end_date: '2026-12-19'
+  city: Charleston
+  state: SC
+  venue: Citadel Mall
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/sports-cards-and-collectible-show-charleston-sc-2026-12-19
+  series_id: charleston-sc-citadel-mall-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/sports-cards-and-collectible-show-charleston-sc-2026-12-19
+  zip: '29403'
+- name: Conway Card Show
+  start_date: '2026-12-19'
+  end_date: '2026-12-19'
+  city: Conway
+  state: SC
+  venue: American Legion
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/conway-card-show-conway-sc-2026-12-19
+  series_id: conway-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/conway-card-show-conway-sc-2026-12-19
+  zip: '29526'
+- name: HNL Card Fest
+  start_date: '2026-12-19'
+  end_date: '2026-12-20'
+  city: Honolulu
+  state: HI
+  venue: Hawaii Convention Center
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/hnl-card-fest-honolulu-hi-2026-12-19
+  series_id: hnl-card-fest
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/hnl-card-fest-honolulu-hi-2026-12-19
+  zip: '96823'
+- name: Capital City Collectibles - Holly Jolly Card Show
+  start_date: '2026-12-19'
+  end_date: '2026-12-19'
+  city: Cheyenne
+  state: WY
+  venue: LCCC Union Pacific Centennial Rm 129/230
+  organizer: Capital City Collectibles
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/capital-city-collectibles-holly-jolly-card-show-cheyenne-wy-2026-12-19
+  series_id: capital-city-holly-jolly-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/capital-city-collectibles-holly-jolly-card-show-cheyenne-wy-2026-12-19
+  zip: '82001'
+- name: Cody's Christmas Cards & Collectibles Show
+  start_date: '2026-12-19'
+  end_date: '2026-12-19'
+  city: Cody
+  state: WY
+  venue: Holiday Inn
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/codys-christmas-cards-collectibles-show-cody-wy-2026-12-19
+  series_id: codys-christmas-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/codys-christmas-cards-collectibles-show-cody-wy-2026-12-19
+  zip: '82414'
+- name: Dover Sports Card Show
+  start_date: '2026-12-20'
+  end_date: '2026-12-20'
+  city: Dover
+  state: NH
+  venue: Dover Elks Lodge
+  categories:
+  - sports
+  url: https://www.treasurehunter.show/show/dover-sports-card-show-dover-nh-2026-12-20
+  series_id: dover-nh-sports-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/dover-sports-card-show-dover-nh-2026-12-20
+  zip: 03821
 - name: Christmas Card Show
   start_date: '2026-12-26'
   end_date: '2026-12-27'
@@ -281,6 +644,66 @@
   organizer: TCG-Kon
   series_id: tcg-kon-rogers
   zip: '72757'
+- name: PokeKon Fest Charleston
+  start_date: '2026-12-26'
+  end_date: '2026-12-26'
+  city: Charleston
+  state: SC
+  venue: Embassy Suites Convention Center
+  categories:
+  - tcg
+  url: https://www.treasurehunter.show/show/pokekon-fest-charleston-charleston-sc-2026-12-26-1774322918155
+  series_id: pokekon-fest-charleston
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/pokekon-fest-charleston-charleston-sc-2026-12-26-1774322918155
+  zip: '29403'
+- name: Casper Holiday Pokemon & Sports Card Show
+  start_date: '2026-12-26'
+  end_date: '2026-12-26'
+  city: Casper
+  state: WY
+  venue: Western Heritage Hotel & Conference Center
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/casper-holiday-pokemon-sports-card-show-casper-wy-2026-12-26
+  series_id: casper-pokemon-sports-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/casper-holiday-pokemon-sports-card-show-casper-wy-2026-12-26
+  zip: '82601'
+- name: Mainely Card Show
+  start_date: '2026-12-27'
+  end_date: '2026-12-27'
+  city: Sanford
+  state: ME
+  venue: Sanford Memorial Gym
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/mainely-card-show-sanford-me-2026-12-27
+  series_id: mainely-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/mainely-card-show-sanford-me-2026-12-27
+  zip: '04073'
+- name: Paradise Card Show
+  start_date: '2026-12-27'
+  end_date: '2026-12-27'
+  city: Honolulu
+  state: HI
+  venue: The Republik
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/paradise-card-show-honolulu-hi-2026-12-27
+  series_id: paradise-card-show-honolulu
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/paradise-card-show-honolulu-hi-2026-12-27
+  zip: '96823'
 - name: OK Collects Card Show (Jan 2027)
   start_date: '2027-01-02'
   end_date: '2027-01-03'
@@ -318,6 +741,36 @@
   source: seed
   source_url: https://sites.google.com/view/utahvalleycardexpo/home
   event_type: show
+- name: Salem's Trading Card Showcase & Collectible Show
+  start_date: '2027-01-02'
+  end_date: '2027-01-03'
+  city: Salem
+  state: OR
+  venue: Salem Scottish Rite Center
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/salems-trading-card-showcase-collectible-show-salem-or-2027-01-02
+  series_id: salem-trading-card-showcase
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/salems-trading-card-showcase-collectible-show-salem-or-2027-01-02
+  zip: '97301'
+- name: Elite TCG Card Show
+  start_date: '2027-01-03'
+  end_date: '2027-01-03'
+  city: Wilmington
+  state: DE
+  venue: Doubletree by Hilton
+  categories:
+  - tcg
+  url: https://www.treasurehunter.show/show/elite-tcg-card-show-wilmington-de-2027-01-03
+  series_id: elite-tcg-wilmington
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/elite-tcg-card-show-wilmington-de-2027-01-03
+  zip: '19801'
 - name: GAS Card Show - Shawnee
   start_date: '2027-01-08'
   end_date: '2027-01-10'
@@ -460,6 +913,66 @@
   table_count: 600
   organizer: Front Row Card Show
   series_id: front-row-las-vegas
+- name: DJ's Sports Card Show
+  start_date: '2027-01-09'
+  end_date: '2027-01-09'
+  city: Smyrna
+  state: DE
+  venue: Boys & Girls Club
+  categories:
+  - sports
+  url: https://www.treasurehunter.show/show/djs-sports-card-show-smyrna-de-2027-01-09
+  series_id: djs-sports-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/djs-sports-card-show-smyrna-de-2027-01-09
+  zip: '19977'
+- name: Magnolia TCG Expo
+  start_date: '2027-01-09'
+  end_date: '2027-01-10'
+  city: Jackson
+  state: MS
+  venue: Mississippi Trade Mart
+  categories:
+  - tcg
+  url: https://www.treasurehunter.show/show/magnolia-tcg-expo-jackson-ms-2027-01-09
+  series_id: magnolia-tcg-expo
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/magnolia-tcg-expo-jackson-ms-2027-01-09
+  zip: '39202'
+- name: The C2 Show Cards & Collectibles
+  start_date: '2027-01-09'
+  end_date: '2027-01-09'
+  city: Biloxi
+  state: MS
+  venue: D'Iberville High School
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/the-c2-show-cards-collectibles-biloxi-ms-2027-01-09
+  series_id: the-c2-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/the-c2-show-cards-collectibles-biloxi-ms-2027-01-09
+  zip: '39531'
+- name: The Cardboard Exchange Expo - Ogden
+  start_date: '2027-01-09'
+  end_date: '2027-01-09'
+  city: Ogden
+  state: UT
+  venue: Golden Spike Arena Exhibit Hall
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/the-cardboard-exchange-expo-ogden-ogden-ut-2027-01-09
+  series_id: cardboard-exchange-expo-ogden
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/the-cardboard-exchange-expo-ogden-ogden-ut-2027-01-09
+  zip: '84407'
 - name: Tampa Bay Card Show (Jan 2027)
   start_date: '2027-01-11'
   end_date: '2027-01-12'
@@ -508,6 +1021,37 @@
   organizer: The Flip Trade Show
   series_id: the-flip-trussville
   zip: '35173'
+- name: Pallet Town Card Show
+  start_date: '2027-01-16'
+  end_date: '2027-01-16'
+  city: Westbrook
+  state: ME
+  venue: Westbrook Community Center Learns Wing
+  categories:
+  - tcg
+  url: https://www.treasurehunter.show/show/pallet-town-card-show-westbrook-me-2027-01-16
+  series_id: pallet-town-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/pallet-town-card-show-westbrook-me-2027-01-16
+  zip: 04092
+- name: Wantedpromotions Card Show
+  start_date: '2027-01-16'
+  end_date: '2027-01-16'
+  city: Rehoboth Beach
+  state: DE
+  venue: Rehoboth Beach Convention Center
+  organizer: Wanted Promotions
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/wantedpromotions-card-show-rehoboth-beach-de-2027-01-16
+  series_id: rehoboth-beach-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/wantedpromotions-card-show-rehoboth-beach-de-2027-01-16
+  zip: '19971'
 - name: EC3CON January
   start_date: '2027-01-17'
   end_date: '2027-01-17'
@@ -526,6 +1070,51 @@
   organizer: East Coast Collectibles (EC3CON)
   source: seed
   source_url: https://ec3con.com
+- name: 'Great Plains Cards & Collectibles Show #3'
+  start_date: '2027-01-17'
+  end_date: '2027-01-17'
+  city: Sioux Falls
+  state: SD
+  venue: Hilton Garden Inn Downtown Sioux Falls
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/great-plains-cards-collectibles-show-3-sioux-falls-sd-2027-01-17
+  series_id: great-plains-cards-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/great-plains-cards-collectibles-show-3-sioux-falls-sd-2027-01-17
+  zip: '57104'
+- name: Pendleton - Grand Card Expo
+  start_date: '2027-01-17'
+  end_date: '2027-01-17'
+  city: Pendleton
+  state: OR
+  venue: Wildhorse Resort & Casino
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/pendleton-grand-card-expo-pendleton-or-2027-01-17
+  series_id: pendleton-grand-card-expo
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/pendleton-grand-card-expo-pendleton-or-2027-01-17
+  zip: '97801'
+- name: Portland TCG Convention
+  start_date: '2027-01-22'
+  end_date: '2027-01-24'
+  city: Portland
+  state: OR
+  venue: Oregon Convention Center
+  categories:
+  - tcg
+  url: https://www.treasurehunter.show/show/portland-tcg-convention-portland-or-2027-01-22
+  series_id: portland-tcg-convention
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/portland-tcg-convention-portland-or-2027-01-22
+  zip: '97204'
 - name: The Syndicate Trade Show - Kansas City
   start_date: '2027-01-23'
   end_date: '2027-01-24'
@@ -579,6 +1168,52 @@
   admission: Free
   organizer: 757 Card Shows
   series_id: 757-card-shows-vb-fieldhouse
+- name: What's On Second Card and Collectable Show
+  start_date: '2027-01-23'
+  end_date: '2027-01-23'
+  city: Greenville
+  state: SC
+  venue: Marriott Greenville
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/whats-on-second-card-and-collectable-show-greenville-sc-2027-01-23
+  series_id: whats-on-second-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/whats-on-second-card-and-collectable-show-greenville-sc-2027-01-23
+  zip: '29601'
+- name: Omaha Comic, Toy & TCG Card Show
+  start_date: '2027-01-23'
+  end_date: '2027-01-23'
+  city: Omaha
+  state: NE
+  venue: Oak View Mall
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/omaha-comic-toy-tcg-card-show-omaha-ne-2027-01-23
+  series_id: omaha-comic-toy-tcg-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/omaha-comic-toy-tcg-card-show-omaha-ne-2027-01-23
+  zip: '68132'
+- name: Case Hit Promotions Cards & Collectibles Show
+  start_date: '2027-01-23'
+  end_date: '2027-01-23'
+  city: Cheyenne
+  state: WY
+  venue: Laramie County Fairgrounds Community Bldg
+  organizer: Case Hit Promotions
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/case-hit-promotions-cards-collectibles-show-bldg-cheyenne-wy-2027-01-23
+  series_id: case-hit-promotions-cheyenne
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/case-hit-promotions-cards-collectibles-show-bldg-cheyenne-wy-2027-01-23
+  zip: '82001'
 - name: VIP Sports Card Show North (January)
   start_date: '2027-01-24'
   end_date: '2027-01-24'
@@ -593,6 +1228,21 @@
   address: 2577 W Greenway Rd
   series_id: vip-sports-card-show-north
   zip: '85013'
+- name: New England For The Hobby Card Show
+  start_date: '2027-01-24'
+  end_date: '2027-01-24'
+  city: Smithfield
+  state: RI
+  venue: Elk's Lodge
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/new-england-for-the-hobby-card-show-smithfield-ri-2027-01-24
+  series_id: new-england-for-the-hobby
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/new-england-for-the-hobby-card-show-smithfield-ri-2027-01-24
+  zip: 02917
 - name: Wisconsin Card Show (Winter)
   start_date: '2027-01-29'
   end_date: '2027-01-31'
@@ -626,6 +1276,21 @@
   table_count: 220
   source: seed
   source_url: https://www.gas-shows.com
+- name: South Carolina's Premier Sports Cards & Collectibles Show
+  start_date: '2027-01-29'
+  end_date: '2027-01-31'
+  city: Columbia
+  state: SC
+  venue: S.C. State Fairgrounds (Cantey Building)
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/south-carolinas-premier-sports-cards-collectibles-show-columbia-sc-2027-01-29
+  series_id: sc-premier-cards-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/south-carolinas-premier-sports-cards-collectibles-show-columbia-sc-2027-01-29
+  zip: '29204'
 - name: The Waukesha Card Show
   start_date: '2027-01-30'
   end_date: '2027-01-30'
@@ -713,6 +1378,51 @@
   zip: '33612'
   source: seed
   source_url: https://syndicatetradeshow.com
+- name: On The Level Card Show
+  start_date: '2027-01-30'
+  end_date: '2027-01-30'
+  city: West Greenwich
+  state: RI
+  venue: 'Coventry-West Greenwich Elks Lodge #2285'
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/on-the-level-card-show-west-greenwich-ri-2027-01-30
+  series_id: on-the-level-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/on-the-level-card-show-west-greenwich-ri-2027-01-30
+  zip: 02817
+- name: Moscow Sports & Pokemon Show
+  start_date: '2027-01-30'
+  end_date: '2027-01-30'
+  city: Moscow
+  state: ID
+  venue: Latah County Fairgrounds
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/moscow-sports-pokemon-show-moscow-id-2027-01-30
+  series_id: moscow-sports-pokemon-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/moscow-sports-pokemon-show-moscow-id-2027-01-30
+  zip: '83844'
+- name: Mississippi Coast Card Show
+  start_date: '2027-01-30'
+  end_date: '2027-01-30'
+  city: D'Iberville
+  state: MS
+  venue: D'Iberville Community Center
+  zip: '39540'
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/mississippi-coast-card-show-diberville-ms-2027-01-30
+  series_id: mississippi-coast-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/mississippi-coast-card-show-diberville-ms-2027-01-30
 - name: Pokemon/TCG Non-Sports Card Show (Waukesha)
   start_date: '2027-01-31'
   end_date: '2027-01-31'
@@ -729,6 +1439,21 @@
   admission: $2; free ages 12 and under and for everyone after 2pm
   source: seed
   source_url: https://waukeshacardshow.com
+- name: Cranston Sports Card Show
+  start_date: '2027-01-31'
+  end_date: '2027-01-31'
+  city: Cranston
+  state: RI
+  venue: Rhodes on the Pawtuxet Hall
+  categories:
+  - sports
+  url: https://www.treasurehunter.show/show/cranston-sports-card-show-cranston-ri-2027-01-31
+  series_id: cranston-sports-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/cranston-sports-card-show-cranston-ri-2027-01-31
+  zip: 02920
 - name: The Ohio State Card Show
   start_date: '2027-02-05'
   end_date: '2027-02-06'
@@ -810,6 +1535,36 @@
   venue: Rivers Casino Philadelphia
   series_id: fishtown-card-show
   zip: '19133'
+- name: Pokemon, Sports Cards & More
+  start_date: '2027-02-06'
+  end_date: '2027-02-06'
+  city: Honolulu
+  state: HI
+  venue: Hawaii Convention Center Ground Floor Exhibition Hall III
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/pokemon-sports-cards-more-honolulu-hi-2027-02-06
+  series_id: pokemon-sports-cards-more-honolulu
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/pokemon-sports-cards-more-honolulu-hi-2027-02-06
+  zip: '96823'
+- name: Exeter NH Card Show
+  start_date: '2027-02-07'
+  end_date: '2027-02-07'
+  city: Exeter
+  state: NH
+  venue: Town Hall
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/exeter-exeter-nh-card-show-2027-02-07-vux2
+  series_id: exeter-nh-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/exeter-exeter-nh-card-show-2027-02-07-vux2
+  zip: 03833
 - name: The Waukesha Card Show
   start_date: '2027-02-13'
   end_date: '2027-02-13'
@@ -945,6 +1700,37 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '30305'
+- name: The West Van Card Show
+  start_date: '2027-02-20'
+  end_date: '2027-02-21'
+  city: Hillsboro
+  state: OR
+  venue: Wingspan Event and Conference Center
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/the-west-van-card-show-hillsboro-or-2027-02-20
+  series_id: west-van-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/the-west-van-card-show-hillsboro-or-2027-02-20
+  zip: '97124'
+- name: Maximum Card Show - Salt Lake City
+  start_date: '2027-02-20'
+  end_date: '2027-02-20'
+  city: Salt Lake City
+  state: UT
+  venue: Salt Lake City Marriott Downtown City Creek
+  organizer: Maximum Card Show
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/maximum-card-show-salt-lake-city-180-tables-salt-lake-city-ut-2027-02-20
+  series_id: maximum-card-show-slc
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/maximum-card-show-salt-lake-city-180-tables-salt-lake-city-ut-2027-02-20
+  zip: '84115'
 - name: Tampa Bay Card Show (Feb 2027)
   start_date: '2027-02-26'
   end_date: '2027-02-27'
@@ -1019,6 +1805,21 @@
   organizer: Front Row Card Show
   series_id: front-row-portland
   zip: '97204'
+- name: Mainely Card Shows
+  start_date: '2027-02-27'
+  end_date: '2027-02-27'
+  city: Sanford
+  state: ME
+  venue: Memorial Gym
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/mainely-card-shows-sanford-me-2027-02-27
+  series_id: mainely-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/mainely-card-shows-sanford-me-2027-02-27
+  zip: '04073'
 - name: NorthEast ComicCon (March)
   start_date: '2027-03-05'
   end_date: '2027-03-07'
@@ -1162,6 +1963,36 @@
   organizer: The Flip Trade Show
   series_id: the-flip-sand-mountain
   zip: '35950'
+- name: The Fargo Card Show
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Fargo
+  state: ND
+  venue: Veterans Memorial Arena
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/the-fargo-card-show-fargo-nd-2027-03-13
+  series_id: fargo-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/the-fargo-card-show-fargo-nd-2027-03-13
+  zip: '58106'
+- name: Hells Canyon Card Show
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Lewiston
+  state: ID
+  venue: Schweitzer Boys & Girls Club
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/hells-canyon-card-show-lewiston-id-2027-03-13
+  series_id: hells-canyon-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/hells-canyon-card-show-lewiston-id-2027-03-13
+  zip: '83501'
 - name: Chicago Sports Spectacular (March 2027)
   start_date: 2027-03-19
   end_date: 2027-03-21
@@ -1360,6 +2191,21 @@
   zip: '71101'
   admission: $10-$150 (ticket tiers)
   series_id: shreveport-card-show
+- name: Sioux Falls Card Show
+  start_date: '2027-04-03'
+  end_date: '2027-04-03'
+  city: Sioux Falls
+  state: SD
+  venue: Sioux Falls Convention Center
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/sioux-falls-card-show-sioux-falls-sd-2027-04-03
+  series_id: sioux-falls-card-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/sioux-falls-card-show-sioux-falls-sd-2027-04-03
+  zip: '57104'
 - name: Collect-A-Con Chicago (Apr)
   start_date: 2027-04-09
   end_date: 2027-04-11
@@ -1580,6 +2426,22 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '90007'
+- name: 2 Rocks East Coast Card Shows - Newmarket
+  start_date: '2027-04-24'
+  end_date: '2027-04-24'
+  city: Newmarket
+  state: NH
+  venue: Rockingham Ball Room
+  organizer: 2 Rocks East Coast Card Shows
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/2-rocks-east-coast-card-shows-newmarket-nh-2027-04-24
+  series_id: 2-rocks-newmarket
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/2-rocks-east-coast-card-shows-newmarket-nh-2027-04-24
+  zip: 03857
 - name: Northeast Sports Card Expo - Stamford (May)
   start_date: 2027-05-01
   end_date: 2027-05-02
@@ -1677,6 +2539,22 @@
   organizer: West Coast Card Show
   source: seed
   source_url: https://www.westcoastcardshow.com/
+- name: Greenie Sports Cards - Charleston
+  start_date: '2027-05-14'
+  end_date: '2027-05-14'
+  city: Charleston
+  state: WV
+  venue: Charleston Convention Center
+  organizer: Greenie Sports Cards
+  categories:
+  - sports
+  url: https://www.treasurehunter.show/show/greenie-sports-cards-charleston-charleston-wv-2027-05-14
+  series_id: greenie-sports-cards-charleston
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/greenie-sports-cards-charleston-charleston-wv-2027-05-14
+  zip: '25317'
 - name: Collect-A-Con Phoenix
   start_date: '2027-05-15'
   end_date: '2027-05-16'
@@ -1781,6 +2659,21 @@
   admission: $2; free ages 12 and under and for everyone after 2pm
   source: seed
   source_url: https://waukeshacardshow.com
+- name: New England Card Show
+  start_date: '2027-05-22'
+  end_date: '2027-05-23'
+  city: Portland
+  state: ME
+  venue: University of Southern Maine / Sullivan Gym
+  categories:
+  - multi
+  url: https://www.treasurehunter.show/show/new-england-card-show-portland-me-2027-05-22
+  series_id: new-england-card-show-portland
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.treasurehunter.show/show/new-england-card-show-portland-me-2027-05-22
+  zip: '04104'
 - name: GAS Card Show - St. Charles
   start_date: '2027-05-28'
   end_date: '2027-05-30'
