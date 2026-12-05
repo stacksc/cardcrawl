@@ -1,23 +1,5 @@
 # Hand-seeded major shows. Only add a show after checking the organizer's own page; last_verified is that date.
 # Merge new batches with: python data/merge_seed.py batch.yaml --write
-- name: New Hampshire Coin & Currency Expo (December 2026)
-  start_date: '2026-12-04'
-  end_date: '2026-12-05'
-  city: Manchester
-  state: NH
-  venue: DoubleTree by Hilton Manchester Downtown, 700 Elm Street
-  categories:
-  - coins
-  - bullion
-  admission: $7.00 per person per day (online or at the door)
-  organizer: EBW Productions, LLC
-  url: https://nhcoinexpo.com
-  series_id: nh-coin-currency-expo
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://nhcoinexpo.com
-  event_type: show
-  zip: '03105'
 - name: Collectors Mega Show
   start_date: '2026-12-05'
   end_date: '2026-12-05'
@@ -115,23 +97,6 @@
   source: seed
   source_url: https://cardsandmoretour.com/upcoming-events/
   zip: '37222'
-- name: Horst Auctioneers Coin Auction (December)
-  event_type: auction
-  start_date: 2026-12-17
-  end_date: 2026-12-17
-  venue: Horst Auctioneers
-  address: 50 Durlach Road
-  city: Ephrata
-  state: PA
-  zip: '17522'
-  categories:
-  - coins
-  organizer: Horst Auctioneers
-  url: https://www.horstauction.com/coin-currency-auctions/upcoming-coin-currency-auctions/december-17-2026-coin-auction/
-  series_id: horst-coin-auction
-  last_verified: 2026-12-04
-  source: seed
-  source_url: https://www.horstauction.com/coin-currency-auctions/upcoming-coin-currency-auctions/december-17-2026-coin-auction/
 - name: Raleigh TCG Con XV
   start_date: '2026-12-18'
   end_date: '2026-12-20'
@@ -380,40 +345,6 @@
   source: seed
   source_url: https://tampacardshow.com
   zip: '33606'
-- name: Wilmington Coin Show
-  start_date: '2027-01-14'
-  end_date: '2027-01-16'
-  city: New Castle
-  state: DE
-  categories:
-  - coins
-  url: https://sites.google.com/site/wilmingtoncoinclubofdelaware/wilmington-coin-show
-  series_id: wilmington-coin-show
-  last_verified: '2026-12-04'
-  venue: Nur Shrine Temple
-  address: 198 South DuPont Highway
-  zip: '19720'
-  admission: $5 adults 18+ (all 3 days); 17 and under free
-  table_count: 60
-  organizer: Wilmington Coin Club of Delaware
-  source: seed
-  source_url: https://sites.google.com/site/wilmingtoncoinclubofdelaware/wilmington-coin-show
-- name: New York International Numismatic Convention (NYINC)
-  start_date: '2027-01-14'
-  end_date: '2027-01-17'
-  city: New York
-  state: NY
-  categories:
-  - coins
-  url: https://nyinc.info
-  series_id: nyinc
-  last_verified: '2026-12-04'
-  venue: InterContinental New York Barclay Hotel
-  address: 111 East 48th Street
-  zip: '10017'
-  admission: Public 3-day pass (Fri-Sun) $30; Thursday preview $150
-  source: seed
-  source_url: https://nyinc.info
 - name: Boise Card Show (Nampa)
   start_date: '2027-01-16'
   end_date: '2027-01-16'
@@ -517,21 +448,6 @@
   table_count: 220
   source: seed
   source_url: https://www.gas-shows.com
-- name: Low Country Winter Coin Show
-  start_date: '2027-01-29'
-  end_date: '2027-01-31'
-  city: Ladson
-  state: SC
-  categories:
-  - coins
-  organizer: Low Country Coin Club
-  url: https://lowcountrycoinclub.com/coin-shows
-  series_id: low-country-winter-coin-show
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://lowcountrycoinclub.com/coin-shows
-  event_type: show
-  zip: '29456'
 - name: The Waukesha Card Show
   start_date: '2027-01-30'
   end_date: '2027-01-30'
@@ -635,23 +551,6 @@
   admission: $2; free ages 12 and under and for everyone after 2pm
   source: seed
   source_url: https://waukeshacardshow.com
-- name: Whitman Washington, DC Coin Expo
-  start_date: '2027-02-04'
-  end_date: '2027-02-06'
-  city: Washington
-  state: DC
-  categories:
-  - coins
-  url: https://whitmanexpo.com
-  series_id: whitman-expo
-  last_verified: '2026-12-04'
-  venue: Walter E. Washington Convention Center
-  address: 801 Allen Y. Lew Place NW
-  admission: Free
-  organizer: Whitman Expos
-  source: seed
-  source_url: https://whitmanexpo.com
-  zip: '20436'
 - name: The Ohio State Card Show
   start_date: '2027-02-05'
   end_date: '2027-02-06'
@@ -826,24 +725,6 @@
   source: seed
   source_url: https://tampacardshow.com
   zip: '33606'
-- name: ANA National Money Show 2027
-  start_date: '2027-03-04'
-  end_date: '2027-03-06'
-  city: Virginia Beach
-  state: VA
-  categories:
-  - coins
-  url: https://www.money.org/nationalmoneyshow
-  series_id: ana-national-money-show
-  last_verified: '2026-12-04'
-  venue: Virginia Beach Convention Center
-  address: 1000 19th Street
-  admission: Thu-Fri $10 public; free for ANA members, under 12, military; free for
-    everyone Sat
-  organizer: American Numismatic Association
-  source: seed
-  source_url: https://www.money.org/nationalmoneyshow
-  zip: '23460'
 - name: NorthEast ComicCon (March)
   start_date: '2027-03-05'
   end_date: '2027-03-07'
@@ -1039,24 +920,6 @@
   source: seed
   source_url: https://www.newmexicocardshow.com
   zip: '87102'
-- name: New Hampshire Coin & Currency Expo (March 2027)
-  start_date: '2027-03-26'
-  end_date: '2027-03-27'
-  city: Manchester
-  state: NH
-  venue: DoubleTree by Hilton Manchester Downtown, 700 Elm Street
-  categories:
-  - coins
-  - bullion
-  admission: $7.00 per person per day (online or at the door)
-  organizer: EBW Productions, LLC
-  url: https://nhcoinexpo.com
-  series_id: nh-coin-currency-expo
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://nhcoinexpo.com
-  event_type: show
-  zip: '03105'
 - name: Collect-A-Con New Orleans
   start_date: '2027-03-27'
   end_date: '2027-03-28'
@@ -1092,22 +955,6 @@
   organizer: East Coast Collectibles (EC3CON)
   source: seed
   source_url: https://ec3con.com
-- name: PNNA/WCC Spring Coin Show
-  start_date: '2027-04-02'
-  end_date: '2027-04-04'
-  city: Portland
-  state: OR
-  categories:
-  - coins
-  url: https://pdxcoinclub.org/portland-coin-show
-  series_id: pnna-spring-show
-  last_verified: '2026-12-04'
-  venue: Holiday Inn Portland at Columbia Riverfront
-  address: 909 N Hayden Island Drive
-  zip: '97217'
-  organizer: Willamette Coin Club / Pacific Northwest Numismatic Association
-  source: seed
-  source_url: https://pdxcoinclub.org/portland-coin-show
 - name: Collect-A-Con Miami-Fort Lauderdale
   start_date: '2027-04-03'
   end_date: '2027-04-04'
@@ -1196,23 +1043,6 @@
   source: seed
   source_url: https://www.denvercardshows.com
   zip: '80208'
-- name: MSNS 70th Annual Spring Coin Show & Convention
-  start_date: '2027-04-09'
-  end_date: '2027-04-11'
-  city: Waterford Township
-  state: MI
-  categories:
-  - coins
-  url: https://michigancoinclub.org/events/
-  series_id: msns-spring-convention
-  last_verified: '2026-12-04'
-  venue: Oakland Expo Center
-  address: 2212 Mall Dr. E
-  zip: '48328'
-  admission: Free admission and parking
-  organizer: Michigan State Numismatic Society
-  source: seed
-  source_url: https://michigancoinclub.org/events/
 - name: The Waukesha Card Show
   start_date: '2027-04-10'
   end_date: '2027-04-10'
@@ -1319,25 +1149,6 @@
   source: seed
   source_url: https://katysportscardshow.com/
   zip: '77471'
-- name: Central States Numismatic Society 88th Anniversary Convention
-  start_date: '2027-04-21'
-  end_date: '2027-04-24'
-  city: Schaumburg
-  state: IL
-  categories:
-  - coins
-  url: https://www.csns.org/convention
-  series_id: csns-convention
-  last_verified: '2026-12-04'
-  venue: Schaumburg Renaissance Hotel and Convention Center
-  address: 1551 North Thoreau Drive
-  zip: '60173'
-  admission: Daily pass $15; 3-day pass $30; free for CSNS members and youth 17 and
-    under
-  table_count: 415
-  organizer: Central States Numismatic Society
-  source: seed
-  source_url: https://www.csns.org/convention
 - name: GAS Card Show - Council Bluffs (April)
   start_date: '2027-04-23'
   end_date: '2027-04-25'
@@ -1372,22 +1183,6 @@
   source: seed
   source_url: https://collectaconusa.com/
   zip: '90007'
-- name: Denver Coin Expo
-  start_date: '2027-04-29'
-  end_date: '2027-05-01'
-  city: Denver
-  state: CO
-  categories:
-  - coins
-  url: https://rockymtnexpos.com
-  series_id: denver-coin-expo
-  last_verified: '2026-12-04'
-  venue: National Western Complex
-  address: 4655 Humboldt Street
-  zip: '80216'
-  admission: Day pass $8; 3-day pass $12; ages 12 and under free; cash only
-  source: seed
-  source_url: https://rockymtnexpos.com
 - name: Northeast Sports Card Expo - Stamford (May)
   start_date: 2027-05-01
   end_date: 2027-05-02
@@ -1694,22 +1489,6 @@
   table_count: 600
   source: seed
   source_url: https://www.austincardshow.com/
-- name: Texas Numismatic Association Coin & Currency Show
-  start_date: '2027-06-11'
-  end_date: '2027-06-13'
-  city: Fort Worth
-  state: TX
-  categories:
-  - coins
-  url: https://texasnumismatics.org
-  series_id: tna-coin-show
-  last_verified: '2026-12-04'
-  venue: Will Rogers Memorial Center
-  table_count: 100
-  organizer: Texas Numismatic Association
-  source: seed
-  source_url: https://texasnumismatics.org
-  zip: '76102'
 - name: Maryland Toy Expo
   start_date: '2027-06-12'
   end_date: '2027-06-13'
@@ -1745,20 +1524,6 @@
   table_count: 220
   source: seed
   source_url: https://www.gas-shows.com
-- name: Whitman Raleigh Money Expo
-  start_date: '2027-06-17'
-  end_date: '2027-06-19'
-  city: Raleigh
-  state: NC
-  categories:
-  - coins
-  url: https://whitmanexpo.com
-  series_id: whitman-expo
-  last_verified: '2026-12-04'
-  organizer: Whitman Expos
-  source: seed
-  source_url: https://whitmanexpo.com
-  zip: '27608'
 - name: Northeast Sports Card Expo - Marlborough (June)
   start_date: 2027-06-18
   end_date: 2027-06-20
@@ -2104,22 +1869,6 @@
   table_count: 200
   source: seed
   source_url: https://www.gas-shows.com
-- name: ANA World's Fair of Money 2027
-  start_date: 2027-08-10
-  end_date: 2027-08-14
-  venue: Donald E. Stephens Convention Center
-  address: 5555 N River Rd
-  city: Rosemont
-  state: IL
-  zip: '60018'
-  categories:
-  - coins
-  organizer: American Numismatic Association
-  url: https://www.money.org/worldsfairofmoney/
-  series_id: ana-worlds-fair-of-money
-  last_verified: 2026-12-04
-  source: seed
-  source_url: https://www.money.org/worldsfairofmoney/
 - name: Terrificon
   start_date: '2027-08-13'
   end_date: '2027-08-15'
@@ -2419,20 +2168,6 @@
   zip: 01719
   source: seed
   source_url: https://necomiccons.com
-- name: Whitman Baltimore Coin Expo
-  start_date: '2027-10-07'
-  end_date: '2027-10-09'
-  city: Baltimore
-  state: MD
-  categories:
-  - coins
-  url: https://whitmanexpo.com
-  series_id: whitman-expo
-  last_verified: '2026-12-04'
-  organizer: Whitman Expos
-  source: seed
-  source_url: https://whitmanexpo.com
-  zip: '21201'
 - name: GAS Card Show - Council Bluffs (October)
   start_date: '2027-10-08'
   end_date: '2027-10-10'
