@@ -1,4 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
+import { Meetups } from "../components/Meetups";
 import { StarButton } from "../components/StarButton";
 import { CalendarDays, CalendarPlus, ExternalLink, MapPin, Share2, Ticket } from "lucide-react";
 import { useState } from "react";
@@ -54,6 +55,7 @@ export function ShowPage() {
         </div>
         {s.url && <a className="btn" href={s.url} target="_blank" rel="noopener noreferrer nofollow"><ExternalLink size={16} /> Organizer's page</a>}
         <p className="text-xs text-zinc-500">{s.last_verified ? `Last verified ${s.last_verified}.` : "Not yet verified."} Always confirm with the organizer.</p>
+        <Meetups s={s} />
       </article>
       <MapView className="h-80 lg:h-[420px]" places={[s]} />
     </div>
