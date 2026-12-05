@@ -56,6 +56,7 @@ export function ShowPage() {
         {s.url && <a className="btn" href={s.url} target="_blank" rel="noopener noreferrer nofollow"><ExternalLink size={16} /> Organizer's page</a>}
         <p className="text-xs text-zinc-500">{s.last_verified ? `Last verified ${s.last_verified}.` : "Not yet verified."} Always confirm with the organizer.</p>
         <Meetups s={s} />
+        <p className="text-xs text-zinc-500"><a className="underline hover:text-zinc-300" href={`https://collectandcrawl.cloud/feedback?from=cardcrawl.cloud&show=${encodeURIComponent(s.id)}&name=${encodeURIComponent(s.name)}`}>Report a problem with this listing</a></p>
       </article>
       <MapView className="h-80 lg:h-[420px]" places={[s]} />
     </div>
