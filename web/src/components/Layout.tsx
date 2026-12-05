@@ -12,6 +12,12 @@ export function Layout() {
   const acct = useAccount();
   return (
     <div className="flex min-h-screen flex-col">
+      <div className="border-b border-white/5 bg-black/30 text-xs">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-1.5">
+          <a className="text-zinc-400 transition hover:text-white" href="https://collectandcrawl.cloud">← Collect &amp; Crawl home</a>
+          <a className="text-amber-300 transition hover:text-amber-200" href="https://collectandcrawl.cloud/collection.html">My collection</a>
+        </div>
+      </div>
       <header>
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
           <Link to="/" className="flex shrink-0 items-center gap-2 font-semibold tracking-tight"><Layers className="text-amber-400" size={22} /> CardCrawl</Link>
