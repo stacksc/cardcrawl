@@ -97,6 +97,73 @@
   source: seed
   source_url: https://cardsandmoretour.com/upcoming-events/
   zip: '37222'
+- name: Front Row Card Show Phoenix
+  start_date: '2026-12-12'
+  end_date: '2026-12-13'
+  city: Glendale
+  state: AZ
+  categories:
+  - multi
+  url: https://frontrowcardshow.com/collections/phoenix
+  source: seed
+  source_url: https://frontrowcardshow.com/collections/phoenix
+  last_verified: '2026-12-05'
+  venue: State Farm Stadium
+  address: 1 Cardinals Dr
+  zip: '85305'
+  admission: GA $15 advance / $20 door; VIP early entry from $25; kids 10 and under
+    free with adult
+  table_count: 775
+  organizer: Front Row Card Show
+  series_id: front-row-phoenix
+- name: The Flip Biloxi
+  start_date: '2026-12-12'
+  end_date: '2026-12-12'
+  city: Biloxi
+  state: MS
+  categories:
+  - multi
+  url: https://thefliptradeshow.com/pages/events-coming-up
+  source: seed
+  source_url: https://thefliptradeshow.com/pages/events-coming-up
+  last_verified: '2026-12-05'
+  venue: MS Coast Coliseum
+  address: 2350 Beach Blvd
+  zip: '39531'
+  organizer: The Flip Trade Show
+  series_id: the-flip-biloxi
+- name: Collectors Palooza (December)
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: Indianapolis
+  state: IN
+  categories:
+  - tcg
+  url: https://www.indianastatefair.com/events/2026/collectors-palooza222222
+  source: seed
+  source_url: https://www.indianastatefair.com/events/2026/collectors-palooza222222
+  last_verified: '2026-12-05'
+  venue: Ag/Hort Building, Indiana State Fairgrounds & Event Center
+  address: 1202 E. 38th St.
+  zip: '46205'
+  admission: Tickets via Eventbrite; parking $10 per vehicle
+  table_count: 250
+  series_id: collectors-palooza-indy
+- name: TCG-Kon Louisville (December)
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: Louisville
+  state: KY
+  categories:
+  - tcg
+  url: https://tcgkon.com/louisville/
+  source: seed
+  source_url: https://tcgkon.com/louisville/
+  last_verified: '2026-12-05'
+  venue: Triple Crown Pavilion
+  organizer: TCG-Kon
+  series_id: tcg-kon-louisville
+  zip: '40205'
 - name: Raleigh TCG Con XV
   start_date: '2026-12-18'
   end_date: '2026-12-20'
@@ -166,6 +233,22 @@
   source: seed
   source_url: https://syndicatetradeshow.com
   zip: '32812'
+- name: The Flip Huntsville (December)
+  start_date: '2026-12-19'
+  end_date: '2026-12-20'
+  city: Huntsville
+  state: AL
+  categories:
+  - multi
+  url: https://thefliptradeshow.com/pages/events-coming-up
+  source: seed
+  source_url: https://thefliptradeshow.com/pages/events-coming-up
+  last_verified: '2026-12-05'
+  venue: Von Braun Center, South Hall 1
+  address: 700 Monroe St SW
+  zip: '35801'
+  organizer: The Flip Trade Show
+  series_id: the-flip-huntsville
 - name: Christmas Card Show
   start_date: '2026-12-26'
   end_date: '2026-12-27'
@@ -183,6 +266,21 @@
   organizer: Charlie's Collectible Show
   source: seed
   source_url: https://charliescollectibleshow.com/events/
+- name: TCG-Kon Rogers (December)
+  start_date: '2026-12-26'
+  end_date: '2026-12-26'
+  city: Rogers
+  state: AR
+  categories:
+  - tcg
+  url: https://tcgkon.com
+  source: seed
+  source_url: https://tcgkon.com
+  last_verified: '2026-12-05'
+  venue: Embassy Suites Northwest Arkansas Hotel, Spa & Rogers Convention Center
+  organizer: TCG-Kon
+  series_id: tcg-kon-rogers
+  zip: '72757'
 - name: OK Collects Card Show (Jan 2027)
   start_date: '2027-01-02'
   end_date: '2027-01-03'
@@ -328,6 +426,40 @@
   source: seed
   source_url: https://syndicatetradeshow.com/pages/cabot-january-2027
   event_type: show
+- name: 757 Card Show Norfolk Scope (Admirals co-host)
+  start_date: '2027-01-09'
+  end_date: '2027-01-09'
+  city: Norfolk
+  state: VA
+  categories:
+  - multi
+  url: https://757cardshows.com/
+  source: seed
+  source_url: https://757cardshows.com/
+  last_verified: '2026-12-05'
+  venue: Norfolk Scope
+  organizer: 757 Card Shows
+  series_id: 757-card-shows-norfolk-scope
+  zip: '23509'
+- name: Front Row Card Show Las Vegas (January)
+  start_date: '2027-01-09'
+  end_date: '2027-01-10'
+  city: Las Vegas
+  state: NV
+  categories:
+  - multi
+  url: https://frontrowcardshow.com/collections/las-vegas
+  source: seed
+  source_url: https://frontrowcardshow.com/collections/las-vegas
+  last_verified: '2026-12-05'
+  venue: Rio Hotel & Casino
+  address: 3700 W. Flamingo Road
+  zip: '89103'
+  admission: GA $10 advance / $15 door; VIP early entry from $20; kids 10 and under
+    free with adult
+  table_count: 600
+  organizer: Front Row Card Show
+  series_id: front-row-las-vegas
 - name: Tampa Bay Card Show (Jan 2027)
   start_date: '2027-01-11'
   end_date: '2027-01-12'
@@ -361,6 +493,21 @@
   source: seed
   source_url: https://www.boisecardshow.com/shows
   zip: '83651'
+- name: The Flip Trussville
+  start_date: '2027-01-16'
+  end_date: '2027-01-16'
+  city: Trussville
+  state: AL
+  categories:
+  - multi
+  url: https://thefliptradeshow.com/pages/events-coming-up
+  source: seed
+  source_url: https://thefliptradeshow.com/pages/events-coming-up
+  last_verified: '2026-12-05'
+  venue: Trussville Civic Center
+  organizer: The Flip Trade Show
+  series_id: the-flip-trussville
+  zip: '35173'
 - name: EC3CON January
   start_date: '2027-01-17'
   end_date: '2027-01-17'
@@ -415,6 +562,37 @@
   organizer: Charlie's Collectible Show
   source: seed
   source_url: https://charliescollectibleshow.com/events/
+- name: 757 Card Show Virginia Beach Fieldhouse (January)
+  start_date: '2027-01-23'
+  end_date: '2027-01-24'
+  city: Virginia Beach
+  state: VA
+  categories:
+  - multi
+  url: https://757cardshows.com/
+  source: seed
+  source_url: https://757cardshows.com/
+  last_verified: '2026-12-05'
+  venue: Virginia Beach Fieldhouse
+  address: 2020 Landstown Center Way
+  zip: '23456'
+  admission: Free
+  organizer: 757 Card Shows
+  series_id: 757-card-shows-vb-fieldhouse
+- name: VIP Sports Card Show North (January)
+  start_date: '2027-01-24'
+  end_date: '2027-01-24'
+  city: Phoenix
+  state: AZ
+  categories:
+  - sports
+  url: https://thecardshopfinder.com/shows/vip-sports-card-show-north-phoenix/
+  source: listing
+  source_url: https://thecardshopfinder.com/shows/vip-sports-card-show-north-phoenix/
+  venue: North Park Terrace
+  address: 2577 W Greenway Rd
+  series_id: vip-sports-card-show-north
+  zip: '85013'
 - name: Wisconsin Card Show (Winter)
   start_date: '2027-01-29'
   end_date: '2027-01-31'
@@ -603,6 +781,35 @@
   source: seed
   source_url: https://www.thegrailcardexpo.com/
   zip: '43608'
+- name: All Sports Show Gardendale
+  start_date: '2027-02-06'
+  end_date: '2027-02-06'
+  city: Gardendale
+  state: AL
+  categories:
+  - sports
+  url: https://thefliptradeshow.com/pages/events-coming-up
+  source: seed
+  source_url: https://thefliptradeshow.com/pages/events-coming-up
+  last_verified: '2026-12-05'
+  venue: Gardendale Civic Center
+  address: 861 Main St
+  zip: '35071'
+  organizer: The Flip Trade Show
+  series_id: all-sports-show-gardendale
+- name: Fishtown Card Show (February)
+  start_date: '2027-02-06'
+  end_date: '2027-02-07'
+  city: Philadelphia
+  state: PA
+  categories:
+  - multi
+  url: https://thecardshopfinder.com/event/fishtown-card-show-february-2027-philadelphia-2027-02/
+  source: listing
+  source_url: https://thecardshopfinder.com/event/fishtown-card-show-february-2027-philadelphia-2027-02/
+  venue: Rivers Casino Philadelphia
+  series_id: fishtown-card-show
+  zip: '19133'
 - name: The Waukesha Card Show
   start_date: '2027-02-13'
   end_date: '2027-02-13'
@@ -638,6 +845,36 @@
   source: seed
   source_url: https://www.watoyshow.com/
   zip: '98337'
+- name: 757 TCG Fest Norfolk (February)
+  start_date: '2027-02-13'
+  end_date: '2027-02-13'
+  city: Norfolk
+  state: VA
+  categories:
+  - tcg
+  url: https://757cardshows.com/
+  source: seed
+  source_url: https://757cardshows.com/
+  last_verified: '2026-12-05'
+  venue: Norfolk Masonic Temple
+  organizer: 757 Card Shows
+  series_id: 757-tcg-fest-norfolk
+  zip: '23509'
+- name: The Flip Cullman
+  start_date: '2027-02-13'
+  end_date: '2027-02-13'
+  city: Cullman
+  state: AL
+  categories:
+  - multi
+  url: https://thefliptradeshow.com/pages/events-coming-up
+  source: seed
+  source_url: https://thefliptradeshow.com/pages/events-coming-up
+  last_verified: '2026-12-05'
+  venue: Cullman Basketball Complex
+  organizer: The Flip Trade Show
+  series_id: the-flip-cullman
+  zip: '35056'
 - name: West Coast Card Show - Sports Edition
   start_date: '2027-02-18'
   end_date: '2027-02-21'
@@ -725,6 +962,63 @@
   source: seed
   source_url: https://tampacardshow.com
   zip: '33606'
+- name: 757 Sports Card Show Norfolk (February)
+  start_date: '2027-02-27'
+  end_date: '2027-02-27'
+  city: Norfolk
+  state: VA
+  categories:
+  - sports
+  url: https://757cardshows.com/
+  source: seed
+  source_url: https://757cardshows.com/
+  last_verified: '2026-12-05'
+  venue: Norfolk Masonic Temple
+  organizer: 757 Card Shows
+  series_id: 757-sports-card-show-norfolk
+  zip: '23509'
+- name: The Flip Millbrook
+  start_date: '2027-02-27'
+  end_date: '2027-02-27'
+  city: Millbrook
+  state: AL
+  categories:
+  - multi
+  url: https://thefliptradeshow.com/pages/events-coming-up
+  source: seed
+  source_url: https://thefliptradeshow.com/pages/events-coming-up
+  last_verified: '2026-12-05'
+  venue: 17 Springs
+  organizer: The Flip Trade Show
+  series_id: the-flip-millbrook
+  zip: '36054'
+- name: The Syndicate Trade Show - Las Vegas
+  start_date: '2027-02-27'
+  end_date: '2027-02-28'
+  city: Las Vegas
+  state: NV
+  categories:
+  - multi
+  url: https://thecardshopfinder.com/event/the-syndicate-trade-show-las-vegas-las-vegas-2027-02/
+  source: listing
+  source_url: https://thecardshopfinder.com/event/the-syndicate-trade-show-las-vegas-las-vegas-2027-02/
+  venue: Gold Coast Hotel and Casino
+  series_id: syndicate-las-vegas
+  zip: '89102'
+- name: Front Row Card Show Portland (February)
+  start_date: '2027-02-27'
+  end_date: '2027-02-28'
+  city: Portland
+  state: OR
+  categories:
+  - multi
+  url: https://thecardshopfinder.com/events/or/
+  source: listing
+  source_url: https://thecardshopfinder.com/events/or/
+  venue: Oregon Convention Center
+  organizer: Front Row Card Show
+  series_id: front-row-portland
+  zip: '97204'
 - name: NorthEast ComicCon (March)
   start_date: '2027-03-05'
   end_date: '2027-03-07'
@@ -838,6 +1132,36 @@
   admission: General $5; Early Bird $10; kids 12 and under free; $8 parking
   source: seed
   source_url: https://www.watoyshow.com/
+- name: 757 TCG Fest Norfolk (March)
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Norfolk
+  state: VA
+  categories:
+  - tcg
+  url: https://757cardshows.com/
+  source: seed
+  source_url: https://757cardshows.com/
+  last_verified: '2026-12-05'
+  venue: Norfolk Masonic Temple
+  organizer: 757 Card Shows
+  series_id: 757-tcg-fest-norfolk
+  zip: '23509'
+- name: The Flip Sand Mountain
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Albertville
+  state: AL
+  categories:
+  - multi
+  url: https://thefliptradeshow.com/pages/events-coming-up
+  source: seed
+  source_url: https://thefliptradeshow.com/pages/events-coming-up
+  last_verified: '2026-12-05'
+  venue: Sand Mountain Park (Gymnasium)
+  organizer: The Flip Trade Show
+  series_id: the-flip-sand-mountain
+  zip: '35950'
 - name: Chicago Sports Spectacular (March 2027)
   start_date: 2027-03-19
   end_date: 2027-03-21
@@ -955,6 +1279,21 @@
   organizer: East Coast Collectibles (EC3CON)
   source: seed
   source_url: https://ec3con.com
+- name: 757 Sports Card Show Norfolk (March)
+  start_date: '2027-03-27'
+  end_date: '2027-03-27'
+  city: Norfolk
+  state: VA
+  categories:
+  - sports
+  url: https://757cardshows.com/
+  source: seed
+  source_url: https://757cardshows.com/
+  last_verified: '2026-12-05'
+  venue: Norfolk Masonic Temple
+  organizer: 757 Card Shows
+  series_id: 757-sports-card-show-norfolk
+  zip: '23509'
 - name: Collect-A-Con Miami-Fort Lauderdale
   start_date: '2027-04-03'
   end_date: '2027-04-04'
@@ -1006,6 +1345,21 @@
   admission: General $5; Early Bird $10; kids 12 and under free
   source: seed
   source_url: https://www.watoyshow.com/
+- name: Shreveport Card Show - The BIG Show
+  start_date: '2027-04-03'
+  end_date: '2027-04-04'
+  city: Shreveport
+  state: LA
+  categories:
+  - multi
+  url: https://www.simpletix.com/e/shreveport-card-show-the-big-show-conventi-tickets-267351
+  source: listing
+  source_url: https://www.simpletix.com/e/shreveport-card-show-the-big-show-conventi-tickets-267351
+  venue: Shreveport Convention Center
+  address: 400 Caddo Street
+  zip: '71101'
+  admission: $10-$150 (ticket tiers)
+  series_id: shreveport-card-show
 - name: Collect-A-Con Chicago (Apr)
   start_date: 2027-04-09
   end_date: 2027-04-11
@@ -1061,6 +1415,19 @@
   admission: $2; free ages 12 and under and for everyone after 2pm
   source: seed
   source_url: https://waukeshacardshow.com
+- name: Etown Card Expo
+  start_date: '2027-04-10'
+  end_date: '2027-04-10'
+  city: Elizabethtown
+  state: KY
+  categories:
+  - sports
+  url: https://thecardshopfinder.com/event/etown-card-expo-elizabethtown-2027-04/
+  source: listing
+  source_url: https://thecardshopfinder.com/event/etown-card-expo-elizabethtown-2027-04/
+  venue: BlueGrass SportsPlex
+  series_id: etown-card-expo
+  zip: '42701'
 - name: Derby City Card Show
   start_date: '2027-04-15'
   end_date: '2027-04-18'
@@ -1080,6 +1447,19 @@
     only); parking $15/day
   source: seed
   source_url: https://www.derbycitycardshow.com/
+- name: Minnesota Card Show (April)
+  start_date: '2027-04-15'
+  end_date: '2027-04-18'
+  city: Saint Paul
+  state: MN
+  categories:
+  - multi
+  url: https://cardshowmn.com
+  source: listing
+  source_url: https://cardshowmn.com
+  organizer: Minnesota Card Show
+  series_id: minnesota-card-show
+  zip: '55155'
 - name: Strongsville Sports Collectors Convention 2027 (Columbus)
   start_date: 2027-04-16
   end_date: 2027-04-18
@@ -1149,6 +1529,23 @@
   source: seed
   source_url: https://katysportscardshow.com/
   zip: '77471'
+- name: 757 Card Show Virginia Beach Fieldhouse (April)
+  start_date: '2027-04-17'
+  end_date: '2027-04-18'
+  city: Virginia Beach
+  state: VA
+  categories:
+  - multi
+  url: https://757cardshows.com/
+  source: seed
+  source_url: https://757cardshows.com/
+  last_verified: '2026-12-05'
+  venue: Virginia Beach Fieldhouse
+  address: 2020 Landstown Center Way
+  zip: '23456'
+  admission: Free
+  organizer: 757 Card Shows
+  series_id: 757-card-shows-vb-fieldhouse
 - name: GAS Card Show - Council Bluffs (April)
   start_date: '2027-04-23'
   end_date: '2027-04-25'
@@ -1991,6 +2388,23 @@
   source_url: https://collectaconusa.com/
   zip: '23218'
   venue: Greater Richmond Convention Center
+- name: 757 Card Show Virginia Beach Fieldhouse (August)
+  start_date: '2027-08-28'
+  end_date: '2027-08-29'
+  city: Virginia Beach
+  state: VA
+  categories:
+  - multi
+  url: https://757cardshows.com/
+  source: seed
+  source_url: https://757cardshows.com/
+  last_verified: '2026-12-05'
+  venue: Virginia Beach Fieldhouse
+  address: 2020 Landstown Center Way
+  zip: '23456'
+  admission: Free
+  organizer: 757 Card Shows
+  series_id: 757-card-shows-vb-fieldhouse
 - name: EC3CON September (Labor Day weekend)
   start_date: '2027-09-04'
   end_date: '2027-09-05'
