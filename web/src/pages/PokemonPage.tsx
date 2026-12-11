@@ -84,7 +84,7 @@ export function PokemonPage() {
           <a className="btn" href={LOCATOR} target="_blank" rel="noopener noreferrer">Find a prerelease near you <ExternalLink size={14} /></a>
           <a className="self-center text-cyan-200 hover:underline" href="https://press.pokemon.com/en/releases/MEDIA-ALERT-Z-Mega-Evolution-Pokemon-to-Debut-in-New-Pokemon-Trading-C" target="_blank" rel="noopener noreferrer">Official announcement →</a>
         </div>
-        <p className="mt-3 text-xs text-zinc-500">Store prereleases are listed on Pokémon's own Event Locator, not here. Dates can change.</p>
+        <p className="mt-3 text-sm text-zinc-500">Store prereleases are listed on Pokémon's own Event Locator, not here. Dates can change.</p>
       </section>
 
       {champs.length > 0 && (
@@ -96,7 +96,7 @@ export function PokemonPage() {
               <a key={c.name} href={c.url} target="_blank" rel="noopener noreferrer" className="card card-hover block p-4">
                 <span className="flex items-start justify-between gap-2 font-semibold">{c.name} <ExternalLink size={14} className="mt-1 shrink-0 text-zinc-500" /></span>
                 <span className="mt-1 block text-sm text-amber-200">{dateRange(c.from, c.to)}</span>
-                <span className="mt-0.5 block text-xs text-zinc-400">{c.venue} · {c.city}</span>
+                <span className="mt-0.5 block text-sm text-zinc-400">{c.venue} · {c.city}</span>
               </a>
             ))}
           </div>
@@ -127,7 +127,7 @@ export function PokemonPage() {
             </a>
           ))}
         </div>
-        <p className="mt-6 text-xs text-zinc-500">CardCrawl is an independent fan project. It is not affiliated with or endorsed by The Pokémon Company, Nintendo or Game Freak. Pokémon is a trademark of its owners.</p>
+        <p className="mt-6 text-sm text-zinc-500">CardCrawl is an independent fan project. It is not affiliated with or endorsed by The Pokémon Company, Nintendo or Game Freak. Pokémon is a trademark of its owners.</p>
       </section>
     </div>
   );
