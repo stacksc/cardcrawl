@@ -11,6 +11,7 @@ primary_region = 'ord'
 
 [env]
   HIT_SITE = "cardcrawl"
+  HIT_GEO = "1"
   SITE_URL = 'https://cardcrawl.cloud'
 
 [http_service]
